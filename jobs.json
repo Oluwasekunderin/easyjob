@@ -1,1052 +1,586 @@
 {
- "updated": "2026-12-02T01:49:00+00:00",
+ "updated": "2026-12-03T06:44:45+00:00",
  "jobs": [
   {
-   "id": "Arbeitnow-remote-senior-sales-engineer-majors-uk-nordics-netherlands-418092",
-   "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
-   "company": "Datadog",
-   "category": "Enterprise Sales Engineering",
+   "id": "Arbeitnow-remote-smb-account-executive-growth-238124",
+   "title": "SMB Account Executive, Growth",
+   "company": "gitlab",
+   "category": "Global Digital - AMER",
    "type": "",
    "location": "Remote",
    "salary": "",
    "tags": [
-    "Enterprise Sales Engineering"
+    "Global Digital - AMER"
    ],
-   "posted": "2026-12-02T00:55:20+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/datadog/remote-senior-sales-engineer-majors-uk-nordics-netherlands-418092",
+   "posted": "2026-12-03T03:55:20+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-smb-account-executive-growth-238124",
    "source": "Arbeitnow",
-   "excerpt": "<p>As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal..."
+   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
   },
   {
-   "id": "Arbeitnow-remote-senior-partner-solutions-architect-pan-emea-gsi-269718",
-   "title": "Senior Partner Solutions Architect (Pan-EMEA GSI)",
-   "company": "Datadog",
-   "category": "Channels & Alliances",
+   "id": "Arbeitnow-remote-senior-account-based-marketing-manager-453585",
+   "title": "Senior Account Based Marketing Manager",
+   "company": "gitlab",
+   "category": "Digital Marketing",
    "type": "",
    "location": "Remote",
    "salary": "",
    "tags": [
-    "Channels & Alliances"
+    "Digital Marketing"
    ],
-   "posted": "2026-12-02T00:55:20+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/datadog/remote-senior-partner-solutions-architect-pan-emea-gsi-269718",
+   "posted": "2026-12-03T03:55:20+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-account-based-marketing-manager-453585",
    "source": "Arbeitnow",
-   "excerpt": "<p><strong>The Team:</strong></p> <p>We are Datadog's in-house product experts. The technical solutions team enables Datadog's worldwide growth by educating potential clients and ensuring that existing customers are happy and successful...."
+   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
   },
   {
-   "id": "Arbeitnow-senior-ai-native-full-stack-developer-java-spring-boot-vuejs-i-remote-within-europe-groningen-192855",
-   "title": "Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js I Remote within Europe",
-   "company": "Interactivated Solutions",
-   "category": "Remote",
-   "type": "Permanent Employment",
-   "location": "Groningen",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ],
-   "posted": "2026-12-02T00:00:30+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-java-spring-boot-vuejs-i-remote-within-europe-groningen-192855",
-   "source": "Arbeitnow",
-   "excerpt": "We are looking for an experienced Senior Full-Stack Developer with strong Java, Spring Boot and Vue.js experience who already works AI-native and uses their own agentic development stack every day. At Interactivated, our developers work..."
-  },
-  {
-   "id": "Arbeitnow-senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe-groningen-309844",
-   "title": "Senior AI-Native Full-Stack Developer - .NET (C#) + React I Remote within Europe",
-   "company": "Interactivated Solutions",
-   "category": "Remote",
-   "type": "Permanent Employment",
-   "location": "Groningen",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ],
-   "posted": "2026-12-02T00:00:29+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-net-c-react-i-remote-within-europe-groningen-309844",
-   "source": "Arbeitnow",
-   "excerpt": "We are looking for a Senior Full-Stack Developer with strong C# / .NET and React experience who already works AI-native and uses their own agentic development stack every day. At Interactivated, our developers work for big US clients..."
-  },
-  {
-   "id": "Arbeitnow-senior-ai-native-full-stack-developer-python-react-i-remote-within-europe-groningen-104733",
-   "title": "Senior AI-Native Full-Stack Developer - Python + React I Remote within Europe",
-   "company": "Interactivated Solutions",
-   "category": "Remote",
-   "type": "Permanent Employment",
-   "location": "Groningen",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ],
-   "posted": "2026-12-02T00:00:29+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/interactivated-solutions/senior-ai-native-full-stack-developer-python-react-i-remote-within-europe-groningen-104733",
-   "source": "Arbeitnow",
-   "excerpt": "We are looking for a Senior Full-Stack Developer with strong Python and React (TypeScript) experience who already works AI-native and uses their own agentic development stack every day. At Interactivated, our developers work for big US..."
-  },
-  {
-   "id": "Arbeitnow-projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
-   "title": "Projektmanager:in Kanzlei-Digitalisierung & Software-Einführung (m/w/d)",
-   "company": "Pennylane SAS",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Project Management"
-   ],
-   "posted": "2026-12-01T20:17:43+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
-   "source": "Arbeitnow",
-   "excerpt": "Möchtest du das tägliche Leben von Millionen von Unternehmern in Deutschland (und bald in Europa) beeinflussen? Suchst du nach einem Arbeitsumfeld, das Vertrauen, Proaktivität und Autonomie schätzt? Stimmen unsere Company Values mit deiner..."
-  },
-  {
-   "id": "Arbeitnow-remote-senior-data-analyst-fraud-48798",
-   "title": "Senior Data Analyst - Fraud",
-   "company": "Moniepoint",
-   "category": "Banking Operations",
+   "id": "Arbeitnow-remote-backend-engineer-go-primitives-workflow-engine-124170",
+   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+   "company": "gitlab",
+   "category": "Architecture Engineering",
    "type": "",
    "location": "Remote",
    "salary": "",
    "tags": [
-    "Banking Operations"
+    "Architecture Engineering"
    ],
-   "posted": "2026-12-01T18:55:35+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/moniepoint/remote-senior-data-analyst-fraud-48798",
+   "posted": "2026-12-03T03:55:20+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-go-primitives-workflow-engine-124170",
    "source": "Arbeitnow",
-   "excerpt": "<p>&nbsp;</p> <p><strong>Who We Are</strong></p> <p>Moniepoint Inc. is Africa’s all-in-one financial platform, helping 20 million businesses and individuals access seamless payments, banking, credit, cross-border, and business management..."
+   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
   },
   {
-   "id": "Arbeitnow-remote-senior-frontend-developer-germany-74151",
-   "title": "Senior Frontend Developer",
-   "company": "Divio",
-   "category": "Engineering",
+   "id": "Arbeitnow-remote-professional-services-technical-architect-emea-194097",
+   "title": "Professional Services Technical Architect, EMEA",
+   "company": "gitlab",
+   "category": "Consulting Delivery",
+   "type": "",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Consulting Delivery"
+   ],
+   "posted": "2026-12-03T03:55:20+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-professional-services-technical-architect-emea-194097",
+   "source": "Arbeitnow",
+   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
+  },
+  {
+   "id": "Jobicy-154391",
+   "title": "Business Development Manager (Nordrhein-Westfalen)",
+   "company": "Ajax Systems",
+   "category": "Business Development",
    "type": "Full Time",
    "location": "Germany",
    "salary": "",
-   "tags": [
-    "Engineering",
-    "Computer Software",
-    "Remote"
-   ],
-   "posted": "2026-12-01T18:20:03+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
-   "source": "Arbeitnow",
-   "excerpt": "About Divio Divio is a remote-first company spread across Europe. Our core product is a multi-cloud Platform-as-a-Service (PaaS) for deploying and managing web applications, used by agencies, developers, and enterprises who want to move..."
+   "tags": [],
+   "posted": "2026-12-03T03:41:07+00:00",
+   "url": "https://jobicy.com/jobs/154391-business-development-manager-nordrhein-westfalen",
+   "source": "Jobicy",
+   "excerpt": "Ajax Systems ist ein internationales Technologieunternehmen und der größte Hersteller von Sicherheitssystemen in Europa mit über 4,5 Millionen Endnutzern und 330.000 PRO-Nutzern in mehr als 180 Ländern weltweit. Das Unternehmen bietet..."
   },
   {
-   "id": "Arbeitnow-junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
-   "title": "Junior Influencer Manager (m/w/d) – AI-native | E-Commerce, Remote",
-   "company": "SKINBRO GmbH",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Hamburg",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Social Media Manager"
-   ],
-   "posted": "2026-12-01T17:31:03+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/skinbro-gmbh/junior-influencer-manager-ai-native-e-commerce-remote-hamburg-36316",
-   "source": "Arbeitnow",
-   "excerpt": "SKINBRO GmbH · Vollzeit · Remote Du hast noch nie eine Influencer-Kooperation verhandelt? Kein Problem. Das bringen wir dir bei. Was wir dir nicht beibringen können: die Lust, mit KI zu arbeiten. Die musst du mitbringen. Influencer ist bei..."
-  },
-  {
-   "id": "Arbeitnow-remote-account-executive-emea-france-68731",
-   "title": "Account Executive EMEA",
-   "company": "Avomind",
-   "category": "External - Commercial",
-   "type": "Full Time",
-   "location": "France",
-   "salary": "",
-   "tags": [
-    "External - Commercial",
-    "Remote"
-   ],
-   "posted": "2026-12-01T17:20:17+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/avomind/remote-account-executive-emea-france-68731",
-   "source": "Arbeitnow",
-   "excerpt": "Our client is a rapidly expanding company creating a survey-based research platform built for private equity firms and consulting organizations. They combine their own survey technology with hands-on support from expert survey directors,..."
-  },
-  {
-   "id": "Arbeitnow-head-of-performance-marketing-berlin-422181",
-   "title": "Head of (Performance) Marketing (w/m/x)",
-   "company": "Inspyr GmbH (drink&paint)",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Marketing Manager"
-   ],
-   "posted": "2026-12-01T17:00:51+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/inspyr-gmbh-drinkpaint/head-of-performance-marketing-berlin-422181",
-   "source": "Arbeitnow",
-   "excerpt": "Vertragsart: Vollzeit Start: ab sofort Als Head of (Performance) Marketing übernimmst du die Verantwortung für unsere gesamte Marketingstratgie. Du entwickelst klare Strukturen und Prozesse und sorgst dafür, dass aus guten Ideen messbare..."
-  },
-  {
-   "id": "Arbeitnow-kundenberaterin-deutsch-franzosisch-50-homeoffice-zurich-21776",
-   "title": "Kundenberater:in - Deutsch / Französisch 50% (Homeoffice)",
-   "company": "ofri Internet GmbH",
-   "category": "Remote",
-   "type": "Teilzeitbeschäftigung",
-   "location": "Zürich",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Customer Service"
-   ],
-   "posted": "2026-12-01T17:00:51+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/ofri-internet-gmbh/kundenberaterin-deutsch-franzosisch-50-homeoffice-zurich-21776",
-   "source": "Arbeitnow",
-   "excerpt": "Bei Ofri haben wir uns zum Ziel gesetzt, die führende und meistgenutzte Online-Plattform der Schweiz zu sein, die Handwerker mit Kunden verbindet. Du hast eine Leidenschaft für Kundenservice, liebst den direkten Kontakt mit Kunden,..."
-  },
-  {
-   "id": "Arbeitnow-business-development-managerin-b2b-weiterbildung-ki-fur-unternehmen-berlin-228036",
-   "title": "Business Development Manager:in B2B (m/w/d) – Weiterbildung & KI für Unternehmen",
-   "company": "DataSmart Point GmbH",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Business Development"
-   ],
-   "posted": "2026-12-01T16:30:59+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/datasmart-point-gmbh/business-development-managerin-b2b-weiterbildung-ki-fur-unternehmen-berlin-228036",
-   "source": "Arbeitnow",
-   "excerpt": "Du siehst überall Unternehmen, die mit KI und Daten noch nicht so richtig wissen, wohin? Und du hast Lust, daraus ein eigenes Geschäftsfeld zu machen? Dann suchen wir genau dich. Die DataSmart Point Academy ist ein AZAV-zertifizierter..."
-  },
-  {
-   "id": "Arbeitnow-vertriebsprofi-suddeutschland-sowie-dach-region-berlin-260559",
-   "title": "Vertriebsprofi (m/w/d) Süddeutschland sowie DACH-Region",
-   "company": "Lehmann-UMT GmbH",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Sales Engineer"
-   ],
-   "posted": "2026-12-01T15:00:42+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/lehmann-umt-gmbh/vertriebsprofi-suddeutschland-sowie-dach-region-berlin-260559",
-   "source": "Arbeitnow",
-   "excerpt": "Sie verkaufen nicht einfach Produkte– Sie gewinnen Kunden und fühlen sich dort wohl, wo andere Herausforderungen sehen! Sie bauen lieber langfristige Kundenbeziehungen auf, als nur Angebote zu verschicken? Dann sollten wir uns..."
-  },
-  {
-   "id": "Arbeitnow-lead-ai-engineer-remote-berlin-326051",
-   "title": "Lead AI Engineer (m/w/d) – Remote",
-   "company": "MAIA",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Scientist"
-   ],
-   "posted": "2026-12-01T14:31:16+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-326051",
-   "source": "Arbeitnow",
-   "excerpt": "Worum es geht MAIA ist eine KI-Plattform für Unternehmen. Mit MAIA durchsuchen Teams ihre internen Daten und verankern Agenten tief in ihren Prozessen. Wir begleiten Unternehmen dabei, KI nicht nur in einzelnen Abteilungen, sondern im..."
-  },
-  {
-   "id": "Arbeitnow-senior-product-engineer-ai-remote-berlin-387706",
-   "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
-   "company": "MAIA",
-   "category": "Remote",
-   "type": "Permanent Employment (Unbefristeter Arbeitsvertrag)",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ],
-   "posted": "2026-12-01T14:31:16+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706",
-   "source": "Arbeitnow",
-   "excerpt": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a..."
-  },
-  {
-   "id": "Arbeitnow-senior-software-engineer-ai-remote-berlin-371385",
-   "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
-   "company": "MAIA",
-   "category": "Remote",
-   "type": "Permanent Employment (Unbefristeter Arbeitsvertrag)",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ],
-   "posted": "2026-12-01T14:31:15+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385",
-   "source": "Arbeitnow",
-   "excerpt": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a..."
-  },
-  {
-   "id": "Arbeitnow-senior-ai-engineer-remote-berlin-356875",
-   "title": "(Senior) AI Engineer (m/f/d) – Remote",
-   "company": "MAIA",
-   "category": "Remote",
-   "type": "Permanent Employment (Unbefristeter Arbeitsvertrag)",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Scientist"
-   ],
-   "posted": "2026-12-01T14:31:15+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-356875",
-   "source": "Arbeitnow",
-   "excerpt": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a..."
-  },
-  {
-   "id": "Jobicy-165327",
-   "title": "Sr. Manager, Revenue Management Services (Medicaid Operations)",
-   "company": "Model N",
-   "category": "Product & Operations",
+   "id": "Jobicy-154385",
+   "title": "Senior Integrated Marketing Manager",
+   "company": "Gopuff",
+   "category": "Marketing & Sales",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:07:01+00:00",
-   "url": "https://jobicy.com/jobs/165327-sr-manager-revenue-management-services-medicaid-operations",
+   "posted": "2026-12-03T03:41:06+00:00",
+   "url": "https://jobicy.com/jobs/154385-senior-integrated-marketing-manager",
    "source": "Jobicy",
-   "excerpt": "Sr. Manager, Revenue Management Services Remote (US) | Full-Time Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to..."
+   "excerpt": "Gopuff is hiring a Senior Integrated Marketing Manager to bring our biggest marketing initiatives to life. You’ll own the integrated approach for campaigns across brand, talent partnerships, cultural moments, and strategic growth..."
   },
   {
-   "id": "Jobicy-165325",
-   "title": "Staff Product Engineer, Client Marketing - US",
-   "company": "Luxury Presence",
+   "id": "Jobicy-154377",
+   "title": "Digital Merchandising Coordinator",
+   "company": "Gopuff",
+   "category": "Marketing & Sales",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:41:04+00:00",
+   "url": "https://jobicy.com/jobs/154377-digital-merchandising-coordinator",
+   "source": "Jobicy",
+   "excerpt": "The Digital Merchandising Coordinator optimizes the online experience to drive conversion growth. They are responsible for creating, launching, and continually testing high-performing landing pages, improving overall user flows, and..."
+  },
+  {
+   "id": "Jobicy-152198",
+   "title": "Ads Quality Rater - Italian (Brazil)",
+   "company": "Welo Global",
+   "category": "QA & Testing",
+   "type": "Contract",
+   "location": "Brazil",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:41:02+00:00",
+   "url": "https://jobicy.com/jobs/152198-ads-quality-rater-italian-brazil",
+   "source": "Jobicy",
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater, you will review and grade internet advertisements to help..."
+  },
+  {
+   "id": "Jobicy-152134",
+   "title": "Mental Health Professional (Affiliate)",
+   "company": "Lyra Health",
+   "category": "Healthcare & Medical",
+   "type": "Part Time",
+   "location": "Singapore",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:41:01+00:00",
+   "url": "https://jobicy.com/jobs/152134-mental-health-professional-affiliate",
+   "source": "Jobicy",
+   "excerpt": "About Lyra Lyra Health is the leading provider of mental health solutions for employers supporting more than 20 million people globally. The company has delivered 13 million sessions of mental health care, published more than 20..."
+  },
+  {
+   "id": "Jobicy-152133",
+   "title": "Affiliate BD - Greater China",
+   "company": "Binance",
+   "category": "Business Development",
+   "type": "Full Time",
+   "location": "China, Singapore",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:41:00+00:00",
+   "url": "https://jobicy.com/jobs/152133-affiliate-bd-greater-china",
+   "source": "Jobicy",
+   "excerpt": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user..."
+  },
+  {
+   "id": "Jobicy-149818",
+   "title": "Account Partner - Veeva Basics (Existing Customers)",
+   "company": "Veeva Systems",
+   "category": "Sales",
+   "type": "Full Time",
+   "location": "UK",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:58+00:00",
+   "url": "https://jobicy.com/jobs/149818-account-partner-veeva-basics-existing-customers",
+   "source": "Jobicy",
+   "excerpt": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our..."
+  },
+  {
+   "id": "Jobicy-154416",
+   "title": "Content Writer - Eastern Canada",
+   "company": "Brafton",
+   "category": "Content & Editorial",
+   "type": "Full Time",
+   "location": "Canada",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:56+00:00",
+   "url": "https://jobicy.com/jobs/154416-content-writer-eastern-canada",
+   "source": "Jobicy",
+   "excerpt": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and..."
+  },
+  {
+   "id": "Jobicy-154413",
+   "title": "AI Data Scientist",
+   "company": "Airtm",
+   "category": "Data Science & Analytics",
+   "type": "Full Time",
+   "location": "LATAM",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:55+00:00",
+   "url": "https://jobicy.com/jobs/154413-ai-data-scientist",
+   "source": "Jobicy",
+   "excerpt": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom..."
+  },
+  {
+   "id": "Jobicy-154409",
+   "title": "AI Automation Engineer",
+   "company": "Airtm",
+   "category": "Software Engineering",
+   "type": "Full Time",
+   "location": "LATAM",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:53+00:00",
+   "url": "https://jobicy.com/jobs/154409-ai-automation-engineer-2",
+   "source": "Jobicy",
+   "excerpt": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom..."
+  },
+  {
+   "id": "Jobicy-154386",
+   "title": "CoLM 2026 — Intern",
+   "company": "Spotify",
+   "category": "Data Science & Analytics",
+   "type": "Internship",
+   "location": "Sweden, UK, USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:52+00:00",
+   "url": "https://jobicy.com/jobs/154386-colm-2026-intern",
+   "source": "Jobicy",
+   "excerpt": "PLEASE READ BEFORE APPLYING This posting is intended specifically for candidates who are participating in CoLM and is not a general application for open roles at Spotify. When applying, you’ll be asked to select how you engaged with us at..."
+  },
+  {
+   "id": "Jobicy-152195",
+   "title": "Advanced Software Engineer - Customer Success",
+   "company": "Feedzai",
+   "category": "Software Engineering",
+   "type": "Full Time",
+   "location": "Brazil",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:50+00:00",
+   "url": "https://jobicy.com/jobs/152195-advanced-software-engineer-customer-success",
+   "source": "Jobicy",
+   "excerpt": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use..."
+  },
+  {
+   "id": "Jobicy-152194",
+   "title": "Ads Quality Rater - German (Brazil)",
+   "company": "Welo Global",
+   "category": "QA & Testing",
+   "type": "Contract",
+   "location": "Brazil",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:49+00:00",
+   "url": "https://jobicy.com/jobs/152194-ads-quality-rater-german-brazil",
+   "source": "Jobicy",
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater, you will review and grade internet advertisements to help..."
+  },
+  {
+   "id": "Jobicy-152182",
+   "title": "Project Lion - Lead Prompt Engineer - United States (Remote, Part-Time)",
+   "company": "Welo Global",
+   "category": "Data Science & Analytics",
+   "type": "Part Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:47+00:00",
+   "url": "https://jobicy.com/jobs/152182-project-lion-lead-prompt-engineer-united-states-remote-part-time",
+   "source": "Jobicy",
+   "excerpt": "We are looking for an experienced Lead Prompt Engineer to guide and manage a team through the full technical migration process, transitioning templates to LLM autoraters. In this role, you will leverage advanced prompt engineering..."
+  },
+  {
+   "id": "Jobicy-152132",
+   "title": "Intake Counsellor - Philippines",
+   "company": "Lyra Health",
+   "category": "Healthcare & Medical",
+   "type": "Contract",
+   "location": "Malaysia, Philippines",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:46+00:00",
+   "url": "https://jobicy.com/jobs/152132-intake-counsellor-philippines",
+   "source": "Jobicy",
+   "excerpt": "Intake Counsellor - Philippines Job requirement details: -Primary role: To provide high quality solution-focused counselling and information support services telephonically to employees of our client companies. Provide evidence-based..."
+  },
+  {
+   "id": "Jobicy-142189",
+   "title": "Customer Service Representative (Spanish Bilingual)",
+   "company": "Snapscale",
+   "category": "Customer Support & Success",
+   "type": "Full Time",
+   "location": "Philippines",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:44+00:00",
+   "url": "https://jobicy.com/jobs/142189-customer-service-representative-spanish-bilingual",
+   "source": "Jobicy",
+   "excerpt": "DescriptionOverview:Snapscale is seeking a skilled and experienced Spanish Bilingual Customer Service Representative to support US based clinics. This is a remote role where you will serve as a key point of contact for patients, assisting..."
+  },
+  {
+   "id": "Jobicy-154435",
+   "title": "Enterprise Sales Director - Majors, Healthcare",
+   "company": "Sierra",
+   "category": "Sales",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:42+00:00",
+   "url": "https://jobicy.com/jobs/154435-enterprise-sales-director-majors-healthcare",
+   "source": "Jobicy",
+   "excerpt": "About us Sierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow..."
+  },
+  {
+   "id": "Jobicy-152173",
+   "title": "Professional Services Engineer",
+   "company": "BigID",
+   "category": "Technical Support",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:41+00:00",
+   "url": "https://jobicy.com/jobs/152173-professional-services-engineer",
+   "source": "Jobicy",
+   "excerpt": "Who we are: BigID is an innovative tech startup that focuses on solutions for data security, compliance, privacy, and AI data management. We're leading the market in all things data: helping our customers reduce risk, drive business..."
+  },
+  {
+   "id": "Jobicy-154392",
+   "title": "Senior Software Engineer - Go & Rust, Blockchain Infrastructure",
+   "company": "QuickNode",
+   "category": "Software Engineering",
+   "type": "Full Time",
+   "location": "Portugal, USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:33+00:00",
+   "url": "https://jobicy.com/jobs/154392-senior-software-engineer-go-rust-blockchain-infrastructure",
+   "source": "Jobicy",
+   "excerpt": "Quicknode is a cloud-based infrastructure company that powers the blockchain ecosystem. Our mission is to be the indispensable utility that empowers companies and innovators globally to build next-generation, Web3 enabled businesses &..."
+  },
+  {
+   "id": "Jobicy-154387",
+   "title": "Senior Software Engineer - Go",
+   "company": "QuickNode",
+   "category": "Software Engineering",
+   "type": "Full Time",
+   "location": "Portugal, USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:32+00:00",
+   "url": "https://jobicy.com/jobs/154387-senior-software-engineer-go-2",
+   "source": "Jobicy",
+   "excerpt": "Quicknode is a cloud-based infrastructure company that powers the blockchain ecosystem. Our mission is to be the indispensable utility that empowers companies and innovators globally to build next-generation, Web3 enabled businesses &..."
+  },
+  {
+   "id": "Jobicy-154378",
+   "title": "Marketing Technology Engineer",
+   "company": "Hello Alice",
+   "category": "Marketing & Sales",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:30+00:00",
+   "url": "https://jobicy.com/jobs/154378-marketing-technology-engineer",
+   "source": "Jobicy",
+   "excerpt": "JOB SUMMARY As a Marketing Technology Engineer, you will own Hello Alice's marketing technology stack. Embedded on the marketing team, you keep our email systems running reliably, ship website and CMS changes without waiting on an..."
+  },
+  {
+   "id": "Jobicy-152261",
+   "title": "Software Engineer, Content Platform",
+   "company": "Reddit",
    "category": "Software Engineering",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:06:45+00:00",
-   "url": "https://jobicy.com/jobs/165325-staff-product-engineer-client-marketing-us",
+   "posted": "2026-12-03T03:40:28+00:00",
+   "url": "https://jobicy.com/jobs/152261-software-engineer-content-platform",
    "source": "Jobicy",
-   "excerpt": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate..."
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care..."
   },
   {
-   "id": "Jobicy-165324",
-   "title": "Senior Director/Executive Director, Global Regulatory Lead",
-   "company": "Immunome, Inc.",
+   "id": "Jobicy-152250",
+   "title": "Staff Software Engineer - Product Security",
+   "company": "Maven Clinic",
+   "category": "Cybersecurity",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:26+00:00",
+   "url": "https://jobicy.com/jobs/152250-staff-software-engineer-product-security",
+   "source": "Jobicy",
+   "excerpt": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide..."
+  },
+  {
+   "id": "Jobicy-152234",
+   "title": "Center-Based Board Certified Behavior Analyst",
+   "company": "Centria Autism",
+   "category": "Healthcare & Medical",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:25+00:00",
+   "url": "https://jobicy.com/jobs/152234-center-based-board-certified-behavior-analyst",
+   "source": "Jobicy",
+   "excerpt": "Are you a BCBA looking for a workplace that values your expertise, offers strong clinical support, and provides real career growth? At Centria, we prioritize your success by eliminating operational burdens, allowing you to focus on what..."
+  },
+  {
+   "id": "Jobicy-152227",
+   "title": "VP of Legal",
+   "company": "Dispatch",
    "category": "Legal & Compliance",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:06:42+00:00",
-   "url": "https://jobicy.com/jobs/165324-senior-director-executive-director-global-regulatory-lead",
+   "posted": "2026-12-03T03:40:23+00:00",
+   "url": "https://jobicy.com/jobs/152227-vp-of-legal",
    "source": "Jobicy",
-   "excerpt": "Company Overview Immunome is a clinical-stage targeted oncology company committed to developing first-in-class and best-in-class targeted cancer therapies. We are advancing an innovative portfolio of therapeutics, supported by a leadership..."
+   "excerpt": "About the Role Dispatch is looking for a Head of Legal to own the day-to-day legal function at Dispatch. This is a highly hands-on role for an experienced commercial attorney who is comfortable operating as an individual contributor,..."
   },
   {
-   "id": "Jobicy-165323",
-   "title": "Applied Scientist II - Advertiser Optimization",
-   "company": "Instacart",
-   "category": "Data Science & Analytics",
-   "type": "Full Time",
-   "location": "Canada",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T14:06:20+00:00",
-   "url": "https://jobicy.com/jobs/165323-applied-scientist-ii-advertiser-optimization",
-   "source": "Jobicy",
-   "excerpt": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need..."
-  },
-  {
-   "id": "Jobicy-165322",
-   "title": "Customer Success Manager",
-   "company": "1mind",
-   "category": "Customer Support & Success",
+   "id": "Jobicy-152223",
+   "title": "Implementation Engineer",
+   "company": "Roboflow",
+   "category": "Technical Support",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:06:18+00:00",
-   "url": "https://jobicy.com/jobs/165322-customer-success-manager-69",
+   "posted": "2026-12-03T03:40:21+00:00",
+   "url": "https://jobicy.com/jobs/152223-implementation-engineer-3",
    "source": "Jobicy",
-   "excerpt": "Job Title: Customer Success Manager This is a fully remote opportunity and can be worked from any location in the United States. About Us 1mind is building the next generation of revenue teams. We are creating a new category of enterprise..."
+   "excerpt": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We’re building the tools, community, and resources needed to make the..."
   },
   {
-   "id": "Jobicy-165317",
-   "title": "Staff Product Engineer, Client Marketing - CANADA",
-   "company": "Luxury Presence",
+   "id": "Jobicy-152220",
+   "title": "Full Stack Engineer (Enterprise)",
+   "company": "Roboflow",
    "category": "Software Engineering",
    "type": "Full Time",
-   "location": "Canada",
+   "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:05:48+00:00",
-   "url": "https://jobicy.com/jobs/165317-staff-product-engineer-client-marketing-canada",
+   "posted": "2026-12-03T03:40:20+00:00",
+   "url": "https://jobicy.com/jobs/152220-full-stack-engineer-enterprise",
    "source": "Jobicy",
-   "excerpt": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate..."
+   "excerpt": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We’re building the tools, community, and resources needed to make the..."
   },
   {
-   "id": "Jobicy-165316",
-   "title": "Principal Statistical Programmer",
-   "company": "Immunome, Inc.",
+   "id": "Jobicy-152219",
+   "title": "Research Staff, Voice AI Foundations",
+   "company": "Deepgram",
    "category": "Data Science & Analytics",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:05:46+00:00",
-   "url": "https://jobicy.com/jobs/165316-principal-statistical-programmer",
+   "posted": "2026-12-03T03:40:18+00:00",
+   "url": "https://jobicy.com/jobs/152219-research-staff-voice-ai-foundations",
    "source": "Jobicy",
-   "excerpt": "Company Overview Immunome is a clinical-stage targeted oncology company committed to developing first-in-class and best-in-class targeted cancer therapies. We are advancing an innovative portfolio of therapeutics, supported by a leadership..."
+   "excerpt": "Company Overview Deepgram is the leading platform underpinning the emerging trillion-dollar Voice AI economy, providing real-time APIs for speech-to-text (STT), text-to-speech (TTS), and building production-grade voice agents at scale...."
   },
   {
-   "id": "Jobicy-165315",
-   "title": "Ads Ops, Off Platform, Manager",
-   "company": "Instacart",
-   "category": "Marketing & Sales",
+   "id": "Jobicy-152208",
+   "title": "Low Elementary Math Teacher (Mandarin Required)",
+   "company": "Think Academy US",
+   "category": "Education & E-learning",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:05:43+00:00",
-   "url": "https://jobicy.com/jobs/165315-ads-ops-off-platform-manager",
+   "posted": "2026-12-03T03:40:15+00:00",
+   "url": "https://jobicy.com/jobs/152208-low-elementary-math-teacher-mandarin-required",
    "source": "Jobicy",
-   "excerpt": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need..."
+   "excerpt": "Start: September 2026Job Type: Full-Time (30–40 hours/week, W2), Remote (U.S. based)Compensation: $35-40/hour for teaching + $16–20/hour for non-teaching/admin time Join Think Academy as a full-time G1-G2 Math Teacher. Teach with a..."
   },
   {
-   "id": "Jobicy-165313",
-   "title": "Enterprise Strategy Director - 340B Solutions",
-   "company": "Model N",
+   "id": "Jobicy-152175",
+   "title": "Product Security Engineer",
+   "company": "YipitData",
+   "category": "Cybersecurity",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:13+00:00",
+   "url": "https://jobicy.com/jobs/152175-product-security-engineer",
+   "source": "Jobicy",
+   "excerpt": "About Us: YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of..."
+  },
+  {
+   "id": "Jobicy-152167",
+   "title": "Principal Product Manager",
+   "company": "ClickUp",
+   "category": "Product & Operations",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-03T03:40:11+00:00",
+   "url": "https://jobicy.com/jobs/152167-principal-product-manager",
+   "source": "Jobicy",
+   "excerpt": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is..."
+  },
+  {
+   "id": "Jobicy-152163",
+   "title": "Enterprise Account Executive",
+   "company": "impact.com",
    "category": "Sales",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:05:40+00:00",
-   "url": "https://jobicy.com/jobs/165313-enterprise-strategy-director-340b-solutions",
+   "posted": "2026-12-03T03:40:09+00:00",
+   "url": "https://jobicy.com/jobs/152163-enterprise-account-executive-19",
    "source": "Jobicy",
-   "excerpt": "Remote, US Global Sales – Regular Full-Time / Remote Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster...."
+   "excerpt": "About impact.comimpact.com is the world’s leading commerce partnership marketing platform, transforming the way businesses grow by enabling them to discover, manage, and scale partnerships across the entire customer journey. From..."
   },
   {
-   "id": "Jobicy-165312",
-   "title": "Senior Payroll Specialist",
-   "company": "Zuora",
-   "category": "Finance & Accounting",
+   "id": "Jobicy-147985",
+   "title": "AI Product Manager",
+   "company": "YipitData",
+   "category": "Product & Operations",
    "type": "Full Time",
    "location": "USA",
    "salary": "",
    "tags": [],
-   "posted": "2026-12-01T14:05:37+00:00",
-   "url": "https://jobicy.com/jobs/165312-senior-payroll-specialist",
+   "posted": "2026-12-03T03:40:08+00:00",
+   "url": "https://jobicy.com/jobs/147985-ai-product-manager",
    "source": "Jobicy",
-   "excerpt": "About Zuora At Zuora, we help businesses grow smarter and adapt faster. Our platform powers modern business models — from subscriptions and usage-based pricing to AI-driven and outcome-based offerings — helping companies launch new..."
+   "excerpt": "About Us:YipitData is the leading market research and analytics firm for the disruptive economy and most recently raised $475M from The Carlyle Group at a valuation of over $1B. Every day, our proprietary technology analyzes billions of..."
   },
   {
-   "id": "Arbeitnow-senior-backend-engineer-platform-reliability-berlin-285741",
-   "title": "Senior Backend Engineer – Platform & Reliability",
-   "company": "Maesn",
-   "category": "Remote",
-   "type": "Permanent Employment (Unbefristeter Arbeitsvertrag)",
-   "location": "Berlin",
+   "id": "Arbeitnow-remote-senior-medical-writer-germany-berlin-454027",
+   "title": "Senior Medical Writer | Germany",
+   "company": "TransPerfect",
+   "category": "Medical Writing",
+   "type": "Experienced",
+   "location": "Remote job",
    "salary": "",
    "tags": [
-    "Remote",
-    "System and Network Administration"
+    "Medical Writing",
+    "Remote"
    ],
-   "posted": "2026-12-01T13:31:20+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maesn/senior-backend-engineer-platform-reliability-berlin-285741",
+   "posted": "2026-12-03T03:31:36+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/transperfect/remote-senior-medical-writer-germany-berlin-454027",
    "source": "Arbeitnow",
-   "excerpt": "About Maesn Want to join a growing European startup early and be part of an epic journey? At Maesn we build software for other software companies. We provide an integration platform that lets B2B software companies add integrations to..."
+   "excerpt": "We’re seeking an organized, motivated, and collaborative individual for our medical writing team. The senior medical writer will partner cross-functionally with client teams in Clinical Development, Clinical Operations, Biostatistics,..."
   },
   {
-   "id": "Arbeitnow-junior-it-berater-daten-business-intelligence-berlin-174355",
-   "title": "Junior IT-Berater (m/w/d) – Daten & Business Intelligence",
-   "company": "wayunit GmbH",
+   "id": "Arbeitnow-remote-lead-java-developer-solution-architect-3-month-contract-london-41253",
+   "title": "Lead Java Developer / Solution Architect (3-month contract)",
+   "company": "gravity9",
    "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
+   "type": "Experienced",
+   "location": "Remote job",
    "salary": "",
    "tags": [
-    "Remote",
-    "Data Processing",
-    "Data Engineer"
+    "Remote"
    ],
-   "posted": "2026-12-01T13:31:18+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/wayunit-gmbh/junior-it-berater-daten-business-intelligence-berlin-174355",
+   "posted": "2026-12-03T03:31:33+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gravity9/remote-lead-java-developer-solution-architect-3-month-contract-london-41253",
    "source": "Arbeitnow",
-   "excerpt": "Du hast gerade dein Studium abgeschlossen, programmierst richtig gut und hast keine Lust, die nächsten zwei Jahre nur zuzuschauen? Dann lies weiter. 👇 👋 Über uns Wir sind die Wayunit GmbH aus Hamburg, ein junges Beratungsunternehmen mit..."
+   "excerpt": "gravity9 is recruiting Java engineers and architects for a portfolio of engagements across UK central government. These are large-scale, data-intensive modernisation programmes: replacing legacy systems that carry statutory weight,..."
   },
   {
-   "id": "Arbeitnow-werkstudent-content-marketing-berlin-187189",
-   "title": "Werkstudent Content Marketing (m/w/d)",
-   "company": "BrainersHub GmbH",
-   "category": "Remote",
-   "type": "Werkstudent",
-   "location": "Berlin",
+   "id": "Arbeitnow-remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
+   "title": "CAD Implementation / Application Support Engineer (Public Safety)",
+   "company": "Intetics 2",
+   "category": "Information Technology and Services",
+   "type": "",
+   "location": "Switzerland",
    "salary": "",
    "tags": [
-    "Remote",
-    "Online Marketing"
+    "Information Technology and Services",
+    "Remote"
    ],
-   "posted": "2026-12-01T13:00:51+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/brainershub-gmbh/werkstudent-content-marketing-berlin-187189",
+   "posted": "2026-12-03T03:20:10+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/intetics-2/remote-cad-implementation-application-support-engineer-public-safety-switzerland-17348",
    "source": "Arbeitnow",
-   "excerpt": "Du studierst Marketing, Business oder einen verwandten Studiengang und willst endlich richtig loslegen? Du interessierst dich für Content Marketing, SEO und digitale Strategien und möchtest lernen, wie moderne Webseiten und Landingpages..."
+   "excerpt": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking a highly skilled and..."
   },
   {
-   "id": "Jobicy-165302",
-   "title": "Outbound Account Development Representative - BeNeLux",
-   "company": "Samsara",
-   "category": "Business Development",
-   "type": "Full Time",
-   "location": "France, Germany, Netherlands, UK",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:29:03+00:00",
-   "url": "https://jobicy.com/jobs/165302-outbound-account-development-representative-benelux",
-   "source": "Jobicy",
-   "excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and..."
-  },
-  {
-   "id": "Jobicy-165300",
-   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
-   "company": "GitLab",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "UK",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:26:07+00:00",
-   "url": "https://jobicy.com/jobs/165300-backend-engineer-go-primitives-workflow-engine",
-   "source": "Jobicy",
-   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
-  },
-  {
-   "id": "Jobicy-165298",
-   "title": "Senior Account Executive, ANZ",
-   "company": "NetBox Labs",
-   "category": "Sales",
-   "type": "Full Time",
-   "location": "Australia, New Zealand",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:25:11+00:00",
-   "url": "https://jobicy.com/jobs/165298-senior-account-executive-anz-2",
-   "source": "Jobicy",
-   "excerpt": "NetBox Labs is hiring a Senior Account Executive to build our new-logo business in Australia and New Zealand. NetBox is the open-source network source of truth, and network teams across ANZ already run it. NetBox Labs sells the commercial..."
-  },
-  {
-   "id": "Jobicy-165297",
-   "title": "Senior Data Scientist",
-   "company": "Monzo",
-   "category": "Data Science & Analytics",
-   "type": "Part Time",
-   "location": "UK",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:25:08+00:00",
-   "url": "https://jobicy.com/jobs/165297-senior-data-scientist-10",
-   "source": "Jobicy",
-   "excerpt": "We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK...."
-  },
-  {
-   "id": "Jobicy-165296",
-   "title": "Global Banking & Financial Services Industry Lead",
-   "company": "Elevenlabs",
-   "category": "Business Development",
-   "type": "Full Time",
-   "location": "Ireland, Poland, UK, USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:25:06+00:00",
-   "url": "https://jobicy.com/jobs/165296-global-banking-financial-services-industry-lead",
-   "source": "Jobicy",
-   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of..."
-  },
-  {
-   "id": "Jobicy-165295",
-   "title": "Contract - Senior Talent Acquisition Specialist (Sales)",
-   "company": "EDB",
-   "category": "HR & Recruiting",
-   "type": "Contract",
-   "location": "Singapore",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:25:04+00:00",
-   "url": "https://jobicy.com/jobs/165295-contract-senior-talent-acquisition-specialist-sales",
-   "source": "Jobicy",
-   "excerpt": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk,..."
-  },
-  {
-   "id": "Jobicy-165294",
-   "title": "Senior Sales Development Representative",
-   "company": "Huntress",
-   "category": "Sales",
-   "type": "Full Time",
-   "location": "Australia",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:22:39+00:00",
-   "url": "https://jobicy.com/jobs/165294-senior-sales-development-representative-2",
-   "source": "Jobicy",
-   "excerpt": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people..."
-  },
-  {
-   "id": "Jobicy-165293",
-   "title": "Head of Travel Advisory & Community DACH",
-   "company": "TripActions",
-   "category": "Business Development",
-   "type": "Full Time",
-   "location": "Germany",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:22:36+00:00",
-   "url": "https://jobicy.com/jobs/165293-head-of-travel-advisory-community-dach",
-   "source": "Jobicy",
-   "excerpt": "We are seeking an influential and enterprise-savvy Head of Travel Advisory and Community, DACH to strengthen Navan’s customer advocacy and travel consultancy efforts at the highest level. This individual will serve as the connective tissue..."
-  },
-  {
-   "id": "Jobicy-165292",
-   "title": "Community Lead",
-   "company": "Huntress",
-   "category": "Marketing & Sales",
-   "type": "Full Time",
-   "location": "UK",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:22:34+00:00",
-   "url": "https://jobicy.com/jobs/165292-community-lead-2",
-   "source": "Jobicy",
-   "excerpt": "What We Do: Cybercrime is growing, and more businesses are getting hit by threats that used to target only the biggest organizations. That pushes defenders like us to operate at the highest level, and it deepens our need for good people..."
-  },
-  {
-   "id": "Jobicy-165291",
-   "title": "Lead Engineer (South Korea)",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "South Korea",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:10:40+00:00",
-   "url": "https://jobicy.com/jobs/165291-lead-engineer-south-korea",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165290",
-   "title": "Lead Engineer (Vietnam)",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Vietnam",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:10:23+00:00",
-   "url": "https://jobicy.com/jobs/165290-lead-engineer-vietnam",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165289",
-   "title": "Lead Engineer (Thailand)",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Thailand",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:10:07+00:00",
-   "url": "https://jobicy.com/jobs/165289-lead-engineer-thailand",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165288",
-   "title": "Lead Engineer (China)",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "China",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:10:05+00:00",
-   "url": "https://jobicy.com/jobs/165288-lead-engineer-china",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165287",
-   "title": "Lead Engineer (Singapore)",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Singapore",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:10:03+00:00",
-   "url": "https://jobicy.com/jobs/165287-lead-engineer-singapore",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165286",
-   "title": "Lead Engineer (Hong Kong)",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:42+00:00",
-   "url": "https://jobicy.com/jobs/165286-lead-engineer-hong-kong",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165285",
-   "title": "Lead Engineer - AI Payments App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:39+00:00",
-   "url": "https://jobicy.com/jobs/165285-lead-engineer-ai-payments-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165284",
-   "title": "Lead Engineer - Travel FX App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:37+00:00",
-   "url": "https://jobicy.com/jobs/165284-lead-engineer-travel-fx-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165283",
-   "title": "Lead Engineer - Wealth Management App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:35+00:00",
-   "url": "https://jobicy.com/jobs/165283-lead-engineer-wealth-management-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165282",
-   "title": "Lead Engineer - Stock Trading App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:33+00:00",
-   "url": "https://jobicy.com/jobs/165282-lead-engineer-stock-trading-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165281",
-   "title": "Lead Engineer - Wealth Management Apps",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "China",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:11+00:00",
-   "url": "https://jobicy.com/jobs/165281-lead-engineer-wealth-management-apps",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165280",
-   "title": "Engineering Manager",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:09+00:00",
-   "url": "https://jobicy.com/jobs/165280-engineering-manager-18",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165279",
-   "title": "Engineering Manager - AI Payments App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:07+00:00",
-   "url": "https://jobicy.com/jobs/165279-engineering-manager-ai-payments-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165278",
-   "title": "Engineering Manager - Travel FX App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:06+00:00",
-   "url": "https://jobicy.com/jobs/165278-engineering-manager-travel-fx-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165277",
-   "title": "Lead Engineer - AI-Native Email App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:09:03+00:00",
-   "url": "https://jobicy.com/jobs/165277-lead-engineer-ai-native-email-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165276",
-   "title": "Engineering Manager - Wealth Management App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:39+00:00",
-   "url": "https://jobicy.com/jobs/165276-engineering-manager-wealth-management-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165275",
-   "title": "Engineering Manager - Stock Trading App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:37+00:00",
-   "url": "https://jobicy.com/jobs/165275-engineering-manager-stock-trading-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165274",
-   "title": "Engineering Manager - AI-Native Email App",
-   "company": "BJAK",
-   "category": "Software Engineering",
-   "type": "Full Time",
-   "location": "Hong Kong",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:35+00:00",
-   "url": "https://jobicy.com/jobs/165274-engineering-manager-ai-native-email-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165272",
-   "title": "Special Officer",
-   "company": "BJAK",
-   "category": "Product & Operations",
-   "type": "Full Time",
-   "location": "China",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:32+00:00",
-   "url": "https://jobicy.com/jobs/165272-special-officer",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165271",
-   "title": "3D Animator",
-   "company": "BJAK",
-   "category": "Creative & Design",
-   "type": "Full Time",
-   "location": "South Korea",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:10+00:00",
-   "url": "https://jobicy.com/jobs/165271-3d-animator",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165270",
-   "title": "CEO Office - AI Neobank App",
-   "company": "BJAK",
-   "category": "Project & Program Management",
-   "type": "Full Time",
-   "location": "Thailand",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:08+00:00",
-   "url": "https://jobicy.com/jobs/165270-ceo-office-ai-neobank-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165269",
-   "title": "Business Operations Associate",
-   "company": "BJAK",
-   "category": "Product & Operations",
-   "type": "Full Time",
-   "location": "Singapore",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:05+00:00",
-   "url": "https://jobicy.com/jobs/165269-business-operations-associate-2",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165267",
-   "title": "Chief of Staff - AI Neobank App",
-   "company": "BJAK",
-   "category": "Product & Operations",
-   "type": "Full Time",
-   "location": "China",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:08:03+00:00",
-   "url": "https://jobicy.com/jobs/165267-chief-of-staff-ai-neobank-app",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165266",
-   "title": "Chief of Staff",
-   "company": "BJAK",
-   "category": "Product & Operations",
-   "type": "Full Time",
-   "location": "Thailand",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:07:40+00:00",
-   "url": "https://jobicy.com/jobs/165266-chief-of-staff-2",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165265",
-   "title": "Founder's Office",
-   "company": "BJAK",
-   "category": "Product & Operations",
-   "type": "Full Time",
-   "location": "China",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:07:38+00:00",
-   "url": "https://jobicy.com/jobs/165265-founder-s-office",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165264",
-   "title": "Customer Support Associate",
-   "company": "Fresh Prints",
-   "category": "Customer Support & Success",
-   "type": "Full Time",
-   "location": "Philippines",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:07:36+00:00",
-   "url": "https://jobicy.com/jobs/165264-customer-support-associate-2",
-   "source": "Jobicy",
-   "excerpt": "Customer Support Associate – SeatGeek Job Description Location: Remote – PhilippinesWorking hours: 8AM - 5PM ESTWorking days: 5 working days in a week with 2 days off in a rowCompensation: $700 per month Start Date: To be determined About..."
-  },
-  {
-   "id": "Jobicy-165263",
-   "title": "Strategy & Operations Lead",
-   "company": "BJAK",
-   "category": "Product & Operations",
-   "type": "Full Time",
-   "location": "China",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:07:14+00:00",
-   "url": "https://jobicy.com/jobs/165263-strategy-operations-lead",
-   "source": "Jobicy",
-   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance..."
-  },
-  {
-   "id": "Jobicy-165262",
-   "title": "Apparel Designer",
-   "company": "Fresh Prints",
-   "category": "Creative & Design",
-   "type": "Full Time",
-   "location": "Philippines",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:07:12+00:00",
-   "url": "https://jobicy.com/jobs/165262-apparel-designer",
-   "source": "Jobicy",
-   "excerpt": "Help Build the Next Chapter of Product Development at Fresh Prints Hi, I’m Andy, the Product Development Manager at Fresh Prints. Before Fresh Prints, I spent five years with a national fashion retail group in the Philippines, working my..."
-  },
-  {
-   "id": "Jobicy-165261",
-   "title": "Vice President, International Enterprise",
-   "company": "Toptal",
-   "category": "Sales",
-   "type": "Full Time",
-   "location": "APAC, EMEA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:07:09+00:00",
-   "url": "https://jobicy.com/jobs/165261-vice-president-international-enterprise",
-   "source": "Jobicy",
-   "excerpt": "Job Summary: As Vice President, International Enterprise, you will report directly to the EVP, Industries, and grow Toptal’s Enterprise business across Europe, the Middle East, Africa, and Asia Pacific. All international Enterprise sales..."
-  },
-  {
-   "id": "Jobicy-165260",
-   "title": "Study Start-Up Specialist",
-   "company": "Alimentiv",
-   "category": "Healthcare & Medical",
-   "type": "Full Time",
-   "location": "Belgium, Brazil, France, Italy, Portugal, Romania",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-01T10:07:07+00:00",
-   "url": "https://jobicy.com/jobs/165260-study-start-up-specialist",
-   "source": "Jobicy",
-   "excerpt": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep..."
-  },
-  {
-   "id": "Arbeitnow-remote-pipeline-account-executive-commercial-northwest-france-lille-463046",
-   "title": "Pipeline - Account Executive, Commercial, Northwest France (Lille)",
-   "company": "purestorage",
+   "id": "Arbeitnow-remote-account-executive-public-sector-germany-318645",
+   "title": "Account Executive - Public Sector Germany",
+   "company": "celonis",
    "category": "Sales",
    "type": "",
    "location": "Remote",
@@ -1054,10 +588,905 @@
    "tags": [
     "Sales"
    ],
-   "posted": "2026-12-01T09:55:19+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/remote-pipeline-account-executive-commercial-northwest-france-lille-463046",
+   "posted": "2026-12-03T00:55:26+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-account-executive-public-sector-germany-318645",
    "source": "Arbeitnow",
-   "excerpt": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda..."
+   "excerpt": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the..."
+  },
+  {
+   "id": "Arbeitnow-remote-director-of-business-development-emea-defense-intelligence-158742",
+   "title": "Director of Business Development, EMEA Defense & Intelligence",
+   "company": "planetlabs",
+   "category": "Business Development",
+   "type": "",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Business Development"
+   ],
+   "posted": "2026-12-03T00:55:24+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/planetlabs/remote-director-of-business-development-emea-defense-intelligence-158742",
+   "source": "Arbeitnow",
+   "excerpt": "<div class=\"content-intro\"><p><strong>Welcome to Planet. We believe in using space to help life on Earth.</strong></p> <p>Planet designs, builds, and operates the largest constellation of imaging satellites in history. This constellation..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-product-designer-292485",
+   "title": "Senior Product Designer",
+   "company": "prolific",
+   "category": "Product & Design",
+   "type": "",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Product & Design"
+   ],
+   "posted": "2026-12-03T00:55:15+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-designer-292485",
+   "source": "Arbeitnow",
+   "excerpt": "<h2 style=\"text-align: center;\">Senior Product Designer</h2> <p style=\"text-align: center;\"><em>Team: Product, Research &amp; Design</em></p> <p style=\"text-align: center;\">&nbsp;</p> <p style=\"text-align: center;\"><em>Prolific</em></p>..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-java-algorithms-software-engineer-france-369165",
+   "title": "Senior Java & Algorithms Software Engineer",
+   "company": "Searoutes",
+   "category": "Logistics and Supply Chain",
+   "type": "Full Time",
+   "location": "France",
+   "salary": "",
+   "tags": [
+    "Logistics and Supply Chain",
+    "Remote"
+   ],
+   "posted": "2026-12-02T20:20:13+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
+   "source": "Arbeitnow",
+   "excerpt": "1. Design and Develop Core Software Solutions Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem. Build, maintain and evolve REST APIs used by our customers and internal systems...."
+  },
+  {
+   "id": "Arbeitnow-ai-editor-creator-in-voll-oder-teilzeit-berlin-442824",
+   "title": "AI-Editor / Creator in Voll- oder Teilzeit",
+   "company": "Contentshark GbR",
+   "category": "Remote",
+   "type": "Unbefristeter Arbeitsvertrag",
+   "location": "Berlin",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Social Media Manager"
+   ],
+   "posted": "2026-12-02T20:00:42+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/contentshark-gbr/ai-editor-creator-in-voll-oder-teilzeit-berlin-442824",
+   "source": "Arbeitnow",
+   "excerpt": "contentshark.ai (@contentshark_ai) sucht ab sofort eine:n KI Content Creator (m/w/d) in Vollzeit oder Teilzeit, remote oder optional hybrid in Köln. Wir sind eine kleine KI-Agentur mit Wurzeln in der Filmproduktion. Für Marken erstellen..."
+  },
+  {
+   "id": "Jobicy-165514",
+   "title": "Customer Data Analyst",
+   "company": "Fieldguide",
+   "category": "Data Science & Analytics",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:21:33+00:00",
+   "url": "https://jobicy.com/jobs/165514-customer-data-analyst",
+   "source": "Jobicy",
+   "excerpt": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial..."
+  },
+  {
+   "id": "Jobicy-165513",
+   "title": "Performance Marketing Manager",
+   "company": "Keyfactor, Inc.",
+   "category": "Marketing & Sales",
+   "type": "Full Time",
+   "location": "Canada, USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:21:16+00:00",
+   "url": "https://jobicy.com/jobs/165513-performance-marketing-manager-3",
+   "source": "Jobicy",
+   "excerpt": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of..."
+  },
+  {
+   "id": "Jobicy-165512",
+   "title": "Senior Security Engineering Manager",
+   "company": "Brain Co.",
+   "category": "Cybersecurity",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:21:14+00:00",
+   "url": "https://jobicy.com/jobs/165512-senior-security-engineering-manager",
+   "source": "Jobicy",
+   "excerpt": "Our Mission Rebuild the global economy for the AI era. About Brain Co. Most of the economy was built before AI. Brain Co. builds AI-first organizations so the institutions everyone depends on can serve more people, take on bigger..."
+  },
+  {
+   "id": "Jobicy-165511",
+   "title": "Engineering Manager - Platform",
+   "company": "Vonage",
+   "category": "DevOps & Infrastructure",
+   "type": "Full Time",
+   "location": "Poland",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:20:54+00:00",
+   "url": "https://jobicy.com/jobs/165511-engineering-manager-platform-2",
+   "source": "Jobicy",
+   "excerpt": "Join Vonage and help us innovate cloud communications for businesses worldwide! Vonage Communications APIs: As an emerging leader in the $10B+ communications API market, we empower global brands to connect better with their customers,..."
+  },
+  {
+   "id": "Jobicy-165510",
+   "title": "Senior Program Manager - Fare Payment Modernization",
+   "company": "Masabi",
+   "category": "Project & Program Management",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:20:52+00:00",
+   "url": "https://jobicy.com/jobs/165510-senior-program-manager-fare-payment-modernization",
+   "source": "Jobicy",
+   "excerpt": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either..."
+  },
+  {
+   "id": "Jobicy-165509",
+   "title": "Director of Partnerships and Business Development - US Remote",
+   "company": "Eleos Health",
+   "category": "Business Development",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:20:50+00:00",
+   "url": "https://jobicy.com/jobs/165509-director-of-partnerships-and-business-development-us-remote",
+   "source": "Jobicy",
+   "excerpt": "Who is Eleos Health? The people who deliver care in our communities and homes do some of the most important work in healthcare. But too often, theyʼre asked to spend their time navigating paperwork, administrative burden, and problems they..."
+  },
+  {
+   "id": "Jobicy-165508",
+   "title": "Senior Engineering Manager, Platform",
+   "company": "Fieldguide",
+   "category": "Software Engineering",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:20:47+00:00",
+   "url": "https://jobicy.com/jobs/165508-senior-engineering-manager-platform",
+   "source": "Jobicy",
+   "excerpt": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets by automating and streamlining the work of assurance and audit practitioners—specifically in cybersecurity, privacy, and financial audits. We..."
+  },
+  {
+   "id": "Jobicy-165507",
+   "title": "Director of Business Development",
+   "company": "Flourish",
+   "category": "Business Development",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:20:45+00:00",
+   "url": "https://jobicy.com/jobs/165507-director-of-business-development",
+   "source": "Jobicy",
+   "excerpt": "Flourish is the growth engine for RIAs that empowers advisors to give their clients a private-bank-like experience. Through high-yield cash accounts and exclusive home lending, Flourish helps RIAs unearth new assets, defend against asset..."
+  },
+  {
+   "id": "Jobicy-165506",
+   "title": "Channel Account Manager",
+   "company": "Keyfactor, Inc.",
+   "category": "Sales",
+   "type": "Full Time",
+   "location": "UAE",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:20:42+00:00",
+   "url": "https://jobicy.com/jobs/165506-channel-account-manager-6",
+   "source": "Jobicy",
+   "excerpt": "About Keyfactor Our mission is to securely connect the world: humans, machines, and AI. Keyfactor is the leader in trust infrastructure for AI and machines, helping the world's largest enterprises and government agencies take control of..."
+  },
+  {
+   "id": "Jobicy-165505",
+   "title": "Senior Counsel, Commercial",
+   "company": "Dandy",
+   "category": "Legal & Compliance",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T15:20:40+00:00",
+   "url": "https://jobicy.com/jobs/165505-senior-counsel-commercial-3",
+   "source": "Jobicy",
+   "excerpt": "Dandy is transforming the massive and antiquated dental industry—an industry worth over $400B. Backed by some of the world’s leading venture capital firms, we’re on an ambitious mission to simplify and modernize every function of the..."
+  },
+  {
+   "id": "Jobicy-165500",
+   "title": "1208 - .Net Developer",
+   "company": "GoFasti",
+   "category": "Software Engineering",
+   "type": "Contract",
+   "location": "Mexico",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T14:17:22+00:00",
+   "url": "https://jobicy.com/jobs/165500-1208-net-developer",
+   "source": "Jobicy",
+   "excerpt": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti, a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an..."
+  },
+  {
+   "id": "Jobicy-165499",
+   "title": "Sr. Director, Consumer Intelligence & Strategy​",
+   "company": "OLLY",
+   "category": "Data Science & Analytics",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T14:17:19+00:00",
+   "url": "https://jobicy.com/jobs/165499-sr-director-consumer-intelligence-strategy",
+   "source": "Jobicy",
+   "excerpt": "WHO ARE WE? We are the VMS Co-Op, a group of fast growing companies in the Vitamins, Minerals and Supplements (VMS) space. The VMS Co-Op includes OLLY, SmartyPants and future acquisitions to come! This position's home company is OLLY.​ THE..."
+  },
+  {
+   "id": "Jobicy-165498",
+   "title": "Senior People Partner",
+   "company": "CodePath",
+   "category": "HR & Recruiting",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T14:16:59+00:00",
+   "url": "https://jobicy.com/jobs/165498-senior-people-partner-2",
+   "source": "Jobicy",
+   "excerpt": "CodePath is the largest educator of college computer science students in the country. We have trained 50,000+ students from 1,000+ universities, and our alumni work at more than 4,000 companies. Our partners include Amazon, Google, and..."
+  },
+  {
+   "id": "Jobicy-165497",
+   "title": "1207 - QA Automation",
+   "company": "GoFasti",
+   "category": "QA & Testing",
+   "type": "Contract",
+   "location": "LATAM",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T14:16:57+00:00",
+   "url": "https://jobicy.com/jobs/165497-1207-qa-automation",
+   "source": "Jobicy",
+   "excerpt": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti, a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an..."
+  },
+  {
+   "id": "Jobicy-165496",
+   "title": "Senior Contract Manufacturing Manager",
+   "company": "OLLY",
+   "category": "Product & Operations",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T14:16:54+00:00",
+   "url": "https://jobicy.com/jobs/165496-senior-contract-manufacturing-manager",
+   "source": "Jobicy",
+   "excerpt": "WHO ARE WE? We are the VMS Co-Op, a group of fast growing companies in the Vitamins, Minerals and Supplements (VMS) space. The VMS Co-Op includes OLLY, SmartyPants and future acquisitions to come! This position's home company is OLLY. THE..."
+  },
+  {
+   "id": "Jobicy-165495",
+   "title": "Physiotherapist Freelance - Spain",
+   "company": "Alan",
+   "category": "Healthcare & Medical",
+   "type": "Contract",
+   "location": "Spain",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T14:16:51+00:00",
+   "url": "https://jobicy.com/jobs/165495-physiotherapist-freelance-spain",
+   "source": "Jobicy",
+   "excerpt": "Health can’t wait. Not for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t. Alan exists to end the wait. Health is a universal..."
+  },
+  {
+   "id": "Jobicy-165494",
+   "title": "Senior Vice President of Product Management",
+   "company": "Cyware",
+   "category": "Product & Operations",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-02T14:16:49+00:00",
+   "url": "https://jobicy.com/jobs/165494-senior-vice-president-of-product-management",
+   "source": "Jobicy",
+   "excerpt": "Job Title: Senior Vice President of Product Management Location: USA About Cyware Cyware delivers an innovative approach to cybersecurity that unifies threat intelligence, automation, threat response, and vulnerability management with data..."
+  },
+  {
+   "id": "Remote OK-1138442",
+   "title": "Senior Full Stack Software Engineer â Java & GCP",
+   "company": "Ontrac Solutions",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
+   "salary": "$960 - $1,200",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-02T05:00:59+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
+   "source": "Remote OK",
+   "excerpt": "ABOUT ONTRAC SOLUTIONS Ontrac Solutions is a leading technology consulting firm, specializing in cutting-edge solutions that drive business transformation. We partner with organizations to modernize their infrastructure, streamline..."
+  },
+  {
+   "id": "Remote OK-1138441",
+   "title": "Middle/Senior SMM Manager (Scriptwriter)",
+   "company": "Genesis",
+   "category": "Programming",
+   "type": "",
+   "location": "Europe",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-02T04:41:05+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-middle-senior-smm-manager-scriptwriter-genesis-1138441",
+   "source": "Remote OK",
+   "excerpt": "We're looking for an SMM Manager who writes scripts that go viral and turns those views into clicks and revenue. You've grown accounts from zero, and you can show the videos to prove it. This isn't a role where you just post content and..."
+  },
+  {
+   "id": "Remote OK-1138440",
+   "title": "Sales Representative",
+   "company": "Veta Virtual",
+   "category": "Sales",
+   "type": "",
+   "location": "Worldwide",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-02T04:20:47+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-sales-representative-veta-virtual-1138440",
+   "source": "Remote OK",
+   "excerpt": "Launch Your Next Successful Chapter with Veta Virtual! ð ð¸ Competitive Salary in USD | ð 100% Remote | ð Customer Outreach and Sales Goals | ð¤ Direct Access to Leadership Do you like to talk with people and help them find..."
+  },
+  {
+   "id": "Remote OK-1138439",
+   "title": "Regional Marketing Communications Manager â GCC",
+   "company": "Pulse iD",
+   "category": "Marketing",
+   "type": "",
+   "location": "Africa",
+   "salary": "",
+   "tags": [
+    "marketing"
+   ],
+   "posted": "2026-12-02T03:41:17+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
+   "source": "Remote OK",
+   "excerpt": "Location: Egypt (supporting GCC and regional markets) Employment: Full-time About Pulse Pulse is a fintech technology company operating across Asia-Pacific and the GCC, helping financial institutions, payment providers, merchants, and..."
+  },
+  {
+   "id": "Remote OK-1138438",
+   "title": "Account Executive",
+   "company": "EULER",
+   "category": "Sales",
+   "type": "",
+   "location": "Worldwide",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-02T03:20:48+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
+   "source": "Remote OK",
+   "excerpt": "Account Executive (AE) Location: Remote (Must accommodate US working hours) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with spreadsheets, email chains, and..."
+  },
+  {
+   "id": "Remote OK-1138437",
+   "title": "Paid Media Strategist: Google & LI",
+   "company": "ProperExpression",
+   "category": "Marketing",
+   "type": "",
+   "location": "Worldwide",
+   "salary": "",
+   "tags": [
+    "marketing"
+   ],
+   "posted": "2026-12-02T02:40:46+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-paid-media-strategist-google-li-properexpression-1138437",
+   "source": "Remote OK",
+   "excerpt": "Overview Are you a hands-on paid media strategist who turns ad spend into pipeline you can prove? Have you personally run $50k+ per month budgets on a single channel, and scaled them without the numbers falling apart? Do you have 5+ years..."
+  },
+  {
+   "id": "Remote OK-1138436",
+   "title": "Proposal Pricing Analyst (Remote Opportunity)",
+   "company": "VetsEZ",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-02T02:20:40+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-proposal-pricing-analyst-remote-opportunity-vetsez-1138436",
+   "source": "Remote OK",
+   "excerpt": "We are currently looking for a Proposal Pricing Analyst for a 100% remote position on a large federal government project. In this role, you will support federal proposal efforts by developing compliant and competitive pricing solutions,..."
+  },
+  {
+   "id": "Remote OK-1138435",
+   "title": "Senior Customer Success Manager, Health Plans",
+   "company": "Urrly",
+   "category": "Customer Support",
+   "type": "",
+   "location": "US Only",
+   "salary": "$160,000 - $160,000",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-02T01:40:43+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
+   "source": "Remote OK",
+   "excerpt": "Senior Customer Success Manager, Health Plans Own the health-plan relationship, the launch, and the results - and help a growing AI healthcare company turn complex client programs into lasting value. About the Company Our client helps..."
+  },
+  {
+   "id": "Remote OK-1138434",
+   "title": "Customer Success Manager, Financial Institutions",
+   "company": "TRM Labs",
+   "category": "Customer Support",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-02T01:20:31+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434",
+   "source": "Remote OK",
+   "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct..."
+  },
+  {
+   "id": "Remote OK-1138433",
+   "title": "Customer Experience Specialist",
+   "company": "TRM Labs",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-02T01:00:38+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-specialist-trm-labs-1138433",
+   "source": "Remote OK",
+   "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct..."
+  },
+  {
+   "id": "Remote OK-1138432",
+   "title": "Technical Support Engineer",
+   "company": "Nooks",
+   "category": "Customer Support",
+   "type": "",
+   "location": "US Only",
+   "salary": "$100,000 - $110,000",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-02T00:40:30+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-nooks-1138432",
+   "source": "Remote OK",
+   "excerpt": "About Nooks.ai : Nooks is the Revenue Agent Platform where human sellers and AI agents work together to drive pipeline and win more deals. Sellers and agents operate within a single platform, sharing account context and infrastructure..."
+  },
+  {
+   "id": "Remote OK-1138431",
+   "title": "Senior Applied AI Specialist",
+   "company": "LaunchDarkly",
+   "category": "Other",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "other"
+   ],
+   "posted": "2026-12-02T00:20:28+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-applied-ai-specialist-launchdarkly-1138431",
+   "source": "Remote OK",
+   "excerpt": "About the Job: LaunchDarkly helps engineering teams release software faster while maintaining control in production. LaunchDarkly for AI extends that operating model to AI agents â helping teams configure, evaluate, release, observe, and..."
+  },
+  {
+   "id": "Remote OK-1138429",
+   "title": "Cyber Support Analyst",
+   "company": "Spirit Omega Inc.",
+   "category": "Analyst",
+   "type": "",
+   "location": "Anywhere",
+   "salary": "",
+   "tags": [
+    "analyst",
+    "design",
+    "hr",
+    "sys admin"
+   ],
+   "posted": "2026-12-02T00:00:33+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
+   "source": "Remote OK",
+   "excerpt": "Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary) Pay Rate: $35.00/hr - $42.00/hr Contract Length: 6 months contract with a possibility of extension Â *****Must apply directly on our website for this..."
+  },
+  {
+   "id": "Remote OK-1138428",
+   "title": "Senior Associate People Team",
+   "company": "Coefficient Giving",
+   "category": "Design",
+   "type": "",
+   "location": "Anywhere",
+   "salary": "",
+   "tags": [
+    "design",
+    "hr",
+    "sys admin",
+    "infosec"
+   ],
+   "posted": "2026-12-02T00:00:27+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
+   "source": "Remote OK",
+   "excerpt": "Senior Associate, People Team Coefficient Giving is growing fast, and how we work is changing. Now is an unusually high-leverage moment to help build the People side of our organization: the structure, systems, and everyday experience that..."
+  },
+  {
+   "id": "Remote OK-1138427",
+   "title": "VP Project Delivery",
+   "company": "Avalere Health",
+   "category": "Design",
+   "type": "",
+   "location": "US",
+   "salary": "",
+   "tags": [
+    "design",
+    "education",
+    "customer support",
+    "marketing"
+   ],
+   "posted": "2026-12-02T00:00:20+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-vp-project-delivery-avalere-health-1138427",
+   "source": "Remote OK",
+   "excerpt": "About Avalere Health United by one profound purpose: to reach EVERY PATIENT POSSIBLE . At Avalere Health, we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisory, Medical, and Marketing teams come..."
+  },
+  {
+   "id": "Remote OK-1138426",
+   "title": "MSP Account Executive (SMB), ANZ",
+   "company": "Keeper Security",
+   "category": "Sales",
+   "type": "",
+   "location": "Oceania",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-01T23:40:29+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-smb-anz-keeper-security-1138426",
+   "source": "Remote OK",
+   "excerpt": "DescriptionÂ Keeper is hiring a driven MSP Account Executive (SMB) to join our high producing global sales team. Candidates must be able to work remotely from Sydney, New South Wales for eligibility. This position will be hired through an..."
+  },
+  {
+   "id": "Remote OK-1138425",
+   "title": "DEX-Nexthink Support Engineer",
+   "company": "Anovia",
+   "category": "Customer Support",
+   "type": "",
+   "location": "Asia",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-01T23:20:59+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-dex-nexthink-support-engineer-anovia-1138425",
+   "source": "Remote OK",
+   "excerpt": "Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge..."
+  },
+  {
+   "id": "Remote OK-1138424",
+   "title": "VP, Product Management",
+   "company": "6sense",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-01T23:00:46+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-vp-product-management-6sense-1138424",
+   "source": "Remote OK",
+   "excerpt": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve..."
+  },
+  {
+   "id": "Remote OK-1138423",
+   "title": "Software Engineer, Financial Operations Engineering",
+   "company": "Warner Music Group",
+   "category": "Programming",
+   "type": "",
+   "location": "Canada Only",
+   "salary": "$89,000 - $134,000",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-01T22:40:30+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+   "source": "Remote OK",
+   "excerpt": "At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into..."
+  },
+  {
+   "id": "Remote OK-1138422",
+   "title": "Enterprise Account Executive - Seattle",
+   "company": "Saviynt",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "$175,000 - $180,000",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-01T22:20:25+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-seattle-saviynt-1138422",
+   "source": "Remote OK",
+   "excerpt": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational..."
+  },
+  {
+   "id": "Remote OK-1138421",
+   "title": "Engineering Manager, Financial Operations Engineering",
+   "company": "Warner Music Group",
+   "category": "Programming",
+   "type": "",
+   "location": "Canada Only",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-01T22:00:32+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
+   "source": "Remote OK",
+   "excerpt": "At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into..."
+  },
+  {
+   "id": "Remote OK-1138420",
+   "title": "Engagement Manager, Medicaid Analytics",
+   "company": "Arcadia",
+   "category": "Exec",
+   "type": "",
+   "location": "US Only",
+   "salary": "$140,000 - $160,000",
+   "tags": [
+    "exec"
+   ],
+   "posted": "2026-12-01T21:40:29+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
+   "source": "Remote OK",
+   "excerpt": "Arcadia is the most trusted healthcare platform powering outcomes. We transform complex healthcare data into trusted intelligence, helping providers, payers, and life sciences organizations act with clarity, make confident decisions, and..."
+  },
+  {
+   "id": "Remote OK-1138419",
+   "title": "Strategic Account Executive - Los Angeles",
+   "company": "Saviynt",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "$171,185 - $190,085",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-01T21:20:25+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-los-angeles-saviynt-1138419",
+   "source": "Remote OK",
+   "excerpt": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational..."
+  },
+  {
+   "id": "Remote OK-1138416",
+   "title": "Customer Support Specialist (Bilingual/Spanish)",
+   "company": "Super Dispatch",
+   "category": "Customer Support",
+   "type": "",
+   "location": "US Only",
+   "salary": "$45,000 - $50,000",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-01T20:21:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-customer-support-specialist-bilingual-spanish-super-dispatch-1138416",
+   "source": "Remote OK",
+   "excerpt": "Super Dispatch is looking to bring on a Customer Support Specialist (Bilingual/Spanish) , who will play a pivotal role in supporting our diverse customer base, including carriers, drivers, shippers, and brokers. In addition to addressing..."
+  },
+  {
+   "id": "Remote OK-1138415",
+   "title": "Support Engineer",
+   "company": "EULER",
+   "category": "Customer Support",
+   "type": "",
+   "location": "Worldwide",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-01T20:00:58+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
+   "source": "Remote OK",
+   "excerpt": "Support Engineer Location: Remote (EMEA timezone) / Remote (PST timezone) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with spreadsheets, email chains, and..."
+  },
+  {
+   "id": "Remote OK-1138413",
+   "title": "Manager, Customer Success & Retention",
+   "company": "Localize",
+   "category": "Customer Support",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-01T19:00:56+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-customer-success-retention-localize-1138413",
+   "source": "Remote OK",
+   "excerpt": "Localize is seeking an experienced, hands-on Manager, Customer Success & Retention to lead our Customer Success team and take ownership of the post-sale customer journey, from onboarding and implementation through adoption, ongoing..."
+  },
+  {
+   "id": "Remote OK-1138412",
+   "title": "L2 NOC Network Engineer",
+   "company": "Anovia",
+   "category": "Customer Support",
+   "type": "",
+   "location": "Asia",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-01T18:41:10+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-l2-noc-network-engineer-anovia-1138412",
+   "source": "Remote OK",
+   "excerpt": "Anovia (formerly Innovatia Technical Services) is an industry-leading technology outsourcing support provider with expertise in the telecommunications industry. Operating for over 20 years, we specialize in workflow and knowledge..."
+  },
+  {
+   "id": "Remote OK-1138411",
+   "title": "Staff Product Designer, Design Systems",
+   "company": "Luxury Presence",
+   "category": "Design",
+   "type": "",
+   "location": "US Only",
+   "salary": "$210,000 - $225,000",
+   "tags": [
+    "design"
+   ],
+   "posted": "2026-12-01T18:20:20+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-design-systems-luxury-presence-1138411",
+   "source": "Remote OK",
+   "excerpt": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate..."
+  },
+  {
+   "id": "Remote OK-1138410",
+   "title": "Senior Auditor, Certification Audit Forestry",
+   "company": "SGS",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-01T17:40:38+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-auditor-certification-audit-forestry-sgs-1138410",
+   "source": "Remote OK",
+   "excerpt": "Company Description SGS is the worldâs leading inspection, verification, testing and certification company. SGS is recognized as the global benchmark for quality and integrity. With more than 96,000 employees, SGS operates a network of..."
+  },
+  {
+   "id": "Remote OK-1138409",
+   "title": "Senior Recruiter, Product",
+   "company": "GitLab",
+   "category": "Exec",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "exec"
+   ],
+   "posted": "2026-12-01T17:00:35+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-product-gitlab-1138409",
+   "source": "Remote OK",
+   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
+  },
+  {
+   "id": "Remote OK-1138408",
+   "title": "Manager of Solutions Architecture",
+   "company": "Semgrep",
+   "category": "Exec",
+   "type": "",
+   "location": "San Francisco",
+   "salary": "",
+   "tags": [
+    "exec",
+    "design",
+    "sys admin",
+    "infosec"
+   ],
+   "posted": "2026-12-01T16:00:17+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
+   "source": "Remote OK",
+   "excerpt": "About Semgrep Semgrep, the leader in code security for builders, empowers invention without friction. Teams catch, flag, and fix real issues before they ship, powered by security that learns as they build. Semgrep secures code as itâs..."
+  },
+  {
+   "id": "Remote OK-1138389",
+   "title": "Account Executive, Sales Specialist (Cloud) - DACH",
+   "company": "Rubrik Job Board",
+   "category": "Sales",
+   "type": "",
+   "location": "Europe",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-01T14:00:35+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-sales-specialist-cloud-dach-rubrik-job-board-1138389",
+   "source": "Remote OK",
+   "excerpt": "Â About the Team & Role Rubrik's Product Line Sales organisation drives focused growth across Rubrik's specialised workloads. The Cloud Product Line Sales team owns the cloud data protection and cyber recovery business across AWS, Azure,..."
+  },
+  {
+   "id": "Remote OK-1138383",
+   "title": "Market Specialist",
+   "company": "Quinto",
+   "category": "Other",
+   "type": "",
+   "location": "Anywhere",
+   "salary": "$40,000 - $50,000",
+   "tags": [
+    "other",
+    "analyst",
+    "crypto",
+    "finance"
+   ],
+   "posted": "2026-12-01T10:49:40+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-market-specialist-quinto-1138383",
+   "source": "Remote OK",
+   "excerpt": "To apply for this position, please complete our online application form: https://quintoltd.com/work/11 Quinto Capital is an international company focused on digital assets, financial markets, market research, and data-driven trading..."
+  },
+  {
+   "id": "Remote OK-1138382",
+   "title": "Senior Customer Success Manager",
+   "company": "Abnormal",
+   "category": "Customer Support",
+   "type": "",
+   "location": "UK Only",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-01T09:20:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-abnormal-1138382",
+   "source": "Remote OK",
+   "excerpt": "About the Role As a Senior Customer Success Manager, you will independently manage strategic customer relationships and ensure long-term value realization across a portfolio of mid-market and enterprise accounts. You will lead success..."
+  },
+  {
+   "id": "Remote OK-1138381",
+   "title": "Staff Data Scientist - Core Revenue Retention",
+   "company": "HighLevel",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
+   "salary": "$190,000 - $230,000",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-01T08:20:40+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
+   "source": "Remote OK",
+   "excerpt": "About HighLevel: HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling..."
+  },
+  {
+   "id": "Remote OK-1138380",
+   "title": "Compliance Engineer",
+   "company": "TRM Labs",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-01T03:20:47+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380",
+   "source": "Remote OK",
+   "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct..."
   },
   {
    "id": "Remote OK-1138379",
@@ -1250,22 +1679,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-district-manager-snowflake-1138366",
    "source": "Remote OK",
    "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you..."
-  },
-  {
-   "id": "Remote OK-1138365",
-   "title": "Japanese Multimedia Content Reviewer (Apps/Gaming)",
-   "company": "Welo Data",
-   "category": "Marketing",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-11-30T17:00:39+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-japanese-multimedia-content-reviewer-apps-gaming-welo-data-1138365",
-   "source": "Remote OK",
-   "excerpt": "As a trusted global transformation partner, Welocalize accelerates the global business journey by enabling brands and companies to reach, engage, and grow international audiences. Welocalize delivers multilingual content transformation..."
   },
   {
    "id": "Remote OK-1138363",
@@ -1479,22 +1892,6 @@
    "excerpt": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely..."
   },
   {
-   "id": "Remote OK-1138343",
-   "title": "Fieldglass/Beeline/VNDLY Technology Consultant",
-   "company": "Allegis Global Solutions",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-29T03:40:44+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-fieldglass-beeline-vndly-technology-consultant-allegis-global-solutions-1138343",
-   "source": "Remote OK",
-   "excerpt": "Company Description Quantum Work Advisory, a dynamic and innovative subsidiary of Allegis Group, specializes in workforce technology and workforce transformation advisory services. Supported by Allegis Group's 40-year legacy and $15..."
-  },
-  {
    "id": "Remote OK-1138342",
    "title": "Regional Payroll Director, Americas",
    "company": "NielsenIQ",
@@ -1555,22 +1952,6 @@
    ],
    "posted": "2026-11-29T00:20:38+00:00",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
-   "source": "Remote OK",
-   "excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from..."
-  },
-  {
-   "id": "Remote OK-1138332",
-   "title": "Senior Full-stack Engineer (Python/React) - Advertising",
-   "company": "Truelogic Software",
-   "category": "Exec",
-   "type": "",
-   "location": "Latin America",
-   "salary": "",
-   "tags": [
-    "exec"
-   ],
-   "posted": "2026-11-29T00:00:47+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
    "source": "Remote OK",
    "excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from..."
   },
@@ -1930,22 +2311,6 @@
    "excerpt": "About us HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven..."
   },
   {
-   "id": "Remote OK-1138227",
-   "title": "Account Manager II",
-   "company": "HighLevel",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-27T09:00:38+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227",
-   "source": "Remote OK",
-   "excerpt": "About us HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven..."
-  },
-  {
    "id": "Remote OK-1138226",
    "title": "Area Sales Representative",
    "company": "Intuitive",
@@ -1960,22 +2325,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-area-sales-representative-intuitive-1138226",
    "source": "Remote OK",
    "excerpt": "Company Description It started with a simple idea: what if surgery could be less invasive and recovery less painful? Nearly 30 years later, that question still fuels everything we do at Intuitive . As a global leader in robotic-assisted..."
-  },
-  {
-   "id": "Remote OK-1138225",
-   "title": "Strategic Account Manager - Louisiana and Mississippi",
-   "company": "AbbVie",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "$80,000 - $140,000",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-27T07:20:39+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-manager-louisiana-and-mississippi-abbvie-1138225",
-   "source": "Remote OK",
-   "excerpt": "Company Description About AbbVie At Allergan Aesthetics, an AbbVie company, we develop, manufacture, and market a portfolio of leading aesthetics brands and products. Our aesthetics portfolio includes facial injectables, body contouring,..."
   },
   {
    "id": "Remote OK-1138224",
@@ -2090,22 +2439,6 @@
    "excerpt": "Company Description Experian is a global data and technology company, powering opportunities for people and businesses around the world. We help to redefine lending practices, uncover and prevent fraud, simplify healthcare, create..."
   },
   {
-   "id": "Remote OK-1138215",
-   "title": "Bilingual French Support Representative - Streaming Services",
-   "company": "Sutherland",
-   "category": "Customer Support",
-   "type": "",
-   "location": "Canada Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-27T04:01:13+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-bilingual-french-support-representative-streaming-services-sutherland-1138215",
-   "source": "Remote OK",
-   "excerpt": "Company Description Weâre Sutherland and weâre now seeking enthusiastic and people-oriented individuals to join our dynamic team in supporting customers of one of our customers, a global giant in the streaming media and entertainment..."
-  },
-  {
    "id": "Remote OK-1138214",
    "title": "Subsidiary General Ledger Accountant",
    "company": "Vultr",
@@ -2186,489 +2519,6 @@
    "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted..."
   },
   {
-   "id": "Remote OK-1138209",
-   "title": "Senior Forward Deployed Engineer (United States)",
-   "company": "Coder Technologies Inc.",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$160,000 - $246,000",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-27T02:00:43+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-united-states-coder-technologies-inc-1138209",
-   "source": "Remote OK",
-   "excerpt": "We are looking for a Senior Forward Deployed Engineer to join the Customer Solutions team. You will be the technical authority embedded with our most complex customers, guiding them through deployment, architecture, onboarding, and the..."
-  },
-  {
-   "id": "Remote OK-1138208",
-   "title": "Associate, External Resource Management",
-   "company": "Snowflake",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$75,000 - $98,700",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-27T01:40:38+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-associate-external-resource-management-snowflake-1138208",
-   "source": "Remote OK",
-   "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you..."
-  },
-  {
-   "id": "Remote OK-1138207",
-   "title": "Senior Account Executive (US West)",
-   "company": "Coder Technologies Inc.",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "$123,000 - $167,000",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-27T01:20:36+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207",
-   "source": "Remote OK",
-   "excerpt": "Coder is looking for a Senior Account Executive to grow our diverse customer base. Youâll help bring Coderâs platform to some of the largest companies in the world, who are focused on executing AI-centric software development at scale...."
-  },
-  {
-   "id": "Remote OK-1138205",
-   "title": "VP of Brand and Communications",
-   "company": "Oscilar",
-   "category": "Marketing",
-   "type": "",
-   "location": "US Only",
-   "salary": "$293,500 - $329,600",
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-11-27T00:40:38+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205",
-   "source": "Remote OK",
-   "excerpt": "About Oscilar Oscilar is building the Agentic Risk Platformâ¢ for banks and fintechs , reimagining how financial institutions manage fraud, credit risk, compliance and onboarding in the AI era. Our platform brings decisioning, data and AI..."
-  },
-  {
-   "id": "Remote OK-1138202",
-   "title": "Senior Software Developer",
-   "company": "Loopio Inc.",
-   "category": "Dev",
-   "type": "",
-   "location": "Toronto",
-   "salary": "$125,300 - $167,000",
-   "tags": [
-    "dev",
-    "design",
-    "amazon",
-    "react"
-   ],
-   "posted": "2026-11-27T00:00:03+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-developer-loopio-inc-1138202",
-   "source": "Remote OK",
-   "excerpt": "Take your career to new heights with Loopio! ðâ¨ Loopio is a workplace that unleashes learning & growth opportunities for our Loopers. We provide autonomous, challenging work that allows each employee to master their craft. We attract..."
-  },
-  {
-   "id": "Remote OK-1138198",
-   "title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
-   "company": "Snowflake",
-   "category": "Sales",
-   "type": "",
-   "location": "Europe",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-26T15:40:28+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198",
-   "source": "Remote OK",
-   "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you..."
-  },
-  {
-   "id": "Remote OK-1138196",
-   "title": "District Manager, Majors Financial Services",
-   "company": "Snowflake",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "$190,000 - $249,375",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-26T15:20:17+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-district-manager-majors-financial-services-snowflake-1138196",
-   "source": "Remote OK",
-   "excerpt": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you..."
-  },
-  {
-   "id": "Remote OK-1138195",
-   "title": "MSP Account Executive - DACH",
-   "company": "Rubrik Job Board",
-   "category": "Sales",
-   "type": "",
-   "location": "Europe",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-26T15:00:15+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-msp-account-executive-dach-rubrik-job-board-1138195",
-   "source": "Remote OK",
-   "excerpt": "Â About the Team & Role Managed service providers are how thousands of organisations, from hospitals to public bodies to financial institutions, run and protect their data, and Rubrik's MSP team helps those providers deliver cyber..."
-  },
-  {
-   "id": "Remote OK-1138193",
-   "title": "Account Executive, Japan",
-   "company": "Socket",
-   "category": "Sales",
-   "type": "",
-   "location": "Asia",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-26T14:20:41+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-japan-socket-1138193",
-   "source": "Remote OK",
-   "excerpt": "About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love..."
-  },
-  {
-   "id": "Remote OK-1138192",
-   "title": "Director, Demand Generation",
-   "company": "ClickUp",
-   "category": "Marketing",
-   "type": "",
-   "location": "US Only",
-   "salary": "$235,000 - $302,000",
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-11-26T14:00:17+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192",
-   "source": "Remote OK",
-   "excerpt": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is..."
-  },
-  {
-   "id": "Remote OK-1138191",
-   "title": "Senior Service Delivery Manager",
-   "company": "Vultr",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "$150,000 - $160,000",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-26T13:40:15+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-service-delivery-manager-vultr-1138191",
-   "source": "Remote OK",
-   "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted..."
-  },
-  {
-   "id": "Remote OK-1138190",
-   "title": "Service Delivery Manager",
-   "company": "Vultr",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "$135,000 - $150,000",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-26T13:20:14+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-service-delivery-manager-vultr-1138190",
-   "source": "Remote OK",
-   "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted..."
-  },
-  {
-   "id": "Remote OK-1138189",
-   "title": "Customer Success Manager",
-   "company": "Outmarket AI",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-26T13:00:26+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189",
-   "source": "Remote OK",
-   "excerpt": "About Outmarket Outmarket is an AI-powered platform purpose-built for commercial insurance agencies. We help brokers, MGAs, and carriers extract insights, automate workflows, and move faster by turning unstructured data into action. Our..."
-  },
-  {
-   "id": "Remote OK-1138188",
-   "title": "Support Operations Lead",
-   "company": "Zip",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-26T12:40:29+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188",
-   "source": "Remote OK",
-   "excerpt": "About Zip Zip is the AI platform for enterprise procurement â built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources..."
-  },
-  {
-   "id": "Remote OK-1138187",
-   "title": "Senior Frontend Engineer",
-   "company": "LastPass",
-   "category": "Programming",
-   "type": "",
-   "location": "Europe",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T12:20:12+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-lastpass-1138187",
-   "source": "Remote OK",
-   "excerpt": "About LastPass LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than 100,000 businesses and millions..."
-  },
-  {
-   "id": "Remote OK-1138186",
-   "title": "Customer Service Representative",
-   "company": "Vultr",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-26T12:00:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-customer-service-representative-vultr-1138186",
-   "source": "Remote OK",
-   "excerpt": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted..."
-  },
-  {
-   "id": "Remote OK-1138184",
-   "title": "Enterprise Sales Engineer - Germany",
-   "company": "Datadog",
-   "category": "Devops",
-   "type": "",
-   "location": "Europe",
-   "salary": "",
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-11-26T11:20:12+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-germany-datadog-1138184",
-   "source": "Remote OK",
-   "excerpt": "As an Enterprise Sales Engineer, you will provide technical expertise through sales presentations, product demonstrations, and supporting technical evaluations (POVs). Sales Engineers help qualify and close opportunities with customers and..."
-  },
-  {
-   "id": "Remote OK-1138183",
-   "title": "Staff Compliance Engineer",
-   "company": "LiveKit",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "$230,000 - $275,000",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-11-26T11:00:14+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
-   "source": "Remote OK",
-   "excerpt": "About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit..."
-  },
-  {
-   "id": "Remote OK-1138182",
-   "title": "Sr Dynamics 365 App Developer (remote)",
-   "company": "Protective Life",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$84,000 - $125,000",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T10:40:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
-   "source": "Remote OK",
-   "excerpt": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and..."
-  },
-  {
-   "id": "Remote OK-1138181",
-   "title": "Senior Energy Markets Analyst, PJM",
-   "company": "Voltus",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$98,000 - $120,000",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T10:20:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181",
-   "source": "Remote OK",
-   "excerpt": "Voltus runs demand response programs across North American wholesale markets and utilities. As the Senior Energy Markets Analyst for PJM, you will own our PJM utility programs end to end. You will run one established utility program and..."
-  },
-  {
-   "id": "Remote OK-1138178",
-   "title": "Sales Engineer",
-   "company": "Ethena",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$125,000 - $150,000",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T09:20:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sales-engineer-ethena-1138178",
-   "source": "Remote OK",
-   "excerpt": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and..."
-  },
-  {
-   "id": "Remote OK-1138177",
-   "title": "Senior Director, Client Service (FIT)",
-   "company": "Bounteous",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T09:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-director-client-service-fit-bounteous-1138177",
-   "source": "Remote OK",
-   "excerpt": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms,..."
-  },
-  {
-   "id": "Remote OK-1138175",
-   "title": "Senior Accountant",
-   "company": "Ethena",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$115,000 - $135,000",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T08:20:13+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175",
-   "source": "Remote OK",
-   "excerpt": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and..."
-  },
-  {
-   "id": "Remote OK-1138174",
-   "title": "Senior Engineering Manager - Agentic Products",
-   "company": "Spotify",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T08:00:13+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-agentic-products-spotify-1138174",
-   "source": "Remote OK",
-   "excerpt": "The Personalization team makes deciding what to play next easier and more enjoyable for every listener. From Blend to Discover Weekly, weâre behind some of Spotifyâs most-loved features. We built them by understanding the world of..."
-  },
-  {
-   "id": "Remote OK-1138173",
-   "title": "Director of Software Engineering",
-   "company": "Warner Music Group",
-   "category": "Programming",
-   "type": "",
-   "location": "Canada Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T07:40:15+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
-   "source": "Remote OK",
-   "excerpt": "At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into..."
-  },
-  {
-   "id": "Remote OK-1138172",
-   "title": "Partner Solution Architect, Partner Center of Excellence",
-   "company": "agiloft",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T07:20:14+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-partner-solution-architect-partner-center-of-excellence-agiloft-1138172",
-   "source": "Remote OK",
-   "excerpt": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible..."
-  },
-  {
-   "id": "Remote OK-1138171",
-   "title": "Head of Professional Services, NICE",
-   "company": "TTEC Digital",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-11-26T07:00:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171",
-   "source": "Remote OK",
-   "excerpt": "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. As the..."
-  },
-  {
-   "id": "Remote OK-1138170",
-   "title": "Developer Advocate - Network APIs",
-   "company": "aduna",
-   "category": "Marketing",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-11-26T06:40:33+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170",
-   "source": "Remote OK",
-   "excerpt": "All Together, Extraordinary adunaglobal.com Aduna is the Connector of networks, bringing together leading telecom operators and technology partners to simplify global access to Network APIs. Through a single, unified platform, we enable..."
-  },
-  {
-   "id": "Remote OK-1138169",
-   "title": "Enterprise Account Executive - Western US",
-   "company": "agiloft",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-26T06:20:11+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-western-us-agiloft-1138169",
-   "source": "Remote OK",
-   "excerpt": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible..."
-  },
-  {
-   "id": "Remote OK-1138168",
-   "title": "Sales Director - Quality",
-   "company": "Veeva Systems",
-   "category": "Sales",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-11-26T06:00:13+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sales-director-quality-veeva-systems-1138168",
-   "source": "Remote OK",
-   "excerpt": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our..."
-  },
-  {
    "id": "Remotive-2091212",
    "title": "Produktspezialist:in (German-speaking)",
    "company": "Creative Force",
@@ -2710,7 +2560,7 @@
    "id": "Remotive-2091177",
    "title": "Content Reviewer - United States",
    "company": "TELUS Digital",
-   "category": "All others",
+   "category": "All Others",
    "type": "Part Time",
    "location": "USA",
    "salary": "$14/hour",
