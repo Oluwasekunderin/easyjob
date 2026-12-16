@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-16T16:55:48+00:00",
+ "updated": "2026-12-16T23:53:35+00:00",
  "jobs": [
+  {
+   "id": "Arbeitnow-remote-senior-data-engineer-berlin-449540",
+   "title": "Senior Data Engineer (w/m/d) - Berlin",
+   "company": "Arsipa GmbH",
+   "category": "Arsipa GmbH",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Arsipa GmbH",
+    "Remote"
+   ],
+   "posted": "2026-12-16T21:31:44+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
+   "source": "Arbeitnow",
+   "excerpt": "Du möchtest moderne Datenplattformen weiterentwickeln, zuverlässige Datenpipelines gestalten und KI gezielt für hochwertiges Engineering einsetzen? Dann suchen wir Dich zum nächstmöglichen Zeitpunkt als: Data Engineer (w/m/d) – Berlin Als..."
+  },
+  {
+   "id": "Arbeitnow-devops-engineer-munich-345668",
+   "title": "DevOps Engineer (m/w/d)",
+   "company": "Alphapet Ventures GmbH",
+   "category": "Remote",
+   "type": "Unbefristeter Arbeitsvertrag",
+   "location": "Munich",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "System and Network Administration"
+   ],
+   "posted": "2026-12-16T17:00:49+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668",
+   "source": "Arbeitnow",
+   "excerpt": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland (oder München) Dein Beitrag zu mehr gesunden Näpfen . Hinter jedem gefüllten Napf steckt Technik, die funktioniert. Du hältst ERP, B2B-Shop und GitLab..."
+  },
+  {
+   "id": "Arbeitnow-istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+   "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
+   "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
+   "category": "Remote",
+   "type": "Unbefristeter Arbeitsvertrag",
+   "location": "Berlin",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Quality Assurance",
+    "Inspection"
+   ],
+   "posted": "2026-12-16T16:30:54+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
+   "source": "Arbeitnow",
+   "excerpt": "Du übersetzt fachliche Anforderungen in durchdachte Testfälle und dokumentierst Fehler so, dass Entwicklungsteams direkt damit arbeiten können. Dein Schwerpunkt liegt im fachlichen Systemtest von Webanwendungen . Der erste Einsatz ist in..."
+  },
+  {
+   "id": "Arbeitnow-client-success-manager-100-remote-hanover-137673",
+   "title": "Client Success Manager - 100% Remote (m/w/d)",
+   "company": "Digistore24",
+   "category": "Remote",
+   "type": "Unbefristeter Arbeitsvertrag",
+   "location": "Hanover",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Customer Service"
+   ],
+   "posted": "2026-12-16T16:30:54+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-137673",
+   "source": "Arbeitnow",
+   "excerpt": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in..."
+  },
   {
    "id": "Arbeitnow-senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
    "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
@@ -34,6 +103,146 @@
    "url": "https://www.arbeitnow.com/jobs/companies/kluuu/praktikum-marketing-growth-cologne-265038",
    "source": "Arbeitnow",
    "excerpt": "Remote | Teilzeit oder Vollzeit | Unbezahlt | Bis zu 3 Monate Wir sind KLUUU , ein KI-Startup, das Lernmaterialien in Sekunden in interaktive Quizze verwandelt. Unser Ziel ist es, Lernen effizienter, interaktiver und zugänglicher zu..."
+  },
+  {
+   "id": "Jobicy-169500",
+   "title": "Medicare Investigator II",
+   "company": "Attain Talent",
+   "category": "Legal & Compliance",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:25:00+00:00",
+   "url": "https://jobicy.com/jobs/169500-medicare-investigator-ii",
+   "source": "Jobicy",
+   "excerpt": "Attain Talent seeks an Investigator to support investigative operations related to the Medicare Drug Price Negotiation Program, ensuring compliance with applicable program requirements and federal guidelines. This role is responsible for..."
+  },
+  {
+   "id": "Jobicy-169498",
+   "title": "Enterprise Account Executive- Western Canada",
+   "company": "Motive",
+   "category": "Sales",
+   "type": "Full Time",
+   "location": "Canada",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:24:42+00:00",
+   "url": "https://jobicy.com/jobs/169498-enterprise-account-executive-western-canada",
+   "source": "Jobicy",
+   "excerpt": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles,..."
+  },
+  {
+   "id": "Jobicy-169497",
+   "title": "Senior Director, Product Security",
+   "company": "1Password",
+   "category": "Cybersecurity",
+   "type": "Full Time",
+   "location": "Canada, USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:24:19+00:00",
+   "url": "https://jobicy.com/jobs/169497-senior-director-product-security",
+   "source": "Jobicy",
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At..."
+  },
+  {
+   "id": "Jobicy-169494",
+   "title": "Enterprise Account Executive- Quebec",
+   "company": "Motive",
+   "category": "Sales",
+   "type": "Full Time",
+   "location": "Canada",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:23:51+00:00",
+   "url": "https://jobicy.com/jobs/169494-enterprise-account-executive-quebec",
+   "source": "Jobicy",
+   "excerpt": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles,..."
+  },
+  {
+   "id": "Jobicy-169492",
+   "title": "Senior Self-Serve Campaigns Manager",
+   "company": "1Password",
+   "category": "Marketing & Sales",
+   "type": "Full Time",
+   "location": "Canada, USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:23:47+00:00",
+   "url": "https://jobicy.com/jobs/169492-senior-self-serve-campaigns-manager",
+   "source": "Jobicy",
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At..."
+  },
+  {
+   "id": "Jobicy-169491",
+   "title": "Client Experience Director",
+   "company": "Attain Talent",
+   "category": "Project & Program Management",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:23:43+00:00",
+   "url": "https://jobicy.com/jobs/169491-client-experience-director",
+   "source": "Jobicy",
+   "excerpt": "The Client Experience Department is at the heart of our service delivery model. Acting as the command center for client engagement, event planning, and on-site execution, the team ensures that every project reflects standards of..."
+  },
+  {
+   "id": "Jobicy-169489",
+   "title": "Director, Enterprise and Strategic Implementation",
+   "company": "Motive",
+   "category": "Project & Program Management",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:23:39+00:00",
+   "url": "https://jobicy.com/jobs/169489-director-enterprise-and-strategic-implementation",
+   "source": "Jobicy",
+   "excerpt": "Who we are: Motive empowers the people who run physical operations with tools to make their work safer, more productive, and more profitable. For the first time ever, safety, operations and finance teams can manage their drivers, vehicles,..."
+  },
+  {
+   "id": "Jobicy-169487",
+   "title": "Physical Therapist (PT)",
+   "company": "Adaptive Home Health",
+   "category": "Healthcare & Medical",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:23:35+00:00",
+   "url": "https://jobicy.com/jobs/169487-physical-therapist-pt",
+   "source": "Jobicy",
+   "excerpt": "Seeking Physical Therapists in the Home Health setting Per-Visit Rates: $75.00 per point $100,000-$130,000/annual Who We Are: Who We Are: Adaptive Home Health is building a higher-acuity, patient-centered, skilled home health model across..."
+  },
+  {
+   "id": "Jobicy-169486",
+   "title": "Senior Developer, Device Trust",
+   "company": "1Password",
+   "category": "Software Engineering",
+   "type": "Full Time",
+   "location": "Canada, USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:23:32+00:00",
+   "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
+   "source": "Jobicy",
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At..."
+  },
+  {
+   "id": "Jobicy-169485",
+   "title": "Case Resolution Analyst",
+   "company": "Attain Talent",
+   "category": "Customer Support & Success",
+   "type": "Full Time",
+   "location": "USA",
+   "salary": "",
+   "tags": [],
+   "posted": "2026-12-16T15:23:28+00:00",
+   "url": "https://jobicy.com/jobs/169485-case-resolution-analyst",
+   "source": "Jobicy",
+   "excerpt": "Attain Talent seeks a Case Resolution Analyst to support the review and resolution of passenger inquiries related to enrollment and vetting-related disqualifications, including the issuance of notifications and responses to requests for..."
   },
   {
    "id": "Arbeitnow-account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
@@ -104,125 +313,6 @@
    "excerpt": "Bei nutri+ glauben wir an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern engagieren uns aktiv für den Tierschutz. Unser Online-Shop..."
   },
   {
-   "id": "Arbeitnow-senior-product-manager-munich-125051",
-   "title": "Senior Product Manager (m/f/d)",
-   "company": "Alphapet Ventures GmbH",
-   "category": "Remote",
-   "type": "Freelancer / Independent Contractor",
-   "location": "Munich",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Product Management"
-   ],
-   "posted": "2026-12-16T14:00:42+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/senior-product-manager-munich-125051",
-   "source": "Arbeitnow",
-   "excerpt": "Join our team Freelance contract, project-based, until July 2027 (extension possible), remote in Germany or in Belgium Your job for healthier pet food: give a brand its next chapter. Better products for dogs and cats start with someone who..."
-  },
-  {
-   "id": "Arbeitnow-ai-project-manager-munich-326013",
-   "title": "AI & Project Manager (m/w/d)",
-   "company": "Alphapet Ventures GmbH",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Munich",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Project Management"
-   ],
-   "posted": "2026-12-16T14:00:42+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/ai-project-manager-munich-326013",
-   "source": "Arbeitnow",
-   "excerpt": "Werde Teil unseres Teams Festanstellung, unbefristet, Voll- oder Teilzeit, Remote in Deutschland (oder München) Von der Chance zur Automation: Dein Impact für gesunde Tiernahrung. Hinter jeder unserer Premium-Marken stehen Teams, die..."
-  },
-  {
-   "id": "Arbeitnow-devops-engineer-munich-354506",
-   "title": "DevOps Engineer (m/f/d)",
-   "company": "Alphapet Ventures GmbH",
-   "category": "Remote",
-   "type": "Permanent Employment",
-   "location": "Munich",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ],
-   "posted": "2026-12-16T14:00:42+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
-   "source": "Arbeitnow",
-   "excerpt": "Join our team Permanent, full-time, remote in Germany (or Munich) Your contribution to more healthy bowls . Behind every full bowl stands technology that works. You keep ERP, B2B shop and GitLab stable and secure. You work independently..."
-  },
-  {
-   "id": "Arbeitnow-e-commerce-manager-onlineshop-und-digitales-wachstum-vollzeit-ab-sofort-berlin-371374",
-   "title": "E-Commerce Manager (m/w/d) Onlineshop und digitales Wachstum | Vollzeit | ab sofort",
-   "company": "Pets Nature GmbH",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Online Marketing"
-   ],
-   "posted": "2026-12-16T13:00:53+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/pets-nature-gmbh/e-commerce-manager-onlineshop-und-digitales-wachstum-vollzeit-ab-sofort-berlin-371374",
-   "source": "Arbeitnow",
-   "excerpt": "„Wir verstehen Tiere“ ist unsere Unternehmensphilosophie. Seit 1999 entwickeln und vertreiben wir hochwertige, artgerechte Ernährung für Katzen und Hunde. Zu unseren eigenen Marken gehören unter anderem Lucky Lou, Lucky Jim, catz finefood,..."
-  },
-  {
-   "id": "Arbeitnow-remote-director-public-sector-uki-86188",
-   "title": "Director, Public Sector – UK&I",
-   "company": "veeamsoftware",
-   "category": "Sales Management",
-   "type": "",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Sales Management",
-    "EMEA 1000018"
-   ],
-   "posted": "2026-12-16T12:55:24+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-director-public-sector-uki-86188",
-   "source": "Arbeitnow",
-   "excerpt": "<div class=\"content-intro\"><div class=\"elementToProof\"> <p>Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of..."
-  },
-  {
-   "id": "Arbeitnow-e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
-   "title": "E-Commerce Consultant (m/w/d) Remote oder vor Ort in Düsseldorf",
-   "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Online Marketing"
-   ],
-   "posted": "2026-12-16T12:32:03+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
-   "source": "Arbeitnow",
-   "excerpt": "Zur Verstärkung unseres Teams suchen wir eine/n E-Commerce Consultant (m/w/d), der/die unsere Kunden strategisch berät und ihre Onlineshops aus Marketing-Sicht weiterentwickelt. Wir als Agentur sind bekannt für unsere maßgeschneiderten und..."
-  },
-  {
-   "id": "Arbeitnow-projektmanager-e-commerce-berlin-408039",
-   "title": "Projektmanager E-Commerce (m/w/d)",
-   "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Online Marketing"
-   ],
-   "posted": "2026-12-16T12:32:03+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/projektmanager-e-commerce-berlin-408039",
-   "source": "Arbeitnow",
-   "excerpt": "Zur Verstärkung unseres Teams suchen wir eine/n Projektmanager/in (m/w/d), der/die unsere Kundenprojekte rund um Shopify-Onlineshops plant, koordiniert und eng mit unseren Kunden begleitet. Wir als Agentur sind bekannt für unsere..."
-  },
-  {
    "id": "Arbeitnow-data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
    "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
    "company": "nowon AG",
@@ -238,56 +328,6 @@
    "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
    "source": "Arbeitnow",
    "excerpt": "Data & ML Engineer About nowon We're nowon AG , an early-stage Swiss deep-tech startup backed by Innosuisse and leading music industry investors. Our mission is to reimagine how music usage is identified, reported, and attributed, enabling..."
-  },
-  {
-   "id": "Arbeitnow-remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-365535",
-   "title": "Werkstudent (m/w/d) – Finance & Beratung (unternehmerisch, leistungsbasiert)",
-   "company": "Kevin Kehr",
-   "category": "Remote",
-   "type": "Entry",
-   "location": "Homeoffice",
-   "salary": "",
-   "tags": [
-    "Remote"
-   ],
-   "posted": "2026-12-16T12:31:32+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/kevin-kehr/remote-werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-365535",
-   "source": "Arbeitnow",
-   "excerpt": "Du studierst und willst mehr als einen „Nebenjob“? Du willst Verantwortung, klare Ziele und ein Umfeld, in dem Leistung zählt? Dann ist diese Werkstudentenrolle dein Einstieg in die Finanzberatung, mit strukturiertem Onboarding, Coaching..."
-  },
-  {
-   "id": "Arbeitnow-remote-senior-sap-consultant-schwerpunkt-pp-ulm-4796",
-   "title": "Senior SAP Consultant - Schwerpunkt PP (m/w/d)",
-   "company": "cigus GmbH",
-   "category": "Business Partner",
-   "type": "Experienced",
-   "location": "Homeoffice",
-   "salary": "",
-   "tags": [
-    "Business Partner",
-    "Remote"
-   ],
-   "posted": "2026-12-16T12:31:28+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/remote-senior-sap-consultant-schwerpunkt-pp-ulm-4796",
-   "source": "Arbeitnow",
-   "excerpt": "Hochtechnologie und Innovation... …aktiv mitgestalten und vorantreiben – für diese Position suchen wir eine engagierte Persönlichkeit (m/w/d), die mit Ideenreichtum, Verantwortungsbewusstsein und fachlicher Kompetenz überzeugt. Als..."
-  },
-  {
-   "id": "Arbeitnow-remote-senior-sps-softwareentwickler-codesys-v3-ulm-94014",
-   "title": "Senior SPS-Softwareentwickler CODESYS V3 (m/w/d)",
-   "company": "cigus GmbH",
-   "category": "Entwicklung",
-   "type": "Mid",
-   "location": "Homeoffice",
-   "salary": "",
-   "tags": [
-    "Entwicklung",
-    "Remote"
-   ],
-   "posted": "2026-12-16T12:31:28+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/remote-senior-sps-softwareentwickler-codesys-v3-ulm-94014",
-   "source": "Arbeitnow",
-   "excerpt": "Hochtechnologie und Innovation... …aktiv mitgestalten und vorantreiben – für diese Position suchen wir eine engagierte Persönlichkeit (m/w/d), die mit Ideenreichtum, Verantwortungsbewusstsein und fachlicher Kompetenz überzeugt. Als..."
   },
   {
    "id": "Jobicy-169481",
@@ -850,227 +890,6 @@
    "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
   },
   {
-   "id": "Jobicy-169434",
-   "title": "Director, Talent Intelligence and Early Careers",
-   "company": "Headway.co",
-   "category": "HR & Recruiting",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:39:47+00:00",
-   "url": "https://jobicy.com/jobs/169434-director-talent-intelligence-and-early-careers",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169433",
-   "title": "Senior Security Engineer (Infrastructure)",
-   "company": "Headway.co",
-   "category": "Cybersecurity",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:39:45+00:00",
-   "url": "https://jobicy.com/jobs/169433-senior-security-engineer-infrastructure",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169431",
-   "title": "Senior Software Engineer - Infrastructure",
-   "company": "Headway.co",
-   "category": "DevOps & Infrastructure",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:39:42+00:00",
-   "url": "https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169429",
-   "title": "Staff Product Manager, Provider Activation",
-   "company": "Headway.co",
-   "category": "Product & Operations",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:39:40+00:00",
-   "url": "https://jobicy.com/jobs/169429-staff-product-manager-provider-activation",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169427",
-   "title": "Senior Strategic Finance Manager",
-   "company": "Headway.co",
-   "category": "Finance & Accounting",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:39:37+00:00",
-   "url": "https://jobicy.com/jobs/169427-senior-strategic-finance-manager-2",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169425",
-   "title": "Strategic Finance Manager",
-   "company": "Headway.co",
-   "category": "Finance & Accounting",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:38:54+00:00",
-   "url": "https://jobicy.com/jobs/169425-strategic-finance-manager-4",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169423",
-   "title": "Staff Technical Recruiter",
-   "company": "Headway.co",
-   "category": "HR & Recruiting",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:38:52+00:00",
-   "url": "https://jobicy.com/jobs/169423-staff-technical-recruiter",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169421",
-   "title": "Business Development Lead, Care Partnerships",
-   "company": "Headway.co",
-   "category": "Business Development",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:38:49+00:00",
-   "url": "https://jobicy.com/jobs/169421-business-development-lead-care-partnerships",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169418",
-   "title": "Principal, Safety and Risk Management",
-   "company": "Headway.co",
-   "category": "Healthcare & Medical",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:38:47+00:00",
-   "url": "https://jobicy.com/jobs/169418-principal-safety-and-risk-management",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Jobicy-169415",
-   "title": "Lifecycle Marketing Manager, Provider Experience",
-   "company": "Headway.co",
-   "category": "Marketing & Sales",
-   "type": "Full Time",
-   "location": "USA",
-   "salary": "",
-   "tags": [],
-   "posted": "2026-12-16T10:38:08+00:00",
-   "url": "https://jobicy.com/jobs/169415-lifecycle-marketing-manager-provider-experience",
-   "source": "Jobicy",
-   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
-  },
-  {
-   "id": "Arbeitnow-remote-major-account-executive-netherlands-public-sector-190325",
-   "title": "Major Account Executive, Netherlands Public Sector",
-   "company": "gitlab",
-   "category": "EMEA - Enterprise",
-   "type": "",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "EMEA - Enterprise"
-   ],
-   "posted": "2026-12-16T09:55:25+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-major-account-executive-netherlands-public-sector-190325",
-   "source": "Arbeitnow",
-   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
-  },
-  {
-   "id": "Arbeitnow-remote-strategic-account-executive-spain-428522",
-   "title": "Strategic Account Executive - Spain",
-   "company": "gitlab",
-   "category": "EMEA - Enterprise",
-   "type": "",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "EMEA - Enterprise"
-   ],
-   "posted": "2026-12-16T09:55:24+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-strategic-account-executive-spain-428522",
-   "source": "Arbeitnow",
-   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
-  },
-  {
-   "id": "Arbeitnow-remote-senior-renewals-manager-germany-265353",
-   "title": "Senior Renewals Manager - Germany",
-   "company": "gitlab",
-   "category": "Renewals",
-   "type": "",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Renewals"
-   ],
-   "posted": "2026-12-16T09:55:24+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-senior-renewals-manager-germany-265353",
-   "source": "Arbeitnow",
-   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
-  },
-  {
-   "id": "Arbeitnow-remote-senior-renewals-manager-france-52714",
-   "title": "Senior Renewals Manager - France",
-   "company": "gitlab",
-   "category": "Renewals",
-   "type": "",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Renewals"
-   ],
-   "posted": "2026-12-16T09:55:24+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-senior-renewals-manager-france-52714",
-   "source": "Arbeitnow",
-   "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
-  },
-  {
-   "id": "Arbeitnow-remote-teamleider-werktuigbouwkundige-installaties-barneveld-384081",
-   "title": "Teamleider Werktuigbouwkundige Installaties",
-   "company": "VDK Groep B.V.",
-   "category": "Management & Staff",
-   "type": "Mid",
-   "location": "Werken op afstand",
-   "salary": "",
-   "tags": [
-    "Management & Staff",
-    "Remote"
-   ],
-   "posted": "2026-12-16T06:31:47+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/remote-teamleider-werktuigbouwkundige-installaties-barneveld-384081",
-   "source": "Arbeitnow",
-   "excerpt": "Teamleider Werktuigbouwkundige Installaties Ben jij een ervaren installatietechnicus die klaar is voor een leidinggevende rol? Of geef je al leiding aan monteurs en wil je meer verantwoordelijkheid binnen de werktuigbouwkundige..."
-  },
-  {
    "id": "Remote OK-1139015",
    "title": "Staff Engineer AI Native Commerce",
    "company": "Reign",
@@ -1438,22 +1257,6 @@
    ],
    "posted": "2026-12-15T03:20:20+00:00",
    "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
-   "source": "Remote OK",
-   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of..."
-  },
-  {
-   "id": "Remote OK-1138974",
-   "title": "Engineering - Internal AI Transformation",
-   "company": "ElevenLabs",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-15T03:00:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
    "source": "Remote OK",
    "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of..."
   },
@@ -2716,22 +2519,6 @@
    "excerpt": "About Turing: Based in San Francisco, California, Turing is the worldâs leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways:..."
   },
   {
-   "id": "Remote OK-1138844",
-   "title": "Senior Security AI Solutions Engineer",
-   "company": "The Nielsen Company",
-   "category": "Devops",
-   "type": "",
-   "location": "US Only",
-   "salary": "$95,150 - $158,510",
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-10T05:00:17+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
-   "source": "Remote OK",
-   "excerpt": "Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is..."
-  },
-  {
    "id": "Remote OK-1138843",
    "title": "Sr. Financial Analyst",
    "company": "EVERSANA",
@@ -2762,6 +2549,38 @@
    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
    "source": "Remote OK",
    "excerpt": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve..."
+  },
+  {
+   "id": "Remote OK-1138838",
+   "title": "Enterprise Sales Engineer",
+   "company": "Rubrik Job Board",
+   "category": "Sales",
+   "type": "",
+   "location": "UK Only",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-10T03:00:24+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
+   "source": "Remote OK",
+   "excerpt": "Rubrik â Sales Engineer, Enterprise (UK) Rubrik's Sales and Sales Engineering organization is a united team of elite, cross-functional professionals helping companies build resilience against cyberattacks, malicious insiders, and..."
+  },
+  {
+   "id": "Remote OK-1138834",
+   "title": "Enterprise Architect - Cloud Solutions",
+   "company": "Coalfire",
+   "category": "Devops",
+   "type": "",
+   "location": "US Only",
+   "salary": "$145,000 - $242,000",
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-10T01:40:18+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
+   "source": "Remote OK",
+   "excerpt": "About Coalfire Â Coalfire is on a mission to make the world a safer place by solving our clientsâ hardest cybersecurity challenges. We work at the cutting edge of technology to advise, assess, automate, and ultimately help companies..."
   },
   {
    "id": "Remotive-2086540",
