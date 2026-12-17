@@ -1,6 +1,229 @@
 {
- "updated": "2026-12-16T23:53:35+00:00",
+ "updated": "2026-12-17T05:20:52+00:00",
  "jobs": [
+  {
+   "id": "Arbeitnow-remote-senior-sales-engineer-majors-germany-176094",
+   "title": "Senior Sales Engineer - Majors (Germany)",
+   "company": "Datadog",
+   "category": "Enterprise Sales Engineering",
+   "type": "",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Enterprise Sales Engineering"
+   ],
+   "posted": "2026-12-17T03:55:19+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-sales-engineer-majors-germany-176094",
+   "source": "Arbeitnow",
+   "excerpt": "<p>As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling..."
+  },
+  {
+   "id": "Arbeitnow-remote-ai-solution-architect-nurnberg-mittelfranken-188212",
+   "title": "AI Solution Architect (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Environment",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Environment",
+    "Transportation & Energy",
+    "Remote"
+   ],
+   "posted": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
+   "source": "Arbeitnow",
+   "excerpt": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-299764",
+   "title": "Senior Oracle Data Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Finance",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Finance",
+    "Remote"
+   ],
+   "posted": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-299764",
+   "source": "Arbeitnow",
+   "excerpt": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer..."
+  },
+  {
+   "id": "Arbeitnow-remote-detection-security-automation-engineer-bonn-459773",
+   "title": "Detection & Security Automation Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Defense & Public Security",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ],
+   "posted": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-459773",
+   "source": "Arbeitnow",
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der..."
+  },
+  {
+   "id": "Arbeitnow-remote-director-consulting-public-sector-karlsruhe-153602",
+   "title": "Director Consulting Public Sector (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Core Cluster Sales",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Core Cluster Sales",
+    "Remote"
+   ],
+   "posted": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-director-consulting-public-sector-karlsruhe-153602",
+   "source": "Arbeitnow",
+   "excerpt": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer..."
+  },
+  {
+   "id": "Arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
+   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Healthcare",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Healthcare",
+    "Remote"
+   ],
+   "posted": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
+   "source": "Arbeitnow",
+   "excerpt": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
+   "title": "Senior Business Analyst mit Transport/Logistik Erfahrung m/w/d",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Environment",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Environment",
+    "Transportation & Energy",
+    "Remote"
+   ],
+   "posted": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
+   "source": "Arbeitnow",
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der..."
+  },
+  {
+   "id": "Arbeitnow-remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
+   "title": "Engineering Manager, Infrastructure & Operations (all genders)",
+   "company": "Distribusion Technologies",
+   "category": "Technology",
+   "type": "Manager",
+   "location": "Remote job",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ],
+   "posted": "2026-12-17T00:31:33+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
+   "source": "Arbeitnow",
+   "excerpt": "About us Distribusion is the world’s leading ground transportation marketplace, giving travellers seamless online access to ground transportation, from search to ticket purchase. We have built a cutting-edge B2B technology platform that..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-application-security-engineer-all-genders-berlin-332780",
+   "title": "Senior Application Security Engineer (all genders)",
+   "company": "Distribusion Technologies",
+   "category": "Technology",
+   "type": "Experienced",
+   "location": "Remote job",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ],
+   "posted": "2026-12-17T00:31:33+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780",
+   "source": "Arbeitnow",
+   "excerpt": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects..."
+  },
+  {
+   "id": "Arbeitnow-remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274",
+   "title": "Lead Technical Product Manager, Rail Integrations (all genders)",
+   "company": "Distribusion Technologies",
+   "category": "Product",
+   "type": "Manager",
+   "location": "Remote job",
+   "salary": "",
+   "tags": [
+    "Product",
+    "Remote"
+   ],
+   "posted": "2026-12-17T00:31:33+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274",
+   "source": "Arbeitnow",
+   "excerpt": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-python-backend-engineer-berlin-410738",
+   "title": "Senior Python Backend Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "category": "Technology",
+   "type": "Experienced",
+   "location": "Remote job",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ],
+   "posted": "2026-12-17T00:31:29+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
+   "source": "Arbeitnow",
+   "excerpt": "Job Title: (Senior) Python Engineer (m/f/x) Location: EU (Remote) Who You’ll Work For: At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle..."
+  },
+  {
+   "id": "Arbeitnow-recruiter-fur-die-eisenbahn-gesucht-berlin-498087",
+   "title": "Recruiter (m/w/d) für die Eisenbahn gesucht!",
+   "company": "Auraport UG",
+   "category": "Remote",
+   "type": "Minijob (Geringfügige Beschäftigung)",
+   "location": "Berlin",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Recruitment and Selection"
+   ],
+   "posted": "2026-12-17T00:30:28+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/auraport-ug/recruiter-fur-die-eisenbahn-gesucht-berlin-498087",
+   "source": "Arbeitnow",
+   "excerpt": "Recruiter (m/w/d) im Nebenjob Bundesweit | 100 % Homeoffice | Flexible Arbeitszeiten 550 € garantiert + X € pro Vermittlung. Dein Netzwerk zahlt sich aus! Du bist Lokführer (m/w/d) oder/und bestens vernetzt und kennst Kollegen, die offen..."
+  },
+  {
+   "id": "Arbeitnow-remote-machine-learning-engineer-germany-122102",
+   "title": "Machine Learning Engineer (m/f/d)",
+   "company": "Hilobyaktiia",
+   "category": "Medical Devices",
+   "type": "Full Time",
+   "location": "Germany",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Software Engineering",
+    "Remote"
+   ],
+   "posted": "2026-12-17T00:20:03+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
+   "source": "Arbeitnow",
+   "excerpt": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of..."
+  },
   {
    "id": "Arbeitnow-remote-senior-data-engineer-berlin-449540",
    "title": "Senior Data Engineer (w/m/d) - Berlin",
@@ -69,40 +292,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-137673",
    "source": "Arbeitnow",
    "excerpt": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in..."
-  },
-  {
-   "id": "Arbeitnow-senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
-   "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
-   "company": "Sidekick Network GmbH & Co. KG",
-   "category": "Remote",
-   "type": "Freelancer / Independent Contractor",
-   "location": "Bonn",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ],
-   "posted": "2026-12-16T15:30:51+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
-   "source": "Arbeitnow",
-   "excerpt": "For a long-term EU cloud and edge infrastructure project, we are looking for an experienced Go / Kubernetes Platform Engineer to join an international engineering team. The project focuses on developing a distributed, provider-independent..."
-  },
-  {
-   "id": "Arbeitnow-praktikum-marketing-growth-cologne-265038",
-   "title": "Praktikum Marketing & Growth (m/w/d)",
-   "company": "KLUUU",
-   "category": "Remote",
-   "type": "Praktikum",
-   "location": "Cologne",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Social Media Manager"
-   ],
-   "posted": "2026-12-16T15:30:49+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/kluuu/praktikum-marketing-growth-cologne-265038",
-   "source": "Arbeitnow",
-   "excerpt": "Remote | Teilzeit oder Vollzeit | Unbezahlt | Bis zu 3 Monate Wir sind KLUUU , ein KI-Startup, das Lernmaterialien in Sekunden in interaktive Quizze verwandelt. Unser Ziel ist es, Lernen effizienter, interaktiver und zugänglicher zu..."
   },
   {
    "id": "Jobicy-169500",
@@ -245,40 +434,6 @@
    "excerpt": "Attain Talent seeks a Case Resolution Analyst to support the review and resolution of passenger inquiries related to enrollment and vetting-related disqualifications, including the issuance of notifications and responses to requests for..."
   },
   {
-   "id": "Arbeitnow-account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
-   "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
-   "company": "TEACHY Education",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Customer Service"
-   ],
-   "posted": "2026-12-16T15:01:14+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
-   "source": "Arbeitnow",
-   "excerpt": "Du willst keine Tickets abarbeiten, sondern Partnerschaften führen, die junge Menschen messbar weiterbringen? Und das in Vollzeit (100 %), komplett remote? Dann lies weiter. Worum es geht TEACHY ist ein junges, mehrfach ausgezeichnetes..."
-  },
-  {
-   "id": "Arbeitnow-commercial-co-founder-equity-part-time-possible-at-first-berlin-351759",
-   "title": "Commercial Co-Founder (f/m/d), equity, part-time possible at first",
-   "company": "Millibar Technologies",
-   "category": "Remote",
-   "type": "Freelancer / Independent Contractor (Freiberufler / Selbstständiger)",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Business Development"
-   ],
-   "posted": "2026-12-16T15:01:13+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/commercial-co-founder-equity-part-time-possible-at-first-berlin-351759",
-   "source": "Arbeitnow",
-   "excerpt": "Contract details Founding role in the early team with virtual shares (VSOP, with vesting), with a path to co-founder and real shares at our pre-seed close. Paid role from the pre-seed close, planned for spring 2027. Part-time possible..."
-  },
-  {
    "id": "Arbeitnow-senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
    "title": "Senior Solution Engineer Enterprise & Workplace Systems (22188 / 30-40%)",
    "company": "IQ Plus AG",
@@ -294,23 +449,6 @@
    "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
    "source": "Arbeitnow",
    "excerpt": "Für unseren Kunden aus der Bundesverwaltung suchen wir einen erfahrenen Senior Solution Engineer Enterprise & Workplace Systems für die Modernisierung einer globalen Netzwerk- und IT-Infrastruktur sowie den Aufbau einer resilienten, global..."
-  },
-  {
-   "id": "Arbeitnow-werkstudentin-kundenservice-100-homeoffice-grafschaft-379033",
-   "title": "Werkstudent:in (m/w/d) Kundenservice, 100 % Homeoffice",
-   "company": "Nutrition-Plus GmbH",
-   "category": "Remote",
-   "type": "Werkstudent",
-   "location": "Grafschaft",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Customer Service"
-   ],
-   "posted": "2026-12-16T14:30:47+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudentin-kundenservice-100-homeoffice-grafschaft-379033",
-   "source": "Arbeitnow",
-   "excerpt": "Bei nutri+ glauben wir an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern engagieren uns aktiv für den Tierschutz. Unser Online-Shop..."
   },
   {
    "id": "Arbeitnow-data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
@@ -888,6 +1026,150 @@
    "url": "https://jobicy.com/jobs/169435-accounts-payable-manager",
    "source": "Jobicy",
    "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone..."
+  },
+  {
+   "id": "Remote OK-1139033",
+   "title": "Sr. Director, Sales - Retail Analytics",
+   "company": "NielsenIQ",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "$117,500 - $155,000",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-16T05:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
+   "source": "Remote OK",
+   "excerpt": "Company Description R26_0029836 Location:Â Remote in US, must be in US at time of application to be considered. Job Description About this job At NielsenIQ (NIQ), you will play an important role in driving strategic new-business..."
+  },
+  {
+   "id": "Remote OK-1139029",
+   "title": "Territory Sales Specialist - CNS - San Antonio/Austin",
+   "company": "EVERSANA",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "$100,000 - $120,000",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-16T04:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-territory-sales-specialist-cns-san-antonio-austin-eversana-1139029",
+   "source": "Remote OK",
+   "excerpt": "Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is committed to creating and delivering..."
+  },
+  {
+   "id": "Remote OK-1139028",
+   "title": "Senior Sales Engineer - Atlanta, GA",
+   "company": "Saviynt",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "$180,000 - $210,000",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-16T03:40:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-atlanta-ga-saviynt-1139028",
+   "source": "Remote OK",
+   "excerpt": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational..."
+  },
+  {
+   "id": "Remote OK-1139026",
+   "title": "Product Marketing Manager (B2B)",
+   "company": "Salsify",
+   "category": "Marketing",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "marketing"
+   ],
+   "posted": "2026-12-16T03:00:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026",
+   "source": "Remote OK",
+   "excerpt": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries..."
+  },
+  {
+   "id": "Remote OK-1139022",
+   "title": "Account Executive, Executive (San Diego)",
+   "company": "Everpure",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-16T01:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-executive-san-diego-everpure-1139022",
+   "source": "Remote OK",
+   "excerpt": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining..."
+  },
+  {
+   "id": "Remote OK-1139021",
+   "title": "Senior Sales Engineer - Ohio",
+   "company": "Saviynt",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "$180,000 - $210,000",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-16T01:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-ohio-saviynt-1139021",
+   "source": "Remote OK",
+   "excerpt": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational..."
+  },
+  {
+   "id": "Remote OK-1139019",
+   "title": "Customer Marketing Lead",
+   "company": "Lyra Health",
+   "category": "Customer Support",
+   "type": "",
+   "location": "US Only",
+   "salary": "$95,000 - $131,000",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-16T00:40:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-customer-marketing-lead-lyra-health-1139019",
+   "source": "Remote OK",
+   "excerpt": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships...."
+  },
+  {
+   "id": "Remote OK-1139018",
+   "title": "Scheduling Coordinator",
+   "company": "Magnals",
+   "category": "Other",
+   "type": "",
+   "location": "US Only",
+   "salary": "$50,000 - $55,000",
+   "tags": [
+    "other"
+   ],
+   "posted": "2026-12-16T00:20:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-scheduling-coordinator-magnals-1139018",
+   "source": "Remote OK",
+   "excerpt": "Position Magna Legal Services is seeking a reliable, detail-oriented Scheduling Coordinator to support our legal services team. In this role, youâll coordinate scheduling for court reporters, legal videographers, and interpreting..."
+  },
+  {
+   "id": "Remote OK-1139017",
+   "title": "Referral Operations Representative (Bilingual - Spanish)",
+   "company": "Foodsmart",
+   "category": "Other",
+   "type": "",
+   "location": "US Only",
+   "salary": "$48,006 - $48,006",
+   "tags": [
+    "other"
+   ],
+   "posted": "2026-12-16T00:00:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+   "source": "Remote OK",
+   "excerpt": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition..."
   },
   {
    "id": "Remote OK-1139015",
@@ -2168,22 +2450,6 @@
    "excerpt": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickly to major corporations with tens of thousands of users. That's why people love us . Â We bring data tools with the..."
   },
   {
-   "id": "Remote OK-1138871",
-   "title": "Sales Manager (Account Executives) - 100% Remote - North America",
-   "company": "Hostaway",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-11T12:40:14+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sales-manager-account-executives-100-remote-north-america-hostaway-1138871",
-   "source": "Remote OK",
-   "excerpt": "NOTE: This is a FULLY remote role, but the candidate must be within North America EST or CST to collaborate with their team, peers, and internal customers. Trusted by 20,000+ property managers worldwide, Hostaway is an industry leading,..."
-  },
-  {
    "id": "Remote OK-1138870",
    "title": "Senior Brand Manager",
    "company": "Ergomed",
@@ -2444,143 +2710,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-uk-chaos-1138850",
    "source": "Remote OK",
    "excerpt": "**This position is based in the UK with remote working options. Applicants must hold a valid work/residence permit for the respective location.** Chaos is a leading global software company that provides world-class visualization and design..."
-  },
-  {
-   "id": "Remote OK-1138849",
-   "title": "Manager Study Start Up and Regulatory Affairs",
-   "company": "Ergomed",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-10T11:40:17+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849",
-   "source": "Remote OK",
-   "excerpt": "Company Description Medicine moves forward here. So willÂ you.Â ErgomedÂ is a specialist clinical research organization focused on rareÂ diseaseÂ and select oncology indications. We focus on the most complexÂ trials,Â the studies where..."
-  },
-  {
-   "id": "Remote OK-1138848",
-   "title": "Business Operations & Admin Coordinator",
-   "company": "D2B",
-   "category": "Hr",
-   "type": "",
-   "location": "Anywhere",
-   "salary": "",
-   "tags": [
-    "hr",
-    "coordinator",
-    "customer support",
-    "marketing"
-   ],
-   "posted": "2026-12-10T08:01:04+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-   "source": "Remote OK",
-   "excerpt": "Position : Business Operations & Admin CoordinatorÂ Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a well-established, artisanal group..."
-  },
-  {
-   "id": "Remote OK-1138847",
-   "title": "Financial Analyst",
-   "company": "Transfr",
-   "category": "Analyst",
-   "type": "",
-   "location": "Anywhere",
-   "salary": "$80,000 - $100,000",
-   "tags": [
-    "analyst",
-    "saas",
-    "salesforce",
-    "education"
-   ],
-   "posted": "2026-12-10T08:00:53+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
-   "source": "Remote OK",
-   "excerpt": "We are seeking a detail-oriented, analytically minded Financial Analyst to join our FP&A and Commissions team at Transfr! This is a unique opportunity to be part of a fast-growing team and have a direct impact on the companyâs financial..."
-  },
-  {
-   "id": "Remote OK-1138846",
-   "title": "Real Estate & Property Law Specialist",
-   "company": "Turing Enterprise Inc.",
-   "category": "Education",
-   "type": "",
-   "location": "Anywhere",
-   "salary": "",
-   "tags": [
-    "education",
-    "finance",
-    "legal",
-    "non tech"
-   ],
-   "posted": "2026-12-10T08:00:48+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
-   "source": "Remote OK",
-   "excerpt": "About Turing: Based in San Francisco, California, Turing is the worldâs leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways:..."
-  },
-  {
-   "id": "Remote OK-1138843",
-   "title": "Sr. Financial Analyst",
-   "company": "EVERSANA",
-   "category": "Finance",
-   "type": "",
-   "location": "US Only",
-   "salary": "$86,000 - $100,000",
-   "tags": [
-    "finance"
-   ],
-   "posted": "2026-12-10T04:40:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
-   "source": "Remote OK",
-   "excerpt": "Company Description At EVERSANAÂ®, we are proud toÂ be aÂ Great Place to Work across the globe. Weâre fueled by our vision to create a healthier world. How? Our global team of more thanÂ 6,000Â employees is committed to creating and..."
-  },
-  {
-   "id": "Remote OK-1138839",
-   "title": "Staff Software Engineer - Data Platform & Entity Resolution",
-   "company": "6sense",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-10T03:20:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
-   "source": "Remote OK",
-   "excerpt": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve..."
-  },
-  {
-   "id": "Remote OK-1138838",
-   "title": "Enterprise Sales Engineer",
-   "company": "Rubrik Job Board",
-   "category": "Sales",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-10T03:00:24+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-sales-engineer-rubrik-job-board-1138838",
-   "source": "Remote OK",
-   "excerpt": "Rubrik â Sales Engineer, Enterprise (UK) Rubrik's Sales and Sales Engineering organization is a united team of elite, cross-functional professionals helping companies build resilience against cyberattacks, malicious insiders, and..."
-  },
-  {
-   "id": "Remote OK-1138834",
-   "title": "Enterprise Architect - Cloud Solutions",
-   "company": "Coalfire",
-   "category": "Devops",
-   "type": "",
-   "location": "US Only",
-   "salary": "$145,000 - $242,000",
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-10T01:40:18+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-architect-cloud-solutions-coalfire-1138834",
-   "source": "Remote OK",
-   "excerpt": "About Coalfire Â Coalfire is on a mission to make the world a safer place by solving our clientsâ hardest cybersecurity challenges. We work at the cutting edge of technology to advise, assess, automate, and ultimately help companies..."
   },
   {
    "id": "Remotive-2086540",
