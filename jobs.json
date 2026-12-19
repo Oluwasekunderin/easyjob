@@ -1,6 +1,173 @@
 {
- "updated": "2026-12-18T21:45:36+00:00",
+ "updated": "2026-12-19T04:38:43+00:00",
  "jobs": [
+  {
+   "id": "Arbeitnow-remote-qa-automation-engineer-backend-330912",
+   "title": "QA Automation Engineer (Backend)",
+   "company": "Ideasoft",
+   "category": "Dedicated Engineering Teams",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Dedicated Engineering Teams"
+   ],
+   "posted": "2026-12-19T00:40:13+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+   "source": "Arbeitnow",
+   "excerpt": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep..."
+  },
+  {
+   "id": "Arbeitnow-remote-staff-engineer-423749",
+   "title": "Staff Engineer",
+   "company": "Pennylane SAS",
+   "category": "Tech",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Tech"
+   ],
+   "posted": "2026-12-18T21:40:14+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749",
+   "source": "Arbeitnow",
+   "excerpt": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles..."
+  },
+  {
+   "id": "Arbeitnow-remote-junior-software-data-engineer-288655",
+   "title": "Junior Software/Data Engineer",
+   "company": "CoW DAO",
+   "category": "Engineering",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Engineering"
+   ],
+   "posted": "2026-12-18T21:40:12+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+   "source": "Arbeitnow",
+   "excerpt": "About CoW DAO CoW DAO (the team behind CoW Protocol and CoW Swap) is on a mission to build the most user-protective trading infrastructure in DeFi. Operating as a dominant player in DeFi, CoW Protocol recently crossed a massive milestone..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-sales-research-specialist-sdr-dach-koln-421200",
+   "title": "Senior Sales Research Specialist (SDR) - DACH",
+   "company": "N2JSoft",
+   "category": "Sales",
+   "type": "Mid",
+   "location": "Poste à distance",
+   "salary": "",
+   "tags": [
+    "Sales",
+    "Remote"
+   ],
+   "posted": "2026-12-18T21:31:36+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/n2jsoft/remote-senior-sales-research-specialist-sdr-dach-koln-421200",
+   "source": "Arbeitnow",
+   "excerpt": "N2F ist ein schnell wachsendes, französisches B2B-SaaS-Fintech. Über 220 Mitarbeiter treiben die Digitalisierung von Finanzprozessen voran. Mit über 20.000 Kunden und mehr als 1 Million Nutzern in 98 Ländern ist unsere innovative Lösung..."
+  },
+  {
+   "id": "Arbeitnow-remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+   "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Justice",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Justice",
+    "Remote"
+   ],
+   "posted": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+   "source": "Arbeitnow",
+   "excerpt": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer..."
+  },
+  {
+   "id": "Arbeitnow-remote-data-analytics-engineer-bonn-479589",
+   "title": "Data Analytics Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Defense & Public Security",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ],
+   "posted": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
+   "source": "Arbeitnow",
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-384387",
+   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Defense & Public Security",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ],
+   "posted": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-384387",
+   "source": "Arbeitnow",
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der..."
+  },
+  {
+   "id": "Arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Defense & Public Security",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ],
+   "posted": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+   "source": "Arbeitnow",
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der..."
+  },
+  {
+   "id": "Arbeitnow-remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400",
+   "title": "IT-Projektmanager – Projektcontrolling & Qualitätssicherung (m/w/d)",
+   "company": "virtual7 GmbH",
+   "category": "Customer Cluster Social Security",
+   "type": "Experienced",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Social Security",
+    "Remote"
+   ],
+   "posted": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-it-projektmanager-projektcontrolling-qualitatssicherung-bonn-169400",
+   "source": "Arbeitnow",
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der..."
+  },
+  {
+   "id": "Arbeitnow-remote-product-manager-zurich-152623",
+   "title": "Product Manager",
+   "company": "SkyCell AG",
+   "category": "Product",
+   "type": "Senior Manager",
+   "location": "Remote job",
+   "salary": "",
+   "tags": [
+    "Product",
+    "Remote"
+   ],
+   "posted": "2026-12-18T21:31:33+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/remote-product-manager-zurich-152623",
+   "source": "Arbeitnow",
+   "excerpt": "You'll own Optimize, the module that helps pharma shippers and forwarders improve a lane once it's designed: better routes, packaging, transport modes or partners, weighed against cost, risk, quality and sustainability targets. You'll take..."
+  },
   {
    "id": "Arbeitnow-erp-consultant-berlin-95512",
    "title": "ERP-Consultant (m/w/d)",
@@ -177,23 +344,6 @@
    "excerpt": "As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead technical evaluations, deliver compelling..."
   },
   {
-   "id": "Arbeitnow-senior-devops-engineer-remote-full-time-berlin-59249",
-   "title": "Senior DevOps Engineer (remote, full-time)",
-   "company": "Lumiform",
-   "category": "Remote",
-   "type": "Permanent Employment",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ],
-   "posted": "2026-12-18T17:31:00+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
-   "source": "Arbeitnow",
-   "excerpt": "At Lumiform, we help companies with frontline teams digitise and automate their inspections, so they can meet the highest safety, quality, and efficiency standards every day. Over 1,000 paying customers rely on Lumiform, including EDEKA,..."
-  },
-  {
    "id": "Arbeitnow-business-information-security-officer-biso-a-zurich-288115",
    "title": "Business Information Security Officer (a)",
    "company": "cyberunity AG",
@@ -209,23 +359,6 @@
    "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
    "source": "Arbeitnow",
    "excerpt": "KNOW YOUR TALENTS. Your future employer is an internationally active group with several independent business divisions and a central corporate information security function that is currently being expanded. One of these divisions runs a..."
-  },
-  {
-   "id": "Arbeitnow-client-success-manager-100-remote-hanover-101960",
-   "title": "Client Success Manager - 100% Remote (m/w/d)",
-   "company": "Digistore24",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Hanover",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Customer Service"
-   ],
-   "posted": "2026-12-18T17:00:52+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-101960",
-   "source": "Arbeitnow",
-   "excerpt": "Jobbeschreibung EINSTIEGSGEHALT: 40.000–55.000 € BRUTTO-JAHRESGEHALT (ABHÄNGIG VON BERUFSERFAHRUNG UND QUALIFIKATION) Du bist erfahren in der Kundenbetreuung und hast es drauf, langfristige Beziehungen aufzubauen? Du kannst dich in..."
   },
   {
    "id": "Jobicy-169911",
@@ -366,108 +499,6 @@
    "url": "https://jobicy.com/jobs/169901-senior-data-engineer-13",
    "source": "Jobicy",
    "excerpt": "Keebo automatically optimizes cloud data warehouses for Snowflake and Databricks to control compute costs without hurting query performance. Our platform learns each customer's workloads and adjusts warehouse settings in real time, so data..."
-  },
-  {
-   "id": "Arbeitnow-automation-engineer-dusseldorf-460298",
-   "title": "Automation Engineer (m/w/d)",
-   "company": "group24 AG",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Düsseldorf",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ],
-   "posted": "2026-12-18T16:00:53+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
-   "source": "Arbeitnow",
-   "excerpt": "DEINE AUFGABEN Du konzipierst, entwickelst und betreibst Workflows , zum Beispiel für Ticket-Routing, User-Onboarding und -Offboarding, Lizenz- und Asset-Verwaltung, Monitoring-Alarme und Kunden-Reportings. Du automatisierst unsere..."
-  },
-  {
-   "id": "Arbeitnow-remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-   "title": "SQL Developer – AI Prompting & Context Engineering",
-   "company": "Bromcom Computers Plc",
-   "category": "Software & QA",
-   "type": "Experienced",
-   "location": "Remote job",
-   "salary": "",
-   "tags": [
-    "Software & QA",
-    "Remote"
-   ],
-   "posted": "2026-12-18T15:31:53+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-   "source": "Arbeitnow",
-   "excerpt": "This is a dual role, split between approximately 60% AI-assisted development and agent orchestration, and 40% SQL Server development supporting large-scale data migration. You’ll work within the development team and report to the Software..."
-  },
-  {
-   "id": "Arbeitnow-prozessanalyst-in-berlin-250024",
-   "title": "Prozessanalyst/in (m/w/d)",
-   "company": "argus-Riskmanagement GmbH",
-   "category": "Remote",
-   "type": "Befristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Business Analyst"
-   ],
-   "posted": "2026-12-18T15:31:05+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/prozessanalyst-in-berlin-250024",
-   "source": "Arbeitnow",
-   "excerpt": "Minijob | Teilzeit | Vollzeit | Werkstudent Quereinsteiger willkommen – keine Vorerfahrung erforderlich! Sie interessieren sich dafür, wie Unternehmen arbeiten, möchten Abläufe verstehen und verbessern und suchen eine neue berufliche..."
-  },
-  {
-   "id": "Arbeitnow-berater-in-risiko-und-qualitatsmanagement-berlin-434740",
-   "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d)",
-   "company": "argus-Riskmanagement GmbH",
-   "category": "Remote",
-   "type": "Befristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Quality Management"
-   ],
-   "posted": "2026-12-18T15:31:04+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740",
-   "source": "Arbeitnow",
-   "excerpt": "Mitarbeiter (m/w/d) im Risiko- und Qualitätsmanagement Minijob | Teilzeit | Vollzeit | Werkstudent Sie möchten beruflich neu durchstarten und sich in ein spannendes Tätigkeitsfeld einarbeiten? Dann sind Sie bei uns richtig! Wir bieten..."
-  },
-  {
-   "id": "Arbeitnow-incident-responder-cert-berlin-212818",
-   "title": "Incident Responder (CERT) (m/w/d)",
-   "company": "c.cure - Geschäftsbereich der Megamaris GmbH",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "IT Security"
-   ],
-   "posted": "2026-12-18T15:31:04+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/ccure-geschaftsbereich-der-megamaris-gmbh/incident-responder-cert-berlin-212818",
-   "source": "Arbeitnow",
-   "excerpt": "Du hast bereits Erfahrung im CERT/ DFIR gesammelt und möchtest deine Skills einsetzen, um Unternehmen dabei zu helfen, wieder betriebsfähig zu werden? Dann ist diese Position eine einmalige Möglichkeit für dich! Für unseren Kunden, ein..."
-  },
-  {
-   "id": "Arbeitnow-werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
-   "title": "Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office",
-   "company": "Hrmony GmbH",
-   "category": "Remote",
-   "type": "Werkstudent",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Customer Service"
-   ],
-   "posted": "2026-12-18T15:01:00+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/werkstudent-user-support-15-bis-20-std-woche-deutschlandweit-im-home-office-berlin-232553",
-   "source": "Arbeitnow",
-   "excerpt": "Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen: Du startest mit einem Blick in Zendesk: Über Nacht hat unsere KI-Agentin LENA einige Chats an dich übergeben, die sie nicht allein lösen konnte. Bei einer Nutzerin hängt ein Beleg..."
   },
   {
    "id": "Jobicy-169900",
@@ -942,23 +973,6 @@
    "excerpt": "About Huzzle At Huzzle, we connect exceptional talent with top opportunities at leading companies across the UK, US, Canada, Europe, and Australia. Our clients include fast-growing startups, digital agencies, SaaS companies, and..."
   },
   {
-   "id": "Arbeitnow-head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
-   "title": "Head of Customer Success - Loyalty and Partner Platforms (B2B)",
-   "company": "qiibee",
-   "category": "Remote",
-   "type": "Permanent Employment",
-   "location": "Zug",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Customer Service"
-   ],
-   "posted": "2026-12-18T10:01:34+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/qiibee/head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
-   "source": "Arbeitnow",
-   "excerpt": "We're looking for a proactive, detail-oriented, a nd AI-savvy Head of Customer Success to join as our first dedicated Customer Success hire owning the onboarding and lifecycle management of B2B customers within the qiibee ecosystem..."
-  },
-  {
    "id": "Arbeitnow-remote-counsel-senior-compliance-specialist-411952",
    "title": "Counsel, Senior Compliance Specialist",
    "company": "gitlab",
@@ -975,22 +989,221 @@
    "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
   },
   {
-   "id": "Arbeitnow-remote-machine-learning-engineer-switzerland-459829",
-   "title": "Machine Learning Engineer (m/f/d)",
-   "company": "Hilobyaktiia",
-   "category": "Medical Devices",
-   "type": "Full Time",
-   "location": "Switzerland",
+   "id": "Remote OK-1139144",
+   "title": "Commercial Solutions Architect - United Kingdom",
+   "company": "ClickHouse",
+   "category": "Customer Support",
+   "type": "",
+   "location": "UK Only",
    "salary": "",
    "tags": [
-    "Medical Devices",
-    "Software Engineering",
-    "Remote"
+    "customer support"
    ],
-   "posted": "2026-12-18T03:20:12+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
-   "source": "Arbeitnow",
-   "excerpt": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18M deaths each year. At Hilo by Aktiia, we're building a world where no lives are lost to its effects, with technology that helps people take control of..."
+   "posted": "2026-12-18T04:20:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
+   "source": "Remote OK",
+   "excerpt": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to..."
+  },
+  {
+   "id": "Remote OK-1139138",
+   "title": "Solutions Architect - Sweden",
+   "company": "ClickHouse",
+   "category": "Customer Support",
+   "type": "",
+   "location": "Europe",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-18T04:00:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
+   "source": "Remote OK",
+   "excerpt": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to..."
+  },
+  {
+   "id": "Remote OK-1139129",
+   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "company": "GitLab",
+   "category": "Programming",
+   "type": "",
+   "location": "EMEA",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-18T03:20:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+   "source": "Remote OK",
+   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
+  },
+  {
+   "id": "Remote OK-1139128",
+   "title": "Engineering Manager, Architecture Engineering",
+   "company": "GitLab",
+   "category": "Programming",
+   "type": "",
+   "location": "UK Only",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-18T03:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
+   "source": "Remote OK",
+   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
+  },
+  {
+   "id": "Remote OK-1139127",
+   "title": "Director, Data Science",
+   "company": "Calm.com",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-18T02:40:18+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127",
+   "source": "Remote OK",
+   "excerpt": "About Calm Calm is the leading mental health brand on a mission to make the world happier and healthier. Known for its flagship consumer appâranked #1 in its category with over 180 million downloads and availability in ten languages..."
+  },
+  {
+   "id": "Remote OK-1139125",
+   "title": "Creator & Social Marketing Manager",
+   "company": "Duolingo",
+   "category": "Marketing",
+   "type": "",
+   "location": "Asia",
+   "salary": "",
+   "tags": [
+    "marketing"
+   ],
+   "posted": "2026-12-18T02:00:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125",
+   "source": "Remote OK",
+   "excerpt": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. Weâre building learning..."
+  },
+  {
+   "id": "Remote OK-1139124",
+   "title": "Senior Manager of NBX Decisioning Strategy",
+   "company": "Bounteous",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-18T01:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
+   "source": "Remote OK",
+   "excerpt": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms,..."
+  },
+  {
+   "id": "Remote OK-1139122",
+   "title": "IT Procurement Specialist",
+   "company": "Xsolla",
+   "category": "Other",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "other"
+   ],
+   "posted": "2026-12-18T01:00:16+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+   "source": "Remote OK",
+   "excerpt": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute,..."
+  },
+  {
+   "id": "Remote OK-1139121",
+   "title": "Account Executive, Ad Sales",
+   "company": "Z1 Tech",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-18T00:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121",
+   "source": "Remote OK",
+   "excerpt": "VDO.AI is a global advertising technology company that delivers intelligent, high-impact solutions to help brands and premium web publishers capture consumer attention. The company's video-driven, customized ad experiences are designed to..."
+  },
+  {
+   "id": "Remote OK-1139119",
+   "title": "Controller",
+   "company": "Kaizen",
+   "category": "Controller",
+   "type": "",
+   "location": "New York",
+   "salary": "$222,000 - $262,000",
+   "tags": [
+    "controller",
+    "design",
+    "sys admin",
+    "technical"
+   ],
+   "posted": "2026-12-18T00:00:58+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119",
+   "source": "Remote OK",
+   "excerpt": "Government technology has failed citizens, veterans, public servants, and service members for decades. Kaizen powers Americaâs application layer. We replace the legacy systems federal agencies run on with modern software, built with..."
+  },
+  {
+   "id": "Remote OK-1139117",
+   "title": "Firearms and Ammunition Specialist",
+   "company": "Prointegrate",
+   "category": "Hr",
+   "type": "",
+   "location": "Anywhere",
+   "salary": "$62,400 - $195,000",
+   "tags": [
+    "hr",
+    "education",
+    "technical",
+    "customer support"
+   ],
+   "posted": "2026-12-18T00:00:46+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
+   "source": "Remote OK",
+   "excerpt": "Role Title: Firearms and Ammunition Specialist Role Type: Contractor Location: Remote Pay Range: $80.00-$250.00/hr we are engaging Firearms and Ammunition Specialists to contribute expert knowledge to a customer-driven project. In this..."
+  },
+  {
+   "id": "Remote OK-1139116",
+   "title": "Senior Software Engineer AI Enablement",
+   "company": "NinjaOne",
+   "category": "Dev",
+   "type": "",
+   "location": "Anywhere",
+   "salary": "",
+   "tags": [
+    "dev",
+    "design",
+    "customer support",
+    "exec"
+   ],
+   "posted": "2026-12-18T00:00:40+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+   "source": "Remote OK",
+   "excerpt": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to..."
+  },
+  {
+   "id": "Remote OK-1139115",
+   "title": "Bilingual Contact Center Specialist",
+   "company": "Protective Life",
+   "category": "Customer Support",
+   "type": "",
+   "location": "US Only",
+   "salary": "$41,600 - $43,000",
+   "tags": [
+    "customer support"
+   ],
+   "posted": "2026-12-18T00:00:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+   "source": "Remote OK",
+   "excerpt": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and..."
   },
   {
    "id": "Remote OK-1139114",
@@ -2423,236 +2636,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-site-activation-specialist-ii-sponsor-dedicated-pfizer-syneos-health-1138924",
    "source": "Remote OK",
    "excerpt": "Site Activation Specialist II - Sponsor Dedicated (Pfizer) Syneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug..."
-  },
-  {
-   "id": "Remote OK-1138923",
-   "title": "VP Sales, Audit Workflow",
-   "company": "Thomson Reuters",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-12-14T10:40:45+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
-   "source": "Remote OK",
-   "excerpt": "Job Description In this opportunity as VP Sales, Audit Workflow , you will: Own and execute the sales strategy for the Audit Workflow business. Lead an approximately 61-person commercial organization spanning direct Sales, Sales..."
-  },
-  {
-   "id": "Remote OK-1138922",
-   "title": "Ontologist [gn] | Actian Ontology Lab",
-   "company": "actian",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-14T10:20:30+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922",
-   "source": "Remote OK",
-   "excerpt": "Engineer the ontology that gives AI agents the context to work on enterprise data. Actian is starting something new: the Ontology Lab. We are looking for ontologists who want to prove that formal knowledge modelling and AI belong together,..."
-  },
-  {
-   "id": "Remote OK-1138921",
-   "title": "Employee Wellness Specialist",
-   "company": "Syneos Health",
-   "category": "Customer Support",
-   "type": "",
-   "location": "Asia",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-12-14T10:00:22+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
-   "source": "Remote OK",
-   "excerpt": "Employee Wellness Specialist Syneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and..."
-  },
-  {
-   "id": "Remote OK-1138917",
-   "title": "Enrollment Outreach Coordinator",
-   "company": "Medsien",
-   "category": "Coordinator",
-   "type": "",
-   "location": "United States",
-   "salary": "",
-   "tags": [
-    "coordinator",
-    "exec",
-    "ops",
-    "sales"
-   ],
-   "posted": "2026-12-14T08:01:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917",
-   "source": "Remote OK",
-   "excerpt": "Outreach Coordinator Location: Remote (U.S.) Type: 1099 contractor About Medsien Medsien is transforming how healthcare is delivered beyond the hospital walls. We are the leading provider of scalable Remote Care Management solutions,..."
-  },
-  {
-   "id": "Remote OK-1138916",
-   "title": "Current Openings",
-   "company": "Remote Raven",
-   "category": "Design",
-   "type": "",
-   "location": "Anywhere",
-   "salary": "",
-   "tags": [
-    "design",
-    "customer support",
-    "accounting",
-    "marketing"
-   ],
-   "posted": "2026-12-14T08:00:53+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
-   "source": "Remote OK",
-   "excerpt": "At Remote Raven, we are all proud to work for a company that values integrity, creativity, and diversity. We invest in the professional development and communities of every team member. Our commitment is to foster a supportive culture and..."
-  },
-  {
-   "id": "Remote OK-1138915",
-   "title": "Senior/Staff Engineer - Agent Shield",
-   "company": "Twilio",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-14T01:40:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
-   "source": "Remote OK",
-   "excerpt": "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft..."
-  },
-  {
-   "id": "Remote OK-1138911",
-   "title": "AI Software Engineer",
-   "company": "Ensono",
-   "category": "Programming",
-   "type": "",
-   "location": "Europe",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-14T00:20:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-   "source": "Remote OK",
-   "excerpt": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology..."
-  },
-  {
-   "id": "Remote OK-1138909",
-   "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-   "company": "GitLab",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-14T00:00:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-   "source": "Remote OK",
-   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
-  },
-  {
-   "id": "Remote OK-1138908",
-   "title": "Regional Sales Director - Commercial, New York",
-   "company": "ClickHouse",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "$290,000 - $330,000",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-13T17:00:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
-   "source": "Remote OK",
-   "excerpt": "Regional Sales Director - Commercial, New York Location: New York, NY Â The Role Our commercial segment is one of the more technically demanding sales environments in the industry. Our buyers are data engineers, platform architects, and..."
-  },
-  {
-   "id": "Remote OK-1138907",
-   "title": "Staff Backend Engineer, Unified Search and Query API",
-   "company": "GitLab",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-13T01:40:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
-   "source": "Remote OK",
-   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
-  },
-  {
-   "id": "Remote OK-1138905",
-   "title": "Senior Backend Engineer, GitLab Orbit",
-   "company": "GitLab",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-13T01:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
-   "source": "Remote OK",
-   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
-  },
-  {
-   "id": "Remote OK-1138904",
-   "title": "Senior IT Systems Engineer",
-   "company": "Pantheon Systems, Inc",
-   "category": "Programming",
-   "type": "",
-   "location": "Canada Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-13T00:40:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
-   "source": "Remote OK",
-   "excerpt": "About Pantheon Pantheon brings together exceptional builders who take ownership, drive meaningful impact, and shape whatâs next for the web. We help professionals create, run, and evolve the sites that matter across teams and frameworks..."
-  },
-  {
-   "id": "Remote OK-1138896",
-   "title": "Staff Software Engineer, Blockchain",
-   "company": "Paxos",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$240,000 - $274,950",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-12T03:20:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
-   "source": "Remote OK",
-   "excerpt": "Applying to Paxos? Our only careers site is paxos.com/careers , and we only recruit via @ paxos.com email. Details below. ___ About Paxos Todayâs financial infrastructure is archaic, expensive, inefficient and risky â supporting a..."
-  },
-  {
-   "id": "Remote OK-1138895",
-   "title": "Senior Partner Manager - Alliances (DACH)",
-   "company": "Datadog",
-   "category": "Marketing",
-   "type": "",
-   "location": "Europe",
-   "salary": "",
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-12-12T03:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
-   "source": "Remote OK",
-   "excerpt": "As a Senior Cloud Alliance Manager, you will lead and expand our Regional Strategic Partnership with key Cloud Providers. In this role, you will be responsible for driving joint go-to-market initiatives, deepening technical integrations,..."
   },
   {
    "id": "Remotive-1680495",
