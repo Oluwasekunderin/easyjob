@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T16:48:20+00:00",
+ "updated": "2026-12-19T21:02:51+00:00",
  "jobs": [
+  {
+   "id": "Arbeitnow-liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
+   "title": "Liveuse TikTok Shop – Bijoux (freelance, télétravail)",
+   "company": "Les Bijoux de Paloma",
+   "category": "Remote",
+   "type": "Auto Entrepreneur/Indépendant",
+   "location": "Paris",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Social Media Manager"
+   ],
+   "posted": "2026-12-19T20:00:40+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/les-bijoux-de-paloma/liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
+   "source": "Arbeitnow",
+   "excerpt": "Les Bijoux de Paloma Paloma, c'est une marque de bijoux en plaqué or 18 carats, argent 925 et acier inoxydable : bagues, colliers, bracelets, dont notre best-seller, la bague anti-stress. On lance nos lives de vente sur TikTok Shop France..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-design-engineer-aec-data-centers-273843",
+   "title": "Senior Design Engineer, AEC (Data Centers)",
+   "company": "Build",
+   "category": "Domain",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Domain"
+   ],
+   "posted": "2026-12-19T18:40:14+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
+   "source": "Arbeitnow",
+   "excerpt": "ABOUT BUILD We help owners get infrastructure built faster than anyone else. Experienced development teams, running on our own technology stack and proprietary data, take projects from site selection through construction readiness and..."
+  },
   {
    "id": "Jobicy-170035",
    "title": "Senior Digital Marketing Specialist",
@@ -926,38 +959,6 @@
    "excerpt": "Role: Staff Engineer (Integrations / Supply, air travel) Company: Voyagu Location: Fully remote, Europe preferred. European time zone; about two hours of difference is fine. About eight hours online, and some overlap with US time zones..."
   },
   {
-   "id": "Arbeitnow-remote-sales-engineer-emea-439093",
-   "title": "Sales Engineer (EMEA)",
-   "company": "Constructor",
-   "category": "Sales",
-   "type": "Full Time",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Sales"
-   ],
-   "posted": "2026-12-19T06:40:12+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-sales-engineer-emea-439093",
-   "source": "Arbeitnow",
-   "excerpt": "About Us Constructor.io powers product search and discovery for some of the largest retailers in the world. We serve billions of requests every week, and you've probably seen our results somewhere and used our product without knowing it...."
-  },
-  {
-   "id": "Arbeitnow-remote-machine-learning-engineer-ranking-personalization-263238",
-   "title": "Machine Learning Engineer: Ranking & Personalization",
-   "company": "Constructor",
-   "category": "Engineering",
-   "type": "Full Time",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Engineering"
-   ],
-   "posted": "2026-12-19T06:40:12+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
-   "source": "Arbeitnow",
-   "excerpt": "About the Team Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and..."
-  },
-  {
    "id": "Arbeitnow-remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
    "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
    "company": "Natuvion GmbH",
@@ -1023,22 +1024,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/sofatutor-gmbh/remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
    "source": "Arbeitnow",
    "excerpt": "📍remote innerhalb Deutschlands | ⏳ 40 h / Woche Start: Anfang März 2027 | ⏳ Dauer: 6 Monate | Vergütung: 600 EUR/Monat sofatutor ist eine digitale Lernplattform, die über eine Million Schülerinnen, deren Eltern und Lehrkräfte beim Lernen..."
-  },
-  {
-   "id": "Arbeitnow-remote-qa-automation-engineer-backend-330912",
-   "title": "QA Automation Engineer (Backend)",
-   "company": "Ideasoft",
-   "category": "Dedicated Engineering Teams",
-   "type": "Full Time",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Dedicated Engineering Teams"
-   ],
-   "posted": "2026-12-19T00:40:13+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
-   "source": "Arbeitnow",
-   "excerpt": "About IdeaSoft IdeaSoft is a leading blockchain technology company empowering businesses to turn innovative ideas into scalable, real-world solutions. Since 2016, we have been at the forefront of emerging technologies, combining deep..."
   },
   {
    "id": "Arbeitnow-remote-product-manager-zurich-152623",
