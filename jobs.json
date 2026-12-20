@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-19T21:02:51+00:00",
+ "updated": "2026-12-20T04:27:36+00:00",
  "jobs": [
+  {
+   "id": "Arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+   "company": "ElevenLabs",
+   "category": "Engineering & Product",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Engineering & Product"
+   ],
+   "posted": "2026-12-20T00:40:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+   "source": "Arbeitnow",
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of..."
+  },
+  {
+   "id": "Arbeitnow-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "company": "ElevenLabs",
+   "category": "Engineering & Product",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Engineering & Product"
+   ],
+   "posted": "2026-12-20T00:40:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+   "source": "Arbeitnow",
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of..."
+  },
+  {
+   "id": "Arbeitnow-head-of-product-security-a-zurich-276757",
+   "title": "Head of Industrial Product Security (a)",
+   "company": "cyberunity AG",
+   "category": "Remote",
+   "type": "Indefinite Contract (Unbefristeter Arbeitsvertrag)",
+   "location": "Zürich",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "IT Security"
+   ],
+   "posted": "2026-12-20T00:17:20+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+   "source": "Arbeitnow",
+   "excerpt": "KNOW YOUR TALENTS. Your future employer is an internationally active industrial group with several independent business divisions, tens of thousands of employees and production sites on several continents. Its products are complex,..."
+  },
+  {
+   "id": "Arbeitnow-remote-principal-data-engineer-95791",
+   "title": "Principal Data Engineer",
+   "company": "Baringa",
+   "category": "Technology and Cyber",
+   "type": "",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Technology and Cyber"
+   ],
+   "posted": "2026-12-19T21:55:27+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+   "source": "Arbeitnow",
+   "excerpt": "<div class=\"content-intro\"><p><strong>*Keeping recruitment human - </strong>Baringa’s offices are closed over the festive period and reopen on 4 January, so it may take us a little longer than usual to respond. We value the time you invest..."
+  },
+  {
+   "id": "Arbeitnow-geschaftsfuhrung-berlin-336233",
+   "title": "Geschäftsführung",
+   "company": "Naturschule Deutschland e.V.",
+   "category": "Remote",
+   "type": "Unbefristeter Arbeitsvertrag",
+   "location": "Berlin",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Directors",
+    "Chief Executives"
+   ],
+   "posted": "2026-12-19T20:47:19+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
+   "source": "Arbeitnow",
+   "excerpt": "Über die Naturschule Deutschland e.V. Die Naturschule Deutschland e. V. ist ein gemeinnütziger Verein mit Hauptsitz in Freiburg und als Bildungsinstitut deutschlandweit und darüber hinaus aktiv. Seit 38 Jahren wirken hier Menschen in ihrem..."
+  },
   {
    "id": "Arbeitnow-liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
    "title": "Liveuse TikTok Shop – Bijoux (freelance, télétravail)",
@@ -173,24 +256,6 @@
    "url": "https://jobicy.com/jobs/170034-underwriter-ii",
    "source": "Jobicy",
    "excerpt": "About CompScience At CompScience, we're not just building software, we're saving lives. We're a high-growth startup on a mission to prevent 1 million workplace injuries through bold technological innovations, ensuring that everyone can go..."
-  },
-  {
-   "id": "Arbeitnow-geschaftsfuhrung-berlin-336233",
-   "title": "Geschäftsführung",
-   "company": "Naturschule Deutschland e.V.",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Berlin",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Directors",
-    "Chief Executives"
-   ],
-   "posted": "2026-12-19T12:30:45+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
-   "source": "Arbeitnow",
-   "excerpt": "Über die Naturschule Deutschland e.V. Die Naturschule Deutschland e. V. ist ein gemeinnütziger Verein mit Hauptsitz in Freiburg und als Bildungsinstitut deutschlandweit und darüber hinaus aktiv. Seit 38 Jahren wirken hier Menschen in ihrem..."
   },
   {
    "id": "Jobicy-170033",
@@ -993,6 +1058,38 @@
    "excerpt": "Als Senior SAP FI/CO ABAP Application Developer (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DCS (Data Conversion Suite) im Bereich Content, mit Fokus auf Finanzwesen und Controlling. Du..."
   },
   {
+   "id": "Remote OK-1139258",
+   "title": "Enterprise Account Executive - United Kingdom",
+   "company": "ClickHouse",
+   "category": "Sales",
+   "type": "",
+   "location": "UK Only",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-19T04:20:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-united-kingdom-clickhouse-1139258",
+   "source": "Remote OK",
+   "excerpt": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and shape the future of ClickHouse..."
+  },
+  {
+   "id": "Remote OK-1139257",
+   "title": "Strategic Account Executive - United Kingdom",
+   "company": "ClickHouse",
+   "category": "Sales",
+   "type": "",
+   "location": "UK Only",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-19T04:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-united-kingdom-clickhouse-1139257",
+   "source": "Remote OK",
+   "excerpt": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and shape the future of ClickHouse..."
+  },
+  {
    "id": "Arbeitnow-remote-senior-partner-manager-channels-central-emea-424136",
    "title": "Senior Partner Manager - Channels (Central EMEA)",
    "company": "Datadog",
@@ -1009,21 +1106,154 @@
    "excerpt": "<p>Our Channels &amp; Alliances Team’s charter builds and activates a strategic, differentiated and high-impact partner ecosystem for our best-of-breed multi-cloud monitoring product, one partner at a time. As a..."
   },
   {
-   "id": "Arbeitnow-remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
-   "title": "Pflichtpraktikum als Grafikdesigner (gn)",
-   "company": "sofatutor GmbH",
-   "category": "Content",
-   "type": "Entry",
-   "location": "Homeoffice",
+   "id": "Remote OK-1139256",
+   "title": "Enterprise Account Executive - Netherlands",
+   "company": "ClickHouse",
+   "category": "Sales",
+   "type": "",
+   "location": "Europe",
    "salary": "",
    "tags": [
-    "Content",
-    "Remote"
+    "sales"
    ],
-   "posted": "2026-12-19T03:31:22+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/sofatutor-gmbh/remote-pflichtpraktikum-als-grafikdesigner-gn-berlin-380347",
-   "source": "Arbeitnow",
-   "excerpt": "📍remote innerhalb Deutschlands | ⏳ 40 h / Woche Start: Anfang März 2027 | ⏳ Dauer: 6 Monate | Vergütung: 600 EUR/Monat sofatutor ist eine digitale Lernplattform, die über eine Million Schülerinnen, deren Eltern und Lehrkräfte beim Lernen..."
+   "posted": "2026-12-19T03:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-netherlands-clickhouse-1139256",
+   "source": "Remote OK",
+   "excerpt": "ClickHouse is on a mission to grow a vibrant global user community and accelerate our journey as a cloud first company . Weâre looking for a seasoned Account Executive to help expand our customer base and shape the future of ClickHouse..."
+  },
+  {
+   "id": "Remote OK-1139255",
+   "title": "Senior Business Engineer - Ads",
+   "company": "Reddit",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-19T03:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
+   "source": "Remote OK",
+   "excerpt": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care..."
+  },
+  {
+   "id": "Remote OK-1139254",
+   "title": "Lifecycle Value Manager, Metca",
+   "company": "Everpure",
+   "category": "Sales",
+   "type": "",
+   "location": "EMEA",
+   "salary": "",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-19T03:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
+   "source": "Remote OK",
+   "excerpt": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining..."
+  },
+  {
+   "id": "Remote OK-1139253",
+   "title": "AMER: Senior Analyst Relations Manager",
+   "company": "Algolia",
+   "category": "Marketing",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "marketing"
+   ],
+   "posted": "2026-12-19T02:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-amer-senior-analyst-relations-manager-algolia-1139253",
+   "source": "Remote OK",
+   "excerpt": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the..."
+  },
+  {
+   "id": "Remote OK-1139252",
+   "title": "IT & Compliance Operations Lead",
+   "company": "Ethena",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
+   "salary": "$90,000 - $120,000",
+   "tags": [
+    "programming"
+   ],
+   "posted": "2026-12-19T02:20:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+   "source": "Remote OK",
+   "excerpt": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and..."
+  },
+  {
+   "id": "Remote OK-1139248",
+   "title": "Senior Accounting Manager",
+   "company": "Lemnis",
+   "category": "Finance",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "finance"
+   ],
+   "posted": "2026-12-19T01:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-accounting-manager-lemnis-1139248",
+   "source": "Remote OK",
+   "excerpt": "Position Type: Full-Time (Primarily Remote) Salary: $125,000-$145,000 DOE Join our team at Lemnis! Lemnis is a public charity dedicated to harnessing transformative change to expand learning for all. We are excited to announce a new..."
+  },
+  {
+   "id": "Remote OK-1139247",
+   "title": "Project Coordinator",
+   "company": "VergeSense",
+   "category": "Other",
+   "type": "",
+   "location": "US Only",
+   "salary": "$62,400 - $70,720",
+   "tags": [
+    "other"
+   ],
+   "posted": "2026-12-19T00:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
+   "source": "Remote OK",
+   "excerpt": "About VergeSense VergeSense is the Workplace AI Platform for enterprise real estate teams. Global companies use Meridian to decide how much space they need, where they need it, and how to design it, in minutes instead of months. More than..."
+  },
+  {
+   "id": "Remote OK-1139245",
+   "title": "Director of M&A Accounting and Integration",
+   "company": "Karman Space & Defense",
+   "category": "Exec",
+   "type": "",
+   "location": "Seattle",
+   "salary": "",
+   "tags": [
+    "exec",
+    "accounting",
+    "design",
+    "sys admin"
+   ],
+   "posted": "2026-12-19T00:00:37+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-director-of-ma-accounting-and-integration-karman-space-defense-1139245",
+   "source": "Remote OK",
+   "excerpt": "Karman Space & Defense is a leader in the rapid design, development, and production of critical, next-generation system solutions that align with the U.S. Department of War and its alliesâ core mission priorities, and meet the..."
+  },
+  {
+   "id": "Remote OK-1139244",
+   "title": "Advanced Support Lead",
+   "company": "Cloudbeds",
+   "category": "Technical",
+   "type": "",
+   "location": "Anywhere",
+   "salary": "",
+   "tags": [
+    "technical",
+    "customer support",
+    "dev",
+    "exec"
+   ],
+   "posted": "2026-12-19T00:00:23+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+   "source": "Remote OK",
+   "excerpt": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel..."
   },
   {
    "id": "Arbeitnow-remote-product-manager-zurich-152623",
@@ -1041,40 +1271,6 @@
    "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/remote-product-manager-zurich-152623",
    "source": "Arbeitnow",
    "excerpt": "You'll own Optimize, the module that helps pharma shippers and forwarders improve a lane once it's designed: better routes, packaging, transport modes or partners, weighed against cost, risk, quality and sustainability targets. You'll take..."
-  },
-  {
-   "id": "Arbeitnow-head-of-product-security-a-zurich-276757",
-   "title": "Head of Industrial Product Security (a)",
-   "company": "cyberunity AG",
-   "category": "Remote",
-   "type": "Indefinite Contract (Unbefristeter Arbeitsvertrag)",
-   "location": "Zürich",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "IT Security"
-   ],
-   "posted": "2026-12-18T18:17:29+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
-   "source": "Arbeitnow",
-   "excerpt": "KNOW YOUR TALENTS. Your future employer is an internationally active industrial group with several independent business divisions, tens of thousands of employees and production sites on several continents. Its products are complex,..."
-  },
-  {
-   "id": "Arbeitnow-business-information-security-officer-biso-a-zurich-288115",
-   "title": "Business Information Security Officer (a)",
-   "company": "cyberunity AG",
-   "category": "Remote",
-   "type": "Indefinite Contract (Unbefristeter Arbeitsvertrag)",
-   "location": "Zürich",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "IT Security"
-   ],
-   "posted": "2026-12-18T17:17:25+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/business-information-security-officer-biso-a-zurich-288115",
-   "source": "Arbeitnow",
-   "excerpt": "KNOW YOUR TALENTS. Your future employer is an internationally active group with several independent business divisions and a central corporate information security function that is currently being expanded. One of these divisions runs a..."
   },
   {
    "id": "Remote OK-1139241",
@@ -1171,23 +1367,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
    "source": "Remote OK",
    "excerpt": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed...."
-  },
-  {
-   "id": "Arbeitnow-remote-senior-account-executive-commercial-accounts-49623",
-   "title": "Senior Account Executive, Commercial Accounts",
-   "company": "veeamsoftware",
-   "category": "Field Sales",
-   "type": "",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Field Sales",
-    "Central 1000030"
-   ],
-   "posted": "2026-12-18T12:55:18+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623",
-   "source": "Arbeitnow",
-   "excerpt": "<div class=\"content-intro\"><div class=\"elementToProof\"> <p>Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of..."
   },
   {
    "id": "Remote OK-1139233",
@@ -2537,185 +2716,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-major-accounts-minnesota-darktrace-1138987",
    "source": "Remote OK",
    "excerpt": "Darktrace is a global leader in AI-driven cybersecurity, helping organizations stay ahead of evolving threats every day. Darktrace was built on a genuinely differentiated idea: that Adaptive AI could detect and respond to novel, real-time..."
-  },
-  {
-   "id": "Remote OK-1138982",
-   "title": "Hefty (WoW Forever) â Artist / Graphic Designer",
-   "company": "GAMURS Group",
-   "category": "Design",
-   "type": "",
-   "location": "Oceania",
-   "salary": "",
-   "tags": [
-    "design"
-   ],
-   "posted": "2026-12-15T05:40:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
-   "source": "Remote OK",
-   "excerpt": "About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite and Prima Games, plus fan products..."
-  },
-  {
-   "id": "Remote OK-1138981",
-   "title": "Hefty (WoW Forever) â Content Creator",
-   "company": "GAMURS Group",
-   "category": "Marketing",
-   "type": "",
-   "location": "Oceania",
-   "salary": "",
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-12-15T05:20:23+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-content-creator-gamurs-group-1138981",
-   "source": "Remote OK",
-   "excerpt": "About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite and Prima Games, plus fan products..."
-  },
-  {
-   "id": "Remote OK-1138980",
-   "title": "Account Manager",
-   "company": "Valsoft Corporation",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-15T05:00:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-account-manager-valsoft-corporation-1138980",
-   "source": "Remote OK",
-   "excerpt": "SDS is the leader in development software tailored to the housing industry, delivering market-leading solutions and consultancy services to optimise the development of both affordable and commercial homes. In the UK, our tools are valuable..."
-  },
-  {
-   "id": "Remote OK-1138979",
-   "title": "Implementation Consultant",
-   "company": "Valsoft Corporation",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-15T04:40:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-implementation-consultant-valsoft-corporation-1138979",
-   "source": "Remote OK",
-   "excerpt": "Flexigrant is one of the specialist software businesses within a portfolio of Fluent Software Group, which is an operating group under Valsoft Corporation, an acquirer of specialist vertical-market software businesses with a long-term,..."
-  },
-  {
-   "id": "Remote OK-1138977",
-   "title": "SaaS Account Executive, North America",
-   "company": "Machinio",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-15T04:00:22+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-saas-account-executive-north-america-machinio-1138977",
-   "source": "Remote OK",
-   "excerpt": "The Position This role is open to candidates based in the Central or Eastern Time Zones. Applicants residing outside of these time zones will not be considered. The Account Executive role is a key driver of growth for our SaaS product,..."
-  },
-  {
-   "id": "Remote OK-1138976",
-   "title": "Staff Product Designer, AI Agents",
-   "company": "Oscilar",
-   "category": "Product",
-   "type": "",
-   "location": "Latin America",
-   "salary": "$505,900 - $570,500",
-   "tags": [
-    "product"
-   ],
-   "posted": "2026-12-15T03:40:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
-   "source": "Remote OK",
-   "excerpt": "Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with..."
-  },
-  {
-   "id": "Remote OK-1138975",
-   "title": "Public Sector Partnerships - US",
-   "company": "ElevenLabs",
-   "category": "Other",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "other"
-   ],
-   "posted": "2026-12-15T03:20:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
-   "source": "Remote OK",
-   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of..."
-  },
-  {
-   "id": "Remote OK-1138972",
-   "title": "Safety Engineer (Backend Leaning)",
-   "company": "ElevenLabs",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-15T02:40:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-   "source": "Remote OK",
-   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of..."
-  },
-  {
-   "id": "Remote OK-1138967",
-   "title": "Content Marketing Manager",
-   "company": "Salesloft",
-   "category": "Marketing",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "marketing"
-   ],
-   "posted": "2026-12-15T01:00:23+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
-   "source": "Remote OK",
-   "excerpt": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at..."
-  },
-  {
-   "id": "Remote OK-1138965",
-   "title": "Splunk SOAR Engineer II",
-   "company": "UV Cyber",
-   "category": "Devops",
-   "type": "",
-   "location": "US Only",
-   "salary": "$110,000 - $120,000",
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-15T00:20:23+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-   "source": "Remote OK",
-   "excerpt": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of..."
-  },
-  {
-   "id": "Remote OK-1138964",
-   "title": "Accounting Specialist Philippines",
-   "company": "Cloudbeds",
-   "category": "Accounting",
-   "type": "",
-   "location": "Philippines",
-   "salary": "",
-   "tags": [
-    "accounting",
-    "technical",
-    "customer support",
-    "dev"
-   ],
-   "posted": "2026-12-15T00:00:30+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-accounting-specialist-philippines-cloudbeds-1138964",
-   "source": "Remote OK",
-   "excerpt": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel..."
   },
   {
    "id": "Remotive-2069746",
