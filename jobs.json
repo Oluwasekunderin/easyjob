@@ -1,10 +1,91 @@
 {
- "updated": "2026-12-22T22:52:13+00:00",
+ "updated": "2026-12-23T05:31:41+00:00",
  "jobs": [
   {
-   "id": "Arbeitnow-ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
-   "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
-   "company": "Tether Operations Limited",
+   "id": "Arbeitnow-remote-cinder-expert-network-218613",
+   "title": "Cinder Expert Network",
+   "company": "Cinder",
+   "category": "Talent Community",
+   "type": "Contract",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Talent Community"
+   ],
+   "posted": "2026-12-23T03:40:16+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/cinder/remote-cinder-expert-network-218613",
+   "source": "Arbeitnow",
+   "excerpt": "Cinder is the mission-critical infrastructure that keeps the world's most important digital platforms true to what they stand for. The internet has always been abused by bad actors, and AI is making it exponentially worse, driving fraud,..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-projektentwickler-wohnungsbau-berlin-405578",
+   "title": "Senior Projektentwickler Wohnungsbau (m/w/d)",
+   "company": "Hypertrics GmbH",
+   "category": "Remote",
+   "type": "Mid",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-23T03:31:48+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-senior-projektentwickler-wohnungsbau-berlin-405578",
+   "source": "Arbeitnow",
+   "excerpt": "Senior Projektentwickler Wohnungsbau (m/w/d) Standort: Berlin | Vollzeit | Unbefristet Für unseren Mandanten, ein etabliertes Unternehmen mit Projektentwicklung und Bauorganisation unter einem Dach und anspruchsvollen Wohnungsbauprojekten..."
+  },
+  {
+   "id": "Arbeitnow-remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
+   "title": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d)",
+   "company": "Hypertrics GmbH",
+   "category": "Remote",
+   "type": "Mid",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-23T03:31:48+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
+   "source": "Arbeitnow",
+   "excerpt": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d) Standort: Berlin | Vollzeit | Unbefristet Für unseren Mandanten, ein etabliertes Bauunternehmen im Bereich schlüsselfertiger Hochbau mit anspruchsvollen Projekten ausschließlich im..."
+  },
+  {
+   "id": "Arbeitnow-remote-customer-success-manager-southwest-europe-france-83745",
+   "title": "Customer Success Manager - Southwest Europe",
+   "company": "Trackman A/S",
+   "category": "Sales / Business Dev.",
+   "type": "Experienced",
+   "location": "Remote job",
+   "salary": "",
+   "tags": [
+    "Sales / Business Dev.",
+    "Remote"
+   ],
+   "posted": "2026-12-23T03:31:46+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/trackman-as/remote-customer-success-manager-southwest-europe-france-83745",
+   "source": "Arbeitnow",
+   "excerpt": "Do you have a passion for managing customer success and satisfaction? And do you thrive by working closely with customers on site at their facilities? Then, we can offer you an exciting opportunity in this position. At Trackman we are..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-accounting-umzug-nach-innsbruck-rosenheim-62167",
+   "title": "Senior Accounting (m/w/d) Umzug nach Innsbruck ⛰️",
+   "company": "ANGEHEUERT GmbH",
+   "category": "Remote",
+   "type": "Mid",
+   "location": "Homeoffice",
+   "salary": "",
+   "tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-23T03:31:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-accounting-umzug-nach-innsbruck-rosenheim-62167",
+   "source": "Arbeitnow",
+   "excerpt": "Deine Benefits Attraktive Vergütung: Erhalte ein monatliches Bruttogehalt ab 3.300€ auf Vollzeitbasis. Abhängig von deiner Qualifikation und Erfahrung ist eine deutliche Überzahlung möglich. Flexibles Arbeiten: Nutze Gleitzeit ohne feste..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-backend-engineer-go-berlin-339380",
+   "title": "Senior Backend Engineer (Go) (m/w/d)",
+   "company": "Recare Deutschland GmbH",
    "category": "Engineering",
    "type": "Experienced",
    "location": "Remote job",
@@ -13,10 +94,129 @@
     "Engineering",
     "Remote"
    ],
-   "posted": "2026-12-22T21:31:33+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+   "posted": "2026-12-23T03:31:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
    "source": "Arbeitnow",
-   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors..."
+   "excerpt": "About us As one of Germany's leading HealthTech companies, we are transforming discharge management by making it technology driven, patient centered, and free of bureaucracy. In addition to our market leading SaaS platform, we are..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-data-engineer-berlin-482925",
+   "title": "Senior Data Engineer (m/f/d)",
+   "company": "Recare Deutschland GmbH",
+   "category": "Product",
+   "type": "Experienced",
+   "location": "Remote job",
+   "salary": "",
+   "tags": [
+    "Product",
+    "Remote"
+   ],
+   "posted": "2026-12-23T03:31:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
+   "source": "Arbeitnow",
+   "excerpt": "As one of the leading German HealthTech companies, we are reshaping discharge management – technology-driven, patient-centered, and free from bureaucracy. In addition to our market-leading SaaS platform, we develop AI solutions that..."
+  },
+  {
+   "id": "Arbeitnow-werkstudent-growth-development-fitness-berlin-192091",
+   "title": "Werkstudent Growth & Development Fitness (m/w/d)",
+   "company": "Zirkla GmbH",
+   "category": "Remote",
+   "type": "Werkstudent",
+   "location": "Berlin",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Business Development"
+   ],
+   "posted": "2026-12-23T02:30:47+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/zirkla-gmbh/werkstudent-growth-development-fitness-berlin-192091",
+   "source": "Arbeitnow",
+   "excerpt": "Deine Mission: Gewinne die ersten 100 Coaches für unsere App. Wie? Das findest du heraus. Zirkla ist eine App, in der Coaches ihre Coachees persönlich begleiten. Wir starten jetzt und suchen Menschen, die von Anfang an mitgestalten wollen...."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-product-manager-france-111767",
+   "title": "Senior Product Manager (m/f/d)",
+   "company": "Hilobyaktiia",
+   "category": "Medical Devices",
+   "type": "Full Time",
+   "location": "France",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Product",
+    "Remote"
+   ],
+   "posted": "2026-12-23T02:20:12+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-product-manager-france-111767",
+   "source": "Arbeitnow",
+   "excerpt": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-mobile-engineer-ios-android-france-320238",
+   "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
+   "company": "Hilobyaktiia",
+   "category": "Medical Devices",
+   "type": "Mid Senior",
+   "location": "France",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Remote"
+   ],
+   "posted": "2026-12-23T02:20:12+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-france-320238",
+   "source": "Arbeitnow",
+   "excerpt": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our..."
+  },
+  {
+   "id": "Arbeitnow-remote-senior-backend-engineer-architecture-france-153206",
+   "title": "Senior Backend Engineer Architecture (m/f/d)",
+   "company": "Hilobyaktiia",
+   "category": "Medical Devices",
+   "type": "Full Time",
+   "location": "France",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Software Engineering",
+    "Remote"
+   ],
+   "posted": "2026-12-23T02:20:12+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-france-153206",
+   "source": "Arbeitnow",
+   "excerpt": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our..."
+  },
+  {
+   "id": "Arbeitnow-remote-technical-support-engineer-apac-79152",
+   "title": "Technical Support Engineer (APAC)",
+   "company": "Lovable",
+   "category": "Customer Experience",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Customer Experience"
+   ],
+   "posted": "2026-12-23T00:40:13+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
+   "source": "Arbeitnow",
+   "excerpt": "TL;DR This role is for an experienced support professional who wants to work closer to product, customers and AI. Our AI agent already handles the first line. Your job is to make known issues smaller, ideally until they disappear, through..."
+  },
+  {
+   "id": "Arbeitnow-remote-associate-director-customer-success-109196",
+   "title": "Associate Director, Customer Success",
+   "company": "Spring Health",
+   "category": "Sales",
+   "type": "Full Time",
+   "location": "Remote",
+   "salary": "",
+   "tags": [
+    "Sales"
+   ],
+   "posted": "2026-12-23T00:40:12+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/spring-health/remote-associate-director-customer-success-109196",
+   "source": "Arbeitnow",
+   "excerpt": "Our mission: eliminating every barrier to mental health. Spring Health is a global mental health company on a mission to eliminate every barrier to mental health. We're building a world where getting support is simple, personal, and built..."
   },
   {
    "id": "Arbeitnow-remote-sap-integration-consultant-m-files-sap-connector-emea-fin-swe-nor-ger-uk-germany-401632",
@@ -170,22 +370,6 @@
    "url": "https://www.arbeitnow.com/jobs/companies/1komma50/financial-services-specialist-berlin-392480",
    "source": "Arbeitnow",
    "excerpt": "1KOMMA5° Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei? Wir bringen regionales Handwerk und skalierbare Software..."
-  },
-  {
-   "id": "Arbeitnow-remote-customer-operations-executive-3-month-ftc-352771",
-   "title": "Customer Operations Executive (3-month FTC)",
-   "company": "Moneybox",
-   "category": "Operations",
-   "type": "Full Time",
-   "location": "Remote",
-   "salary": "",
-   "tags": [
-    "Operations"
-   ],
-   "posted": "2026-12-22T15:40:25+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/moneybox/remote-customer-operations-executive-3-month-ftc-352771",
-   "source": "Arbeitnow",
-   "excerpt": "About Moneybox At Moneybox, our mission is to give everyone the means to get more out of life. We're guided by our belief that wealth isn't about the money, it's about the means to more - more freedom, opportunities, possibilities, and..."
   },
   {
    "id": "Arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
@@ -939,6 +1123,38 @@
    "excerpt": "Für unseren Kunden suchen wir einen Senior Datenbank-Spezialisten / Business Data Engineer & Analyst für die Datenaufbereitung und Datenpflege auf der zentralen Verkaufsplattform des Schweizer öffentlichen Verkehrs. Der Schwerpunkt liegt..."
   },
   {
+   "id": "Remote OK-1139401",
+   "title": "Principal Product Manager, AI Systems (Remote)",
+   "company": "CrowdStrike",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-22T04:20:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+   "source": "Remote OK",
+   "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern..."
+  },
+  {
+   "id": "Remote OK-1139400",
+   "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+   "company": "CrowdStrike",
+   "category": "Devops",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22T04:00:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+   "source": "Remote OK",
+   "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern..."
+  },
+  {
    "id": "Arbeitnow-remote-commercial-account-executive-benelux-47182",
    "title": "Commercial Account Executive, Benelux",
    "company": "gitlab",
@@ -955,40 +1171,221 @@
    "excerpt": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and..."
   },
   {
-   "id": "Arbeitnow-senior-community-marketing-manager-with-tech-background-remote-netherlands-262055",
-   "title": "Senior Community Marketing Manager (with Tech Background) | Remote",
-   "company": "360Dialog Gmbh",
-   "category": "Information Technology and Services",
-   "type": "Contract",
-   "location": "Netherlands",
+   "id": "Remote OK-1139399",
+   "title": "Senior Software Platform Safety Architect - Autonomous Vehicles",
+   "company": "NVIDIA",
+   "category": "Programming",
+   "type": "",
+   "location": "US Only",
    "salary": "",
    "tags": [
-    "Information Technology and Services",
-    "Messaging Platform",
-    "Remote"
+    "programming"
    ],
-   "posted": "2026-12-22T01:20:16+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/360dialog-gmbh/senior-community-marketing-manager-with-tech-background-remote-netherlands-262055",
-   "source": "Arbeitnow",
-   "excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no..."
+   "posted": "2026-12-22T03:40:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
+   "source": "Remote OK",
+   "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the..."
   },
   {
-   "id": "Arbeitnow-senior-account-executive-remote-netherlands-421714",
-   "title": "Senior Account Executive | Remote",
-   "company": "360Dialog Gmbh",
-   "category": "Information Technology and Services",
-   "type": "Contract",
-   "location": "Netherlands",
+   "id": "Remote OK-1139397",
+   "title": "Senior Product Manager, Ads Ranking",
+   "company": "Reddit",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
    "salary": "",
    "tags": [
-    "Information Technology and Services",
-    "Messaging Platform",
-    "Remote"
+    "product"
    ],
-   "posted": "2026-12-22T01:20:16+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/360dialog-gmbh/senior-account-executive-remote-netherlands-421714",
-   "source": "Arbeitnow",
-   "excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no..."
+   "posted": "2026-12-22T03:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ads-ranking-reddit-1139397",
+   "source": "Remote OK",
+   "excerpt": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care..."
+  },
+  {
+   "id": "Remote OK-1139395",
+   "title": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
+   "company": "Reddit",
+   "category": "Other",
+   "type": "",
+   "location": "Europe",
+   "salary": "",
+   "tags": [
+    "other"
+   ],
+   "posted": "2026-12-22T02:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-policy-senior-user-rights-policy-senior-specialist-ie-reddit-1139395",
+   "source": "Remote OK",
+   "excerpt": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care..."
+  },
+  {
+   "id": "Remote OK-1139392",
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "company": "GitLab",
+   "category": "Devops",
+   "type": "",
+   "location": "Europe",
+   "salary": "",
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22T01:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+   "source": "Remote OK",
+   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
+  },
+  {
+   "id": "Remote OK-1139391",
+   "title": "Staff Software Engineer - Procurement Integrations",
+   "company": "agiloft",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-22T01:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+   "source": "Remote OK",
+   "excerpt": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible..."
+  },
+  {
+   "id": "Remote OK-1139390",
+   "title": "Product Solutions Architect - Events Management",
+   "company": "Veeva Systems",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-22T00:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390",
+   "source": "Remote OK",
+   "excerpt": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our..."
+  },
+  {
+   "id": "Remote OK-1139389",
+   "title": "Incident and Security Operations Lead",
+   "company": "Xsolla",
+   "category": "Devops",
+   "type": "",
+   "location": "Canada Only",
+   "salary": "$110,000 - $130,000",
+   "tags": [
+    "devops"
+   ],
+   "posted": "2026-12-22T00:20:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+   "source": "Remote OK",
+   "excerpt": "About You: We are looking for an Incident and Security Operations Lead who is operationally driven, collaborative, analytical, and a strong communicator to join our Global Technical Operations (GTO) team. The best candidate will thrive in..."
+  },
+  {
+   "id": "Remote OK-1139388",
+   "title": "Account Executive",
+   "company": "-ASG-",
+   "category": "Saas",
+   "type": "",
+   "location": "U.S.",
+   "salary": "",
+   "tags": [
+    "saas",
+    "marketing",
+    "finance",
+    "exec"
+   ],
+   "posted": "2026-12-22T00:00:53+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-account-executive-asg-1139388",
+   "source": "Remote OK",
+   "excerpt": "Company Description Actabl delivers operational intelligence for hotel profitability, connecting finance, labor, service, and asset systems in one platform that closes the loop from data to decision to done. Serving more than 12,000..."
+  },
+  {
+   "id": "Remote OK-1139387",
+   "title": "Senior UX Researcher",
+   "company": "Blink UX",
+   "category": "Design",
+   "type": "",
+   "location": "All Locations",
+   "salary": "",
+   "tags": [
+    "design",
+    "amazon",
+    "embedded",
+    "consulting"
+   ],
+   "posted": "2026-12-22T00:00:25+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
+   "source": "Remote OK",
+   "excerpt": "Blink is the user experience firm for the worldâs leading companies. We use evidence-driven design to create products that people use, love and remember. With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink..."
+  },
+  {
+   "id": "Remote OK-1139386",
+   "title": "Salesforce Administrator",
+   "company": "Absorb",
+   "category": "Salesforce",
+   "type": "",
+   "location": "Calgary",
+   "salary": "",
+   "tags": [
+    "salesforce",
+    "design",
+    "embedded",
+    "infosec"
+   ],
+   "posted": "2026-12-22T00:00:14+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
+   "source": "Remote OK",
+   "excerpt": "\"The Marketing team is poised for unprecedented growth and opportunity. We're in a very unique position where we've experienced tremendous success but are far from exhausting the whitespace around us. There is a unique opportunity to join..."
+  },
+  {
+   "id": "Remote OK-1139385",
+   "title": "Senior Account Executive - Higher Education",
+   "company": "Everbridge",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "$118,700 - $123,000",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-22T00:00:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-higher-education-everbridge-1139385",
+   "source": "Remote OK",
+   "excerpt": "Everbridge seeks a Senior Account Executive (Sr. AE) with a demonstrated track record of achievement selling into Higher Education. The Sr. AE will be responsible for selling both new and growing businesses into select Education accounts...."
+  },
+  {
+   "id": "Remote OK-1139384",
+   "title": "Expansion Account Executive",
+   "company": "Intermedia",
+   "category": "Sales",
+   "type": "",
+   "location": "US Only",
+   "salary": "$100,000 - $110,000",
+   "tags": [
+    "sales"
+   ],
+   "posted": "2026-12-21T23:20:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-expansion-account-executive-intermedia-1139384",
+   "source": "Remote OK",
+   "excerpt": "About IntermediaÂ Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS..."
+  },
+  {
+   "id": "Remote OK-1139383",
+   "title": "Senior Product Manager, Clinical Quality",
+   "company": "Reveleer",
+   "category": "Product",
+   "type": "",
+   "location": "US Only",
+   "salary": "$110,000 - $160,000",
+   "tags": [
+    "product"
+   ],
+   "posted": "2026-12-21T23:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+   "source": "Remote OK",
+   "excerpt": "Senior Product Manager, Clinical Quality US Remote About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations..."
   },
   {
    "id": "Remote OK-1139382",
@@ -1133,23 +1530,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
    "source": "Remote OK",
    "excerpt": "ClickHouse is hiring a Marketing Data Lead to be the go-to expert for marketing data and analytics across the company and a trusted partner to Marketing leaders. In this role, you'll own how we measure marketing, from campaign and pipeline..."
-  },
-  {
-   "id": "Arbeitnow-senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
-   "title": "Senior Scrum Master – IAM / BizDevOps (22193 / 60%)",
-   "company": "IQ Plus AG",
-   "category": "Remote",
-   "type": "Unbefristeter Arbeitsvertrag",
-   "location": "Winterthur",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Process Management"
-   ],
-   "posted": "2026-12-21T19:00:43+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
-   "source": "Arbeitnow",
-   "excerpt": "Für unseren Kunden suchen wir einen erfahrenen Senior Scrum Master zur Unterstützung eines 14-köpfigen BizDevOps-Teams, welches das Provisioning und Account Management einer zentralen Identity & Access Management (IAM)-Plattform auf Basis..."
   },
   {
    "id": "Remote OK-1139371",
@@ -2403,249 +2783,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
    "source": "Remote OK",
    "excerpt": "The primary purpose of this particular position is z/OS operating system installation and customization using the IBM ServerPac for z/OS process program. This position will apply operating system and program product fixes on a regular..."
-  },
-  {
-   "id": "Remote OK-1139225",
-   "title": "ReQlogic Program Coordinator",
-   "company": "sa.global",
-   "category": "Customer Support",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-12-18T10:40:33+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
-   "source": "Remote OK",
-   "excerpt": "ROLE PURPOSE The ReQlogic Program Coordinator keeps ReQlogicâs customer lifecycle moving across orders, renewals, invoicing, implementation tracking and training administration. The role serves as the operational hub, validating..."
-  },
-  {
-   "id": "Remote OK-1139221",
-   "title": "Enterprise Account Executive",
-   "company": "Red Hat",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-18T09:20:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-red-hat-1139221",
-   "source": "Remote OK",
-   "excerpt": "About the job: Come make an impact on the success of Red Hat's business. The Red Hat Central Enterprise team is looking for an Account Executive to join us in the Central region, preferably in the Dallas/Fort Worth area. In this role, you..."
-  },
-  {
-   "id": "Remote OK-1139220",
-   "title": "Associate Sales Specialist - MLF Growth Team",
-   "company": "Thomson Reuters",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-18T09:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220",
-   "source": "Remote OK",
-   "excerpt": "Job Description We are seeking a dynamic and motivated Associate Sales Specialist to join our Growth Team. This role will focus on prospecting and setting appointments within the Midsize Law Firms (MLF) segment. The ideal candidate will..."
-  },
-  {
-   "id": "Remote OK-1139219",
-   "title": "Strategic Client Manager, GLLF",
-   "company": "Thomson Reuters",
-   "category": "Sales",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-18T08:40:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-strategic-client-manager-gllf-thomson-reuters-1139219",
-   "source": "Remote OK",
-   "excerpt": "Job Description We are hiring for an exceptional Strategic Client Manager to serve as the senior point of contact for AMLAW 200 and Mid-Market law firms. This pivotal role focuses on cultivating strategic partnerships and acting as a..."
-  },
-  {
-   "id": "Remote OK-1139217",
-   "title": "Senior Engineering Manager",
-   "company": "Nectar",
-   "category": "Exec",
-   "type": "",
-   "location": "Palo Alto",
-   "salary": "$250,000 - $300,000",
-   "tags": [
-    "exec",
-    "design",
-    "saas",
-    "react"
-   ],
-   "posted": "2026-12-18T08:00:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
-   "source": "Remote OK",
-   "excerpt": "About Us We're living through a fundamental shift in how people discover, evaluate, and purchase products. The next generation doesn't respond to traditional marketing -- they build relationships with brands through authentic social..."
-  },
-  {
-   "id": "Remote OK-1139215",
-   "title": "Director of AI Operations",
-   "company": "AppGate Cybersecurity, Inc.",
-   "category": "Devops",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "devops"
-   ],
-   "posted": "2026-12-18T07:40:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-   "source": "Remote OK",
-   "excerpt": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior..."
-  },
-  {
-   "id": "Remote OK-1139208",
-   "title": "Project Manager - Business Strategy (CONTRACT)",
-   "company": "Intermedia",
-   "category": "Exec",
-   "type": "",
-   "location": "US Only",
-   "salary": "$104,000 - $114,400",
-   "tags": [
-    "exec"
-   ],
-   "posted": "2026-12-18T07:00:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
-   "source": "Remote OK",
-   "excerpt": "Project Manager - ALSO Intermedia Remote, United StatesÂ Full Time Contractor - 40 hours per week 6 months starting contract upto 12 months About Intermedia Are you looking for a company where YOUR VOICE is heard? Where you can MAKE A..."
-  },
-  {
-   "id": "Remote OK-1139194",
-   "title": "Licensing Coordinator (Contractor)",
-   "company": "Duolingo",
-   "category": "Sales",
-   "type": "",
-   "location": "Worldwide",
-   "salary": "",
-   "tags": [
-    "sales"
-   ],
-   "posted": "2026-12-18T06:20:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
-   "source": "Remote OK",
-   "excerpt": "Our mission at Duolingo is to develop the best education in the world and make it universally available. But weâve got more left to do â and that's where you come in! Role summary The Licensing Coordinator will support the day-to-day..."
-  },
-  {
-   "id": "Remote OK-1139157",
-   "title": "Senior Manager, AI-Enabled Operations",
-   "company": "Tilt",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "$160,000 - $190,000",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-18T05:00:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-   "source": "Remote OK",
-   "excerpt": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real..."
-  },
-  {
-   "id": "Remote OK-1139156",
-   "title": "Solutions Architect - United Kingdom",
-   "company": "ClickHouse",
-   "category": "Customer Support",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-12-18T04:40:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
-   "source": "Remote OK",
-   "excerpt": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to..."
-  },
-  {
-   "id": "Remote OK-1139144",
-   "title": "Commercial Solutions Architect - United Kingdom",
-   "company": "ClickHouse",
-   "category": "Customer Support",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-12-18T04:20:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
-   "source": "Remote OK",
-   "excerpt": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to..."
-  },
-  {
-   "id": "Remote OK-1139138",
-   "title": "Solutions Architect - Sweden",
-   "company": "ClickHouse",
-   "category": "Customer Support",
-   "type": "",
-   "location": "Europe",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ],
-   "posted": "2026-12-18T04:00:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
-   "source": "Remote OK",
-   "excerpt": "ClickHouse is on a mission to grow a vibrant user community and establish ourselves as a cloud-first company . We are seeking an experienced Solutions Architect to help expand our presence in the region by empowering customers and users to..."
-  },
-  {
-   "id": "Remote OK-1139129",
-   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-   "company": "GitLab",
-   "category": "Programming",
-   "type": "",
-   "location": "EMEA",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-18T03:20:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-   "source": "Remote OK",
-   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
-  },
-  {
-   "id": "Remote OK-1139128",
-   "title": "Engineering Manager, Architecture Engineering",
-   "company": "GitLab",
-   "category": "Programming",
-   "type": "",
-   "location": "UK Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-18T03:00:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
-   "source": "Remote OK",
-   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation...."
-  },
-  {
-   "id": "Remote OK-1139127",
-   "title": "Director, Data Science",
-   "company": "Calm.com",
-   "category": "Programming",
-   "type": "",
-   "location": "US Only",
-   "salary": "",
-   "tags": [
-    "programming"
-   ],
-   "posted": "2026-12-18T02:40:18+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-director-data-science-calm-com-1139127",
-   "source": "Remote OK",
-   "excerpt": "About Calm Calm is the leading mental health brand on a mission to make the world happier and healthier. Known for its flagship consumer appâranked #1 in its category with over 180 million downloads and availability in ten languages..."
   },
   {
    "id": "Remotive-2091220",
